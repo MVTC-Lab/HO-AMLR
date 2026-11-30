@@ -1,0 +1,94 @@
+{
+  "utc": "2026-11-30T03:27:55.811319+00:00",
+  "status": "2014 single-source frozen time-period feasibility, not a never-viewed-raw-data or prospective-forecast claim. Prior source coverage/measurement checks disclosed; no earlier local stock forecast result intersects 2014.",
+  "tickers": [
+    "AXP",
+    "BA",
+    "CAT",
+    "CSCO",
+    "CVX",
+    "DD",
+    "DIS",
+    "GE",
+    "HD",
+    "IBM",
+    "INTC",
+    "JNJ",
+    "JPM",
+    "KO",
+    "MCD",
+    "MMM",
+    "MRK",
+    "MSFT",
+    "NKE",
+    "PFE",
+    "PG",
+    "TRV",
+    "UNH",
+    "UTX",
+    "VZ",
+    "WMT",
+    "XOM"
+  ],
+  "models": [
+    "HAR",
+    "Static",
+    "OrderedLasso_Q",
+    "HOAMLR"
+  ],
+  "primary_reference": "Static",
+  "secondary_references": [
+    "HAR",
+    "OrderedLasso_Q"
+  ],
+  "test_start": "2014-01-02",
+  "test_end": "2014-12-31",
+  "test_targets_per_stock": 252,
+  "year_2015_excluded": "Already overlaps 2015-2020 VOLARE training inputs; do not label it independent confirmation.",
+  "train_target_start": "1997-10-07, subject to strictly valid 96-day five-channel histories",
+  "train_target_end": "2007-05-01",
+  "validation_start": "2007-05-02",
+  "validation_end": "2010-08-30",
+  "pretest_history": "2010-08-31 through 2013-12-31 contributes only previously realized observations at fixed quarterly refits; no selection on its losses in this run.",
+  "source": "Chicago Booth Risk Lab, 5-minute subsampled trade RV; every fit and target uses Risk Lab exclusively. No BPQ/VOLARE splice, conversion, or source calibration.",
+  "target": "Next-day native annualized 5-minute trade RV squared (published annualized volatility squared); unknown annualization divisor is not assumed. QLIKE is invariant to a common positive unit multiplier. MSE stays native annualized-variance-squared units.",
+  "history": 96,
+  "channels": 5,
+  "slopes": 480,
+  "orthogonalization": true,
+  "lag_groups": [
+    [
+      0,
+      4
+    ],
+    [
+      5,
+      21
+    ],
+    [
+      22,
+      95
+    ]
+  ],
+  "estimator": "Exact frozen original smooth Group/Fused/Ridge and Ordered Lasso code; original validation grids and tie rules.",
+  "choices": "Original fixed-training validation penalty selection; quarterly validation selects expanding/rolling1000 and HO alpha 0,.25,.5,1. Freeze all 27 choices before the first 2014 forecast block is computed.",
+  "calendar": "Original saved NYSE calendar; missing/nonpositive/conflicting observations remain missing, with no interpolation. Only complete causal histories form a sample. Require all 252 prelisted test sessions for all 27 stocks; otherwise halt and report failures.",
+  "statistics": {
+    "blocks": [
+      10,
+      20
+    ],
+    "reps": 5000,
+    "seed": 1123,
+    "method": "Synchronous circular date-block paired bootstrap of equal-stock mean relative QLIKE improvement. Fixed-cohort, fixed-selection conditional uncertainty."
+  },
+  "scope": "Four core models for feasibility. RQ and true signed semivariances unavailable here, so HARQ/HAR-RS are not fabricated. Original manuscript ten-model comparison unchanged.",
+  "stopping": "Report all 27 stocks and 252 sessions regardless of direction. No result-guided model, cohort, interval or end-date changes.",
+  "limitations": [
+    "Prior raw coverage/measurement contact disclosed.",
+    "Risk Lab is a different measurement source, not a certified extension of BPQ.",
+    "2014 market conditions and other market-level series were historically known.",
+    "A local no-result audit does not prove absence of every unrecorded human exposure.",
+    "This is not prediction archived before target realization."
+  ]
+}

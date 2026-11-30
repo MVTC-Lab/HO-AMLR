@@ -1,0 +1,14 @@
+{
+  "torch": "2.12.0+cu130",
+  "gpu_names": [
+    "NVIDIA GeForce RTX 3090 Ti",
+    "NVIDIA GeForce RTX 3090"
+  ],
+  "deterministic_algorithms": true,
+  "cudnn_benchmark": false,
+  "matmul_tf32": false,
+  "cudnn_tf32": false,
+  "network_float": "float32",
+  "qlike_float": "float64",
+  "workers": 4
+}

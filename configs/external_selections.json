@@ -1,0 +1,4662 @@
+{
+  "choices": {
+    "AXP": {
+      "HAR": {
+        "selected": {
+          "scheme": "expanding",
+          "alpha": 1.0,
+          "validation_qlike": 0.14675193210055704
+        },
+        "candidates": [
+          {
+            "scheme": "expanding",
+            "alpha": 1.0,
+            "validation_qlike": 0.14675193210055704
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 1.0,
+            "validation_qlike": 0.16149585315726336
+          }
+        ]
+      },
+      "Static": {
+        "selected": {
+          "scheme": "expanding",
+          "alpha": 1.0,
+          "validation_qlike": 0.13268455990841332
+        },
+        "candidates": [
+          {
+            "scheme": "expanding",
+            "alpha": 1.0,
+            "validation_qlike": 0.13268455990841332
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 1.0,
+            "validation_qlike": 0.1388526857621629
+          }
+        ]
+      },
+      "OrderedLasso_Q": {
+        "selected": {
+          "scheme": "expanding",
+          "alpha": 1.0,
+          "validation_qlike": 0.13097215621434524
+        },
+        "candidates": [
+          {
+            "scheme": "expanding",
+            "alpha": 1.0,
+            "validation_qlike": 0.13097215621434524
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 1.0,
+            "validation_qlike": 0.14247466520574673
+          }
+        ]
+      },
+      "HOAMLR": {
+        "selected": {
+          "scheme": "expanding",
+          "alpha": 1.0,
+          "validation_qlike": 0.13172861040288056
+        },
+        "candidates": [
+          {
+            "scheme": "expanding",
+            "alpha": 0.0,
+            "validation_qlike": 0.13268455990841332
+          },
+          {
+            "scheme": "expanding",
+            "alpha": 0.25,
+            "validation_qlike": 0.13234657683058063
+          },
+          {
+            "scheme": "expanding",
+            "alpha": 0.5,
+            "validation_qlike": 0.13207449697590393
+          },
+          {
+            "scheme": "expanding",
+            "alpha": 1.0,
+            "validation_qlike": 0.13172861040288056
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 0.0,
+            "validation_qlike": 0.1388526857621629
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 0.25,
+            "validation_qlike": 0.13876040834195572
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 0.5,
+            "validation_qlike": 0.139695517625698
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 1.0,
+            "validation_qlike": 0.14482578315253572
+          }
+        ]
+      }
+    },
+    "BA": {
+      "HAR": {
+        "selected": {
+          "scheme": "expanding",
+          "alpha": 1.0,
+          "validation_qlike": 0.1654205048093483
+        },
+        "candidates": [
+          {
+            "scheme": "expanding",
+            "alpha": 1.0,
+            "validation_qlike": 0.1654205048093483
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 1.0,
+            "validation_qlike": 0.18315640669737432
+          }
+        ]
+      },
+      "Static": {
+        "selected": {
+          "scheme": "expanding",
+          "alpha": 1.0,
+          "validation_qlike": 0.15374501705737498
+        },
+        "candidates": [
+          {
+            "scheme": "expanding",
+            "alpha": 1.0,
+            "validation_qlike": 0.15374501705737498
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 1.0,
+            "validation_qlike": 0.16153482754393444
+          }
+        ]
+      },
+      "OrderedLasso_Q": {
+        "selected": {
+          "scheme": "expanding",
+          "alpha": 1.0,
+          "validation_qlike": 0.153745017057375
+        },
+        "candidates": [
+          {
+            "scheme": "expanding",
+            "alpha": 1.0,
+            "validation_qlike": 0.153745017057375
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 1.0,
+            "validation_qlike": 0.16153482754393442
+          }
+        ]
+      },
+      "HOAMLR": {
+        "selected": {
+          "scheme": "expanding",
+          "alpha": 1.0,
+          "validation_qlike": 0.15230391696487774
+        },
+        "candidates": [
+          {
+            "scheme": "expanding",
+            "alpha": 0.0,
+            "validation_qlike": 0.15374501705737498
+          },
+          {
+            "scheme": "expanding",
+            "alpha": 0.25,
+            "validation_qlike": 0.1533373686828993
+          },
+          {
+            "scheme": "expanding",
+            "alpha": 0.5,
+            "validation_qlike": 0.15296119617589238
+          },
+          {
+            "scheme": "expanding",
+            "alpha": 1.0,
+            "validation_qlike": 0.15230391696487774
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 0.0,
+            "validation_qlike": 0.16153482754393444
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 0.25,
+            "validation_qlike": 0.16070350654108573
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 0.5,
+            "validation_qlike": 0.1601198074596325
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 1.0,
+            "validation_qlike": 0.1596972976832215
+          }
+        ]
+      }
+    },
+    "CAT": {
+      "HAR": {
+        "selected": {
+          "scheme": "expanding",
+          "alpha": 1.0,
+          "validation_qlike": 0.1384219929496318
+        },
+        "candidates": [
+          {
+            "scheme": "expanding",
+            "alpha": 1.0,
+            "validation_qlike": 0.1384219929496318
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 1.0,
+            "validation_qlike": 0.14951279180057142
+          }
+        ]
+      },
+      "Static": {
+        "selected": {
+          "scheme": "expanding",
+          "alpha": 1.0,
+          "validation_qlike": 0.12845137581558702
+        },
+        "candidates": [
+          {
+            "scheme": "expanding",
+            "alpha": 1.0,
+            "validation_qlike": 0.12845137581558702
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 1.0,
+            "validation_qlike": 0.12859581831094505
+          }
+        ]
+      },
+      "OrderedLasso_Q": {
+        "selected": {
+          "scheme": "expanding",
+          "alpha": 1.0,
+          "validation_qlike": 0.12607011416500832
+        },
+        "candidates": [
+          {
+            "scheme": "expanding",
+            "alpha": 1.0,
+            "validation_qlike": 0.12607011416500832
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 1.0,
+            "validation_qlike": 0.1281146114099091
+          }
+        ]
+      },
+      "HOAMLR": {
+        "selected": {
+          "scheme": "rolling1000",
+          "alpha": 0.5,
+          "validation_qlike": 0.12838674774509468
+        },
+        "candidates": [
+          {
+            "scheme": "expanding",
+            "alpha": 0.0,
+            "validation_qlike": 0.12845137581558702
+          },
+          {
+            "scheme": "expanding",
+            "alpha": 0.25,
+            "validation_qlike": 0.12843880881673206
+          },
+          {
+            "scheme": "expanding",
+            "alpha": 0.5,
+            "validation_qlike": 0.12843812974997235
+          },
+          {
+            "scheme": "expanding",
+            "alpha": 1.0,
+            "validation_qlike": 0.12847264591879973
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 0.0,
+            "validation_qlike": 0.12859581831094505
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 0.25,
+            "validation_qlike": 0.12842546236503938
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 0.5,
+            "validation_qlike": 0.12838674774509468
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 1.0,
+            "validation_qlike": 0.12871607209537897
+          }
+        ]
+      }
+    },
+    "CSCO": {
+      "HAR": {
+        "selected": {
+          "scheme": "expanding",
+          "alpha": 1.0,
+          "validation_qlike": 0.13838258852179214
+        },
+        "candidates": [
+          {
+            "scheme": "expanding",
+            "alpha": 1.0,
+            "validation_qlike": 0.13838258852179214
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 1.0,
+            "validation_qlike": 0.1499569396427131
+          }
+        ]
+      },
+      "Static": {
+        "selected": {
+          "scheme": "expanding",
+          "alpha": 1.0,
+          "validation_qlike": 0.13061449919802884
+        },
+        "candidates": [
+          {
+            "scheme": "expanding",
+            "alpha": 1.0,
+            "validation_qlike": 0.13061449919802884
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 1.0,
+            "validation_qlike": 0.1365356856938259
+          }
+        ]
+      },
+      "OrderedLasso_Q": {
+        "selected": {
+          "scheme": "expanding",
+          "alpha": 1.0,
+          "validation_qlike": 0.13061449919802887
+        },
+        "candidates": [
+          {
+            "scheme": "expanding",
+            "alpha": 1.0,
+            "validation_qlike": 0.13061449919802887
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 1.0,
+            "validation_qlike": 0.13653568569382588
+          }
+        ]
+      },
+      "HOAMLR": {
+        "selected": {
+          "scheme": "expanding",
+          "alpha": 1.0,
+          "validation_qlike": 0.13001860978884222
+        },
+        "candidates": [
+          {
+            "scheme": "expanding",
+            "alpha": 0.0,
+            "validation_qlike": 0.13061449919802884
+          },
+          {
+            "scheme": "expanding",
+            "alpha": 0.25,
+            "validation_qlike": 0.13040731307870984
+          },
+          {
+            "scheme": "expanding",
+            "alpha": 0.5,
+            "validation_qlike": 0.13023912325171283
+          },
+          {
+            "scheme": "expanding",
+            "alpha": 1.0,
+            "validation_qlike": 0.13001860978884222
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 0.0,
+            "validation_qlike": 0.1365356856938259
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 0.25,
+            "validation_qlike": 0.13633180236082548
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 0.5,
+            "validation_qlike": 0.13633356753516943
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 1.0,
+            "validation_qlike": 0.13694186171455383
+          }
+        ]
+      }
+    },
+    "CVX": {
+      "HAR": {
+        "selected": {
+          "scheme": "expanding",
+          "alpha": 1.0,
+          "validation_qlike": 0.13398339045078037
+        },
+        "candidates": [
+          {
+            "scheme": "expanding",
+            "alpha": 1.0,
+            "validation_qlike": 0.13398339045078037
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 1.0,
+            "validation_qlike": 0.14085315330274412
+          }
+        ]
+      },
+      "Static": {
+        "selected": {
+          "scheme": "rolling1000",
+          "alpha": 1.0,
+          "validation_qlike": 0.12406588200956636
+        },
+        "candidates": [
+          {
+            "scheme": "expanding",
+            "alpha": 1.0,
+            "validation_qlike": 0.12424399454835984
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 1.0,
+            "validation_qlike": 0.12406588200956636
+          }
+        ]
+      },
+      "OrderedLasso_Q": {
+        "selected": {
+          "scheme": "expanding",
+          "alpha": 1.0,
+          "validation_qlike": 0.12184945730679603
+        },
+        "candidates": [
+          {
+            "scheme": "expanding",
+            "alpha": 1.0,
+            "validation_qlike": 0.12184945730679603
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 1.0,
+            "validation_qlike": 0.12691642358891944
+          }
+        ]
+      },
+      "HOAMLR": {
+        "selected": {
+          "scheme": "rolling1000",
+          "alpha": 0.0,
+          "validation_qlike": 0.12406588200956636
+        },
+        "candidates": [
+          {
+            "scheme": "expanding",
+            "alpha": 0.0,
+            "validation_qlike": 0.12424399454835984
+          },
+          {
+            "scheme": "expanding",
+            "alpha": 0.25,
+            "validation_qlike": 0.12427011963364923
+          },
+          {
+            "scheme": "expanding",
+            "alpha": 0.5,
+            "validation_qlike": 0.12429707817306222
+          },
+          {
+            "scheme": "expanding",
+            "alpha": 1.0,
+            "validation_qlike": 0.12435350655521776
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 0.0,
+            "validation_qlike": 0.12406588200956636
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 0.25,
+            "validation_qlike": 0.12426308411591099
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 0.5,
+            "validation_qlike": 0.12462258100189502
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 1.0,
+            "validation_qlike": 0.12582782808257661
+          }
+        ]
+      }
+    },
+    "DD": {
+      "HAR": {
+        "selected": {
+          "scheme": "expanding",
+          "alpha": 1.0,
+          "validation_qlike": 0.1569725106378193
+        },
+        "candidates": [
+          {
+            "scheme": "expanding",
+            "alpha": 1.0,
+            "validation_qlike": 0.1569725106378193
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 1.0,
+            "validation_qlike": 0.17700874852124837
+          }
+        ]
+      },
+      "Static": {
+        "selected": {
+          "scheme": "expanding",
+          "alpha": 1.0,
+          "validation_qlike": 0.14572286790941597
+        },
+        "candidates": [
+          {
+            "scheme": "expanding",
+            "alpha": 1.0,
+            "validation_qlike": 0.14572286790941597
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 1.0,
+            "validation_qlike": 0.15021532045286806
+          }
+        ]
+      },
+      "OrderedLasso_Q": {
+        "selected": {
+          "scheme": "expanding",
+          "alpha": 1.0,
+          "validation_qlike": 0.14572286790941597
+        },
+        "candidates": [
+          {
+            "scheme": "expanding",
+            "alpha": 1.0,
+            "validation_qlike": 0.14572286790941597
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 1.0,
+            "validation_qlike": 0.15021532045286806
+          }
+        ]
+      },
+      "HOAMLR": {
+        "selected": {
+          "scheme": "expanding",
+          "alpha": 1.0,
+          "validation_qlike": 0.1448002376999318
+        },
+        "candidates": [
+          {
+            "scheme": "expanding",
+            "alpha": 0.0,
+            "validation_qlike": 0.14572286790941597
+          },
+          {
+            "scheme": "expanding",
+            "alpha": 0.25,
+            "validation_qlike": 0.14526264745926665
+          },
+          {
+            "scheme": "expanding",
+            "alpha": 0.5,
+            "validation_qlike": 0.14495341811928414
+          },
+          {
+            "scheme": "expanding",
+            "alpha": 1.0,
+            "validation_qlike": 0.1448002376999318
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 0.0,
+            "validation_qlike": 0.15021532045286806
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 0.25,
+            "validation_qlike": 0.15055687922963712
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 0.5,
+            "validation_qlike": 0.15142843830594196
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 1.0,
+            "validation_qlike": 0.15477429966526277
+          }
+        ]
+      }
+    },
+    "DIS": {
+      "HAR": {
+        "selected": {
+          "scheme": "expanding",
+          "alpha": 1.0,
+          "validation_qlike": 0.12424123362071025
+        },
+        "candidates": [
+          {
+            "scheme": "expanding",
+            "alpha": 1.0,
+            "validation_qlike": 0.12424123362071025
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 1.0,
+            "validation_qlike": 0.14672482882071852
+          }
+        ]
+      },
+      "Static": {
+        "selected": {
+          "scheme": "expanding",
+          "alpha": 1.0,
+          "validation_qlike": 0.11602197467944951
+        },
+        "candidates": [
+          {
+            "scheme": "expanding",
+            "alpha": 1.0,
+            "validation_qlike": 0.11602197467944951
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 1.0,
+            "validation_qlike": 0.12687676226276562
+          }
+        ]
+      },
+      "OrderedLasso_Q": {
+        "selected": {
+          "scheme": "expanding",
+          "alpha": 1.0,
+          "validation_qlike": 0.11584018127683206
+        },
+        "candidates": [
+          {
+            "scheme": "expanding",
+            "alpha": 1.0,
+            "validation_qlike": 0.11584018127683206
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 1.0,
+            "validation_qlike": 0.12336801502231123
+          }
+        ]
+      },
+      "HOAMLR": {
+        "selected": {
+          "scheme": "expanding",
+          "alpha": 1.0,
+          "validation_qlike": 0.11502366934499333
+        },
+        "candidates": [
+          {
+            "scheme": "expanding",
+            "alpha": 0.0,
+            "validation_qlike": 0.11602197467944951
+          },
+          {
+            "scheme": "expanding",
+            "alpha": 0.25,
+            "validation_qlike": 0.1157462064971251
+          },
+          {
+            "scheme": "expanding",
+            "alpha": 0.5,
+            "validation_qlike": 0.11548787851955893
+          },
+          {
+            "scheme": "expanding",
+            "alpha": 1.0,
+            "validation_qlike": 0.11502366934499333
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 0.0,
+            "validation_qlike": 0.12687676226276562
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 0.25,
+            "validation_qlike": 0.126269559291296
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 0.5,
+            "validation_qlike": 0.12615106649076976
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 1.0,
+            "validation_qlike": 0.12739425482940245
+          }
+        ]
+      }
+    },
+    "GE": {
+      "HAR": {
+        "selected": {
+          "scheme": "expanding",
+          "alpha": 1.0,
+          "validation_qlike": 0.1896638970804425
+        },
+        "candidates": [
+          {
+            "scheme": "expanding",
+            "alpha": 1.0,
+            "validation_qlike": 0.1896638970804425
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 1.0,
+            "validation_qlike": 0.20630396848745952
+          }
+        ]
+      },
+      "Static": {
+        "selected": {
+          "scheme": "expanding",
+          "alpha": 1.0,
+          "validation_qlike": 0.1738776165311123
+        },
+        "candidates": [
+          {
+            "scheme": "expanding",
+            "alpha": 1.0,
+            "validation_qlike": 0.1738776165311123
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 1.0,
+            "validation_qlike": 0.18146527958635872
+          }
+        ]
+      },
+      "OrderedLasso_Q": {
+        "selected": {
+          "scheme": "expanding",
+          "alpha": 1.0,
+          "validation_qlike": 0.16969541393440427
+        },
+        "candidates": [
+          {
+            "scheme": "expanding",
+            "alpha": 1.0,
+            "validation_qlike": 0.16969541393440427
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 1.0,
+            "validation_qlike": 0.19115063079972902
+          }
+        ]
+      },
+      "HOAMLR": {
+        "selected": {
+          "scheme": "expanding",
+          "alpha": 1.0,
+          "validation_qlike": 0.1726734742001527
+        },
+        "candidates": [
+          {
+            "scheme": "expanding",
+            "alpha": 0.0,
+            "validation_qlike": 0.1738776165311123
+          },
+          {
+            "scheme": "expanding",
+            "alpha": 0.25,
+            "validation_qlike": 0.17345166156133654
+          },
+          {
+            "scheme": "expanding",
+            "alpha": 0.5,
+            "validation_qlike": 0.1731088282310846
+          },
+          {
+            "scheme": "expanding",
+            "alpha": 1.0,
+            "validation_qlike": 0.1726734742001527
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 0.0,
+            "validation_qlike": 0.18146527958635872
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 0.25,
+            "validation_qlike": 0.1810926905752612
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 0.5,
+            "validation_qlike": 0.18125396133972688
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 1.0,
+            "validation_qlike": 0.18313773497783184
+          }
+        ]
+      }
+    },
+    "HD": {
+      "HAR": {
+        "selected": {
+          "scheme": "expanding",
+          "alpha": 1.0,
+          "validation_qlike": 0.12755576574645236
+        },
+        "candidates": [
+          {
+            "scheme": "expanding",
+            "alpha": 1.0,
+            "validation_qlike": 0.12755576574645236
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 1.0,
+            "validation_qlike": 0.1460817825832804
+          }
+        ]
+      },
+      "Static": {
+        "selected": {
+          "scheme": "expanding",
+          "alpha": 1.0,
+          "validation_qlike": 0.11826978362520657
+        },
+        "candidates": [
+          {
+            "scheme": "expanding",
+            "alpha": 1.0,
+            "validation_qlike": 0.11826978362520657
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 1.0,
+            "validation_qlike": 0.1273954664645109
+          }
+        ]
+      },
+      "OrderedLasso_Q": {
+        "selected": {
+          "scheme": "expanding",
+          "alpha": 1.0,
+          "validation_qlike": 0.11695807454520223
+        },
+        "candidates": [
+          {
+            "scheme": "expanding",
+            "alpha": 1.0,
+            "validation_qlike": 0.11695807454520223
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 1.0,
+            "validation_qlike": 0.13261149031886194
+          }
+        ]
+      },
+      "HOAMLR": {
+        "selected": {
+          "scheme": "expanding",
+          "alpha": 1.0,
+          "validation_qlike": 0.1167593466698682
+        },
+        "candidates": [
+          {
+            "scheme": "expanding",
+            "alpha": 0.0,
+            "validation_qlike": 0.11826978362520657
+          },
+          {
+            "scheme": "expanding",
+            "alpha": 0.25,
+            "validation_qlike": 0.11781423917208339
+          },
+          {
+            "scheme": "expanding",
+            "alpha": 0.5,
+            "validation_qlike": 0.11741049890373827
+          },
+          {
+            "scheme": "expanding",
+            "alpha": 1.0,
+            "validation_qlike": 0.1167593466698682
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 0.0,
+            "validation_qlike": 0.1273954664645109
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 0.25,
+            "validation_qlike": 0.1269452384693537
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 0.5,
+            "validation_qlike": 0.1267667681031853
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 1.0,
+            "validation_qlike": 0.12721216612228428
+          }
+        ]
+      }
+    },
+    "IBM": {
+      "HAR": {
+        "selected": {
+          "scheme": "expanding",
+          "alpha": 1.0,
+          "validation_qlike": 0.14632746158253812
+        },
+        "candidates": [
+          {
+            "scheme": "expanding",
+            "alpha": 1.0,
+            "validation_qlike": 0.14632746158253812
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 1.0,
+            "validation_qlike": 0.16784670995961037
+          }
+        ]
+      },
+      "Static": {
+        "selected": {
+          "scheme": "expanding",
+          "alpha": 1.0,
+          "validation_qlike": 0.1376093578496229
+        },
+        "candidates": [
+          {
+            "scheme": "expanding",
+            "alpha": 1.0,
+            "validation_qlike": 0.1376093578496229
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 1.0,
+            "validation_qlike": 0.14667484790887442
+          }
+        ]
+      },
+      "OrderedLasso_Q": {
+        "selected": {
+          "scheme": "expanding",
+          "alpha": 1.0,
+          "validation_qlike": 0.1376093578496229
+        },
+        "candidates": [
+          {
+            "scheme": "expanding",
+            "alpha": 1.0,
+            "validation_qlike": 0.1376093578496229
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 1.0,
+            "validation_qlike": 0.14667484790887436
+          }
+        ]
+      },
+      "HOAMLR": {
+        "selected": {
+          "scheme": "expanding",
+          "alpha": 1.0,
+          "validation_qlike": 0.13718975552100124
+        },
+        "candidates": [
+          {
+            "scheme": "expanding",
+            "alpha": 0.0,
+            "validation_qlike": 0.1376093578496229
+          },
+          {
+            "scheme": "expanding",
+            "alpha": 0.25,
+            "validation_qlike": 0.1374858982243852
+          },
+          {
+            "scheme": "expanding",
+            "alpha": 0.5,
+            "validation_qlike": 0.13737478568859773
+          },
+          {
+            "scheme": "expanding",
+            "alpha": 1.0,
+            "validation_qlike": 0.13718975552100124
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 0.0,
+            "validation_qlike": 0.14667484790887442
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 0.25,
+            "validation_qlike": 0.14594822261836407
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 0.5,
+            "validation_qlike": 0.14555531783029013
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 1.0,
+            "validation_qlike": 0.14576555706615923
+          }
+        ]
+      }
+    },
+    "INTC": {
+      "HAR": {
+        "selected": {
+          "scheme": "expanding",
+          "alpha": 1.0,
+          "validation_qlike": 0.1357021174859633
+        },
+        "candidates": [
+          {
+            "scheme": "expanding",
+            "alpha": 1.0,
+            "validation_qlike": 0.1357021174859633
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 1.0,
+            "validation_qlike": 0.14998444615515183
+          }
+        ]
+      },
+      "Static": {
+        "selected": {
+          "scheme": "expanding",
+          "alpha": 1.0,
+          "validation_qlike": 0.12815044058262828
+        },
+        "candidates": [
+          {
+            "scheme": "expanding",
+            "alpha": 1.0,
+            "validation_qlike": 0.12815044058262828
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 1.0,
+            "validation_qlike": 0.13535231640942438
+          }
+        ]
+      },
+      "OrderedLasso_Q": {
+        "selected": {
+          "scheme": "expanding",
+          "alpha": 1.0,
+          "validation_qlike": 0.12815044058262834
+        },
+        "candidates": [
+          {
+            "scheme": "expanding",
+            "alpha": 1.0,
+            "validation_qlike": 0.12815044058262834
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 1.0,
+            "validation_qlike": 0.13535231640942436
+          }
+        ]
+      },
+      "HOAMLR": {
+        "selected": {
+          "scheme": "expanding",
+          "alpha": 0.5,
+          "validation_qlike": 0.12616004258812755
+        },
+        "candidates": [
+          {
+            "scheme": "expanding",
+            "alpha": 0.0,
+            "validation_qlike": 0.12815044058262828
+          },
+          {
+            "scheme": "expanding",
+            "alpha": 0.25,
+            "validation_qlike": 0.12673703716472268
+          },
+          {
+            "scheme": "expanding",
+            "alpha": 0.5,
+            "validation_qlike": 0.12616004258812755
+          },
+          {
+            "scheme": "expanding",
+            "alpha": 1.0,
+            "validation_qlike": 0.12754923292202539
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 0.0,
+            "validation_qlike": 0.13535231640942438
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 0.25,
+            "validation_qlike": 0.13496987588294623
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 0.5,
+            "validation_qlike": 0.1372369138385329
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 1.0,
+            "validation_qlike": 0.15000231994979263
+          }
+        ]
+      }
+    },
+    "JNJ": {
+      "HAR": {
+        "selected": {
+          "scheme": "expanding",
+          "alpha": 1.0,
+          "validation_qlike": 0.18708549283247525
+        },
+        "candidates": [
+          {
+            "scheme": "expanding",
+            "alpha": 1.0,
+            "validation_qlike": 0.18708549283247525
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 1.0,
+            "validation_qlike": 0.21296671728997094
+          }
+        ]
+      },
+      "Static": {
+        "selected": {
+          "scheme": "expanding",
+          "alpha": 1.0,
+          "validation_qlike": 0.1754223313549773
+        },
+        "candidates": [
+          {
+            "scheme": "expanding",
+            "alpha": 1.0,
+            "validation_qlike": 0.1754223313549773
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 1.0,
+            "validation_qlike": 0.18346907568564935
+          }
+        ]
+      },
+      "OrderedLasso_Q": {
+        "selected": {
+          "scheme": "expanding",
+          "alpha": 1.0,
+          "validation_qlike": 0.17006951748345
+        },
+        "candidates": [
+          {
+            "scheme": "expanding",
+            "alpha": 1.0,
+            "validation_qlike": 0.17006951748345
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 1.0,
+            "validation_qlike": 0.18929172541420605
+          }
+        ]
+      },
+      "HOAMLR": {
+        "selected": {
+          "scheme": "expanding",
+          "alpha": 0.5,
+          "validation_qlike": 0.17513137451107563
+        },
+        "candidates": [
+          {
+            "scheme": "expanding",
+            "alpha": 0.0,
+            "validation_qlike": 0.1754223313549773
+          },
+          {
+            "scheme": "expanding",
+            "alpha": 0.25,
+            "validation_qlike": 0.17523736010108065
+          },
+          {
+            "scheme": "expanding",
+            "alpha": 0.5,
+            "validation_qlike": 0.17513137451107563
+          },
+          {
+            "scheme": "expanding",
+            "alpha": 1.0,
+            "validation_qlike": 0.17515981127539498
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 0.0,
+            "validation_qlike": 0.18346907568564935
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 0.25,
+            "validation_qlike": 0.18469805256925054
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 0.5,
+            "validation_qlike": 0.18647532034761255
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 1.0,
+            "validation_qlike": 0.19169986606497175
+          }
+        ]
+      }
+    },
+    "JPM": {
+      "HAR": {
+        "selected": {
+          "scheme": "expanding",
+          "alpha": 1.0,
+          "validation_qlike": 0.160427895674915
+        },
+        "candidates": [
+          {
+            "scheme": "expanding",
+            "alpha": 1.0,
+            "validation_qlike": 0.160427895674915
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 1.0,
+            "validation_qlike": 0.167624644120657
+          }
+        ]
+      },
+      "Static": {
+        "selected": {
+          "scheme": "expanding",
+          "alpha": 1.0,
+          "validation_qlike": 0.14806980884436602
+        },
+        "candidates": [
+          {
+            "scheme": "expanding",
+            "alpha": 1.0,
+            "validation_qlike": 0.14806980884436602
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 1.0,
+            "validation_qlike": 0.15026712707556011
+          }
+        ]
+      },
+      "OrderedLasso_Q": {
+        "selected": {
+          "scheme": "expanding",
+          "alpha": 1.0,
+          "validation_qlike": 0.1455002098561263
+        },
+        "candidates": [
+          {
+            "scheme": "expanding",
+            "alpha": 1.0,
+            "validation_qlike": 0.1455002098561263
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 1.0,
+            "validation_qlike": 0.15610968071690629
+          }
+        ]
+      },
+      "HOAMLR": {
+        "selected": {
+          "scheme": "expanding",
+          "alpha": 1.0,
+          "validation_qlike": 0.14704280777464263
+        },
+        "candidates": [
+          {
+            "scheme": "expanding",
+            "alpha": 0.0,
+            "validation_qlike": 0.14806980884436602
+          },
+          {
+            "scheme": "expanding",
+            "alpha": 0.25,
+            "validation_qlike": 0.14769486892595898
+          },
+          {
+            "scheme": "expanding",
+            "alpha": 0.5,
+            "validation_qlike": 0.1473987495696121
+          },
+          {
+            "scheme": "expanding",
+            "alpha": 1.0,
+            "validation_qlike": 0.14704280777464263
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 0.0,
+            "validation_qlike": 0.15026712707556011
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 0.25,
+            "validation_qlike": 0.15029377971838181
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 0.5,
+            "validation_qlike": 0.1509752094926396
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 1.0,
+            "validation_qlike": 0.15433558176531495
+          }
+        ]
+      }
+    },
+    "KO": {
+      "HAR": {
+        "selected": {
+          "scheme": "expanding",
+          "alpha": 1.0,
+          "validation_qlike": 0.16383919127761915
+        },
+        "candidates": [
+          {
+            "scheme": "expanding",
+            "alpha": 1.0,
+            "validation_qlike": 0.16383919127761915
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 1.0,
+            "validation_qlike": 0.1864896379046091
+          }
+        ]
+      },
+      "Static": {
+        "selected": {
+          "scheme": "expanding",
+          "alpha": 1.0,
+          "validation_qlike": 0.15564069977605985
+        },
+        "candidates": [
+          {
+            "scheme": "expanding",
+            "alpha": 1.0,
+            "validation_qlike": 0.15564069977605985
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 1.0,
+            "validation_qlike": 0.16867663398997446
+          }
+        ]
+      },
+      "OrderedLasso_Q": {
+        "selected": {
+          "scheme": "expanding",
+          "alpha": 1.0,
+          "validation_qlike": 0.15564069977605988
+        },
+        "candidates": [
+          {
+            "scheme": "expanding",
+            "alpha": 1.0,
+            "validation_qlike": 0.15564069977605988
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 1.0,
+            "validation_qlike": 0.16867663398997443
+          }
+        ]
+      },
+      "HOAMLR": {
+        "selected": {
+          "scheme": "expanding",
+          "alpha": 1.0,
+          "validation_qlike": 0.1549753616875712
+        },
+        "candidates": [
+          {
+            "scheme": "expanding",
+            "alpha": 0.0,
+            "validation_qlike": 0.15564069977605985
+          },
+          {
+            "scheme": "expanding",
+            "alpha": 0.25,
+            "validation_qlike": 0.15537851294155292
+          },
+          {
+            "scheme": "expanding",
+            "alpha": 0.5,
+            "validation_qlike": 0.15517952380947847
+          },
+          {
+            "scheme": "expanding",
+            "alpha": 1.0,
+            "validation_qlike": 0.1549753616875712
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 0.0,
+            "validation_qlike": 0.16867663398997446
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 0.25,
+            "validation_qlike": 0.16868309794131583
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 0.5,
+            "validation_qlike": 0.16913189776249968
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 1.0,
+            "validation_qlike": 0.17133327325106446
+          }
+        ]
+      }
+    },
+    "MCD": {
+      "HAR": {
+        "selected": {
+          "scheme": "expanding",
+          "alpha": 1.0,
+          "validation_qlike": 0.14508221122562323
+        },
+        "candidates": [
+          {
+            "scheme": "expanding",
+            "alpha": 1.0,
+            "validation_qlike": 0.14508221122562323
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 1.0,
+            "validation_qlike": 0.1638277860866821
+          }
+        ]
+      },
+      "Static": {
+        "selected": {
+          "scheme": "expanding",
+          "alpha": 1.0,
+          "validation_qlike": 0.13800071529960123
+        },
+        "candidates": [
+          {
+            "scheme": "expanding",
+            "alpha": 1.0,
+            "validation_qlike": 0.13800071529960123
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 1.0,
+            "validation_qlike": 0.1451653112114614
+          }
+        ]
+      },
+      "OrderedLasso_Q": {
+        "selected": {
+          "scheme": "expanding",
+          "alpha": 1.0,
+          "validation_qlike": 0.13800071529960123
+        },
+        "candidates": [
+          {
+            "scheme": "expanding",
+            "alpha": 1.0,
+            "validation_qlike": 0.13800071529960123
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 1.0,
+            "validation_qlike": 0.14516531121146142
+          }
+        ]
+      },
+      "HOAMLR": {
+        "selected": {
+          "scheme": "expanding",
+          "alpha": 1.0,
+          "validation_qlike": 0.1367925526387934
+        },
+        "candidates": [
+          {
+            "scheme": "expanding",
+            "alpha": 0.0,
+            "validation_qlike": 0.13800071529960123
+          },
+          {
+            "scheme": "expanding",
+            "alpha": 0.25,
+            "validation_qlike": 0.13761537134709145
+          },
+          {
+            "scheme": "expanding",
+            "alpha": 0.5,
+            "validation_qlike": 0.13728521537594057
+          },
+          {
+            "scheme": "expanding",
+            "alpha": 1.0,
+            "validation_qlike": 0.1367925526387934
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 0.0,
+            "validation_qlike": 0.1451653112114614
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 0.25,
+            "validation_qlike": 0.1449210238163149
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 0.5,
+            "validation_qlike": 0.14496650150082743
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 1.0,
+            "validation_qlike": 0.14594423024559408
+          }
+        ]
+      }
+    },
+    "MMM": {
+      "HAR": {
+        "selected": {
+          "scheme": "expanding",
+          "alpha": 1.0,
+          "validation_qlike": 0.154247965920063
+        },
+        "candidates": [
+          {
+            "scheme": "expanding",
+            "alpha": 1.0,
+            "validation_qlike": 0.154247965920063
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 1.0,
+            "validation_qlike": 0.1753717095099487
+          }
+        ]
+      },
+      "Static": {
+        "selected": {
+          "scheme": "expanding",
+          "alpha": 1.0,
+          "validation_qlike": 0.14312965161298455
+        },
+        "candidates": [
+          {
+            "scheme": "expanding",
+            "alpha": 1.0,
+            "validation_qlike": 0.14312965161298455
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 1.0,
+            "validation_qlike": 0.14932595813464825
+          }
+        ]
+      },
+      "OrderedLasso_Q": {
+        "selected": {
+          "scheme": "expanding",
+          "alpha": 1.0,
+          "validation_qlike": 0.13988909666632376
+        },
+        "candidates": [
+          {
+            "scheme": "expanding",
+            "alpha": 1.0,
+            "validation_qlike": 0.13988909666632376
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 1.0,
+            "validation_qlike": 0.16004716374910516
+          }
+        ]
+      },
+      "HOAMLR": {
+        "selected": {
+          "scheme": "expanding",
+          "alpha": 0.5,
+          "validation_qlike": 0.13938007350774018
+        },
+        "candidates": [
+          {
+            "scheme": "expanding",
+            "alpha": 0.0,
+            "validation_qlike": 0.14312965161298455
+          },
+          {
+            "scheme": "expanding",
+            "alpha": 0.25,
+            "validation_qlike": 0.1407081904542883
+          },
+          {
+            "scheme": "expanding",
+            "alpha": 0.5,
+            "validation_qlike": 0.13938007350774018
+          },
+          {
+            "scheme": "expanding",
+            "alpha": 1.0,
+            "validation_qlike": 0.14004472824964567
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 0.0,
+            "validation_qlike": 0.14932595813464825
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 0.25,
+            "validation_qlike": 0.14855187411873166
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 0.5,
+            "validation_qlike": 0.1512626740533587
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 1.0,
+            "validation_qlike": 0.16767295404375374
+          }
+        ]
+      }
+    },
+    "MRK": {
+      "HAR": {
+        "selected": {
+          "scheme": "expanding",
+          "alpha": 1.0,
+          "validation_qlike": 0.23310642372214693
+        },
+        "candidates": [
+          {
+            "scheme": "expanding",
+            "alpha": 1.0,
+            "validation_qlike": 0.23310642372214693
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 1.0,
+            "validation_qlike": 0.28658735103335364
+          }
+        ]
+      },
+      "Static": {
+        "selected": {
+          "scheme": "expanding",
+          "alpha": 1.0,
+          "validation_qlike": 0.20456432081586656
+        },
+        "candidates": [
+          {
+            "scheme": "expanding",
+            "alpha": 1.0,
+            "validation_qlike": 0.20456432081586656
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 1.0,
+            "validation_qlike": 0.21956302566887329
+          }
+        ]
+      },
+      "OrderedLasso_Q": {
+        "selected": {
+          "scheme": "expanding",
+          "alpha": 1.0,
+          "validation_qlike": 0.20456432081586656
+        },
+        "candidates": [
+          {
+            "scheme": "expanding",
+            "alpha": 1.0,
+            "validation_qlike": 0.20456432081586656
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 1.0,
+            "validation_qlike": 0.21956302566887337
+          }
+        ]
+      },
+      "HOAMLR": {
+        "selected": {
+          "scheme": "expanding",
+          "alpha": 0.25,
+          "validation_qlike": 0.20407768402763088
+        },
+        "candidates": [
+          {
+            "scheme": "expanding",
+            "alpha": 0.0,
+            "validation_qlike": 0.20456432081586656
+          },
+          {
+            "scheme": "expanding",
+            "alpha": 0.25,
+            "validation_qlike": 0.20407768402763088
+          },
+          {
+            "scheme": "expanding",
+            "alpha": 0.5,
+            "validation_qlike": 0.20407680852438578
+          },
+          {
+            "scheme": "expanding",
+            "alpha": 1.0,
+            "validation_qlike": 0.20558090963435044
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 0.0,
+            "validation_qlike": 0.21956302566887329
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 0.25,
+            "validation_qlike": 0.21897605724000835
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 0.5,
+            "validation_qlike": 0.22058222986667922
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 1.0,
+            "validation_qlike": 0.23021781305155006
+          }
+        ]
+      }
+    },
+    "MSFT": {
+      "HAR": {
+        "selected": {
+          "scheme": "expanding",
+          "alpha": 1.0,
+          "validation_qlike": 0.13383107386990603
+        },
+        "candidates": [
+          {
+            "scheme": "expanding",
+            "alpha": 1.0,
+            "validation_qlike": 0.13383107386990603
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 1.0,
+            "validation_qlike": 0.14508946079131615
+          }
+        ]
+      },
+      "Static": {
+        "selected": {
+          "scheme": "expanding",
+          "alpha": 1.0,
+          "validation_qlike": 0.12550055951127212
+        },
+        "candidates": [
+          {
+            "scheme": "expanding",
+            "alpha": 1.0,
+            "validation_qlike": 0.12550055951127212
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 1.0,
+            "validation_qlike": 0.13020126213450256
+          }
+        ]
+      },
+      "OrderedLasso_Q": {
+        "selected": {
+          "scheme": "expanding",
+          "alpha": 1.0,
+          "validation_qlike": 0.12550055951127212
+        },
+        "candidates": [
+          {
+            "scheme": "expanding",
+            "alpha": 1.0,
+            "validation_qlike": 0.12550055951127212
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 1.0,
+            "validation_qlike": 0.13020126213450253
+          }
+        ]
+      },
+      "HOAMLR": {
+        "selected": {
+          "scheme": "expanding",
+          "alpha": 1.0,
+          "validation_qlike": 0.12498142519825758
+        },
+        "candidates": [
+          {
+            "scheme": "expanding",
+            "alpha": 0.0,
+            "validation_qlike": 0.12550055951127212
+          },
+          {
+            "scheme": "expanding",
+            "alpha": 0.25,
+            "validation_qlike": 0.1253007019503591
+          },
+          {
+            "scheme": "expanding",
+            "alpha": 0.5,
+            "validation_qlike": 0.1251477106297397
+          },
+          {
+            "scheme": "expanding",
+            "alpha": 1.0,
+            "validation_qlike": 0.12498142519825758
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 0.0,
+            "validation_qlike": 0.13020126213450256
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 0.25,
+            "validation_qlike": 0.12983319187456485
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 0.5,
+            "validation_qlike": 0.12962990201326166
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 1.0,
+            "validation_qlike": 0.12971285672892488
+          }
+        ]
+      }
+    },
+    "NKE": {
+      "HAR": {
+        "selected": {
+          "scheme": "expanding",
+          "alpha": 1.0,
+          "validation_qlike": 0.14791054907296813
+        },
+        "candidates": [
+          {
+            "scheme": "expanding",
+            "alpha": 1.0,
+            "validation_qlike": 0.14791054907296813
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 1.0,
+            "validation_qlike": 0.17464035771276012
+          }
+        ]
+      },
+      "Static": {
+        "selected": {
+          "scheme": "expanding",
+          "alpha": 1.0,
+          "validation_qlike": 0.13352706017639338
+        },
+        "candidates": [
+          {
+            "scheme": "expanding",
+            "alpha": 1.0,
+            "validation_qlike": 0.13352706017639338
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 1.0,
+            "validation_qlike": 0.14474864709623214
+          }
+        ]
+      },
+      "OrderedLasso_Q": {
+        "selected": {
+          "scheme": "expanding",
+          "alpha": 1.0,
+          "validation_qlike": 0.13352706017639338
+        },
+        "candidates": [
+          {
+            "scheme": "expanding",
+            "alpha": 1.0,
+            "validation_qlike": 0.13352706017639338
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 1.0,
+            "validation_qlike": 0.1447486470962321
+          }
+        ]
+      },
+      "HOAMLR": {
+        "selected": {
+          "scheme": "expanding",
+          "alpha": 0.5,
+          "validation_qlike": 0.13220770875418425
+        },
+        "candidates": [
+          {
+            "scheme": "expanding",
+            "alpha": 0.0,
+            "validation_qlike": 0.13352706017639338
+          },
+          {
+            "scheme": "expanding",
+            "alpha": 0.25,
+            "validation_qlike": 0.1326363686119508
+          },
+          {
+            "scheme": "expanding",
+            "alpha": 0.5,
+            "validation_qlike": 0.13220770875418425
+          },
+          {
+            "scheme": "expanding",
+            "alpha": 1.0,
+            "validation_qlike": 0.13273896302108154
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 0.0,
+            "validation_qlike": 0.14474864709623214
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 0.25,
+            "validation_qlike": 0.14445358614734718
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 0.5,
+            "validation_qlike": 0.14458755638473694
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 1.0,
+            "validation_qlike": 0.14611867624386218
+          }
+        ]
+      }
+    },
+    "PFE": {
+      "HAR": {
+        "selected": {
+          "scheme": "expanding",
+          "alpha": 1.0,
+          "validation_qlike": 0.12310737945879027
+        },
+        "candidates": [
+          {
+            "scheme": "expanding",
+            "alpha": 1.0,
+            "validation_qlike": 0.12310737945879027
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 1.0,
+            "validation_qlike": 0.1519059161091629
+          }
+        ]
+      },
+      "Static": {
+        "selected": {
+          "scheme": "expanding",
+          "alpha": 1.0,
+          "validation_qlike": 0.11410719715966061
+        },
+        "candidates": [
+          {
+            "scheme": "expanding",
+            "alpha": 1.0,
+            "validation_qlike": 0.11410719715966061
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 1.0,
+            "validation_qlike": 0.12645547079271843
+          }
+        ]
+      },
+      "OrderedLasso_Q": {
+        "selected": {
+          "scheme": "expanding",
+          "alpha": 1.0,
+          "validation_qlike": 0.11394220272944745
+        },
+        "candidates": [
+          {
+            "scheme": "expanding",
+            "alpha": 1.0,
+            "validation_qlike": 0.11394220272944745
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 1.0,
+            "validation_qlike": 0.11643039631978809
+          }
+        ]
+      },
+      "HOAMLR": {
+        "selected": {
+          "scheme": "expanding",
+          "alpha": 0.25,
+          "validation_qlike": 0.11407073078486031
+        },
+        "candidates": [
+          {
+            "scheme": "expanding",
+            "alpha": 0.0,
+            "validation_qlike": 0.11410719715966061
+          },
+          {
+            "scheme": "expanding",
+            "alpha": 0.25,
+            "validation_qlike": 0.11407073078486031
+          },
+          {
+            "scheme": "expanding",
+            "alpha": 0.5,
+            "validation_qlike": 0.11421472113311684
+          },
+          {
+            "scheme": "expanding",
+            "alpha": 1.0,
+            "validation_qlike": 0.11504975692726042
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 0.0,
+            "validation_qlike": 0.12645547079271843
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 0.25,
+            "validation_qlike": 0.12511617675782635
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 0.5,
+            "validation_qlike": 0.12453676857247116
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 1.0,
+            "validation_qlike": 0.12567815295826948
+          }
+        ]
+      }
+    },
+    "PG": {
+      "HAR": {
+        "selected": {
+          "scheme": "expanding",
+          "alpha": 1.0,
+          "validation_qlike": 0.14988145967653368
+        },
+        "candidates": [
+          {
+            "scheme": "expanding",
+            "alpha": 1.0,
+            "validation_qlike": 0.14988145967653368
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 1.0,
+            "validation_qlike": 0.18621527807321447
+          }
+        ]
+      },
+      "Static": {
+        "selected": {
+          "scheme": "expanding",
+          "alpha": 1.0,
+          "validation_qlike": 0.14181693048109423
+        },
+        "candidates": [
+          {
+            "scheme": "expanding",
+            "alpha": 1.0,
+            "validation_qlike": 0.14181693048109423
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 1.0,
+            "validation_qlike": 0.16017997576459234
+          }
+        ]
+      },
+      "OrderedLasso_Q": {
+        "selected": {
+          "scheme": "expanding",
+          "alpha": 1.0,
+          "validation_qlike": 0.1420328434414124
+        },
+        "candidates": [
+          {
+            "scheme": "expanding",
+            "alpha": 1.0,
+            "validation_qlike": 0.1420328434414124
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 1.0,
+            "validation_qlike": 0.15194769185408483
+          }
+        ]
+      },
+      "HOAMLR": {
+        "selected": {
+          "scheme": "expanding",
+          "alpha": 0.0,
+          "validation_qlike": 0.14181693048109423
+        },
+        "candidates": [
+          {
+            "scheme": "expanding",
+            "alpha": 0.0,
+            "validation_qlike": 0.14181693048109423
+          },
+          {
+            "scheme": "expanding",
+            "alpha": 0.25,
+            "validation_qlike": 0.1418755315311685
+          },
+          {
+            "scheme": "expanding",
+            "alpha": 0.5,
+            "validation_qlike": 0.141961199811284
+          },
+          {
+            "scheme": "expanding",
+            "alpha": 1.0,
+            "validation_qlike": 0.14221449287055285
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 0.0,
+            "validation_qlike": 0.16017997576459234
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 0.25,
+            "validation_qlike": 0.16020746976102135
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 0.5,
+            "validation_qlike": 0.16060055529178374
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 1.0,
+            "validation_qlike": 0.1625080006527981
+          }
+        ]
+      }
+    },
+    "TRV": {
+      "HAR": {
+        "selected": {
+          "scheme": "expanding",
+          "alpha": 1.0,
+          "validation_qlike": 0.1884433582374308
+        },
+        "candidates": [
+          {
+            "scheme": "expanding",
+            "alpha": 1.0,
+            "validation_qlike": 0.1884433582374308
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 1.0,
+            "validation_qlike": 0.2220746291085128
+          }
+        ]
+      },
+      "Static": {
+        "selected": {
+          "scheme": "expanding",
+          "alpha": 1.0,
+          "validation_qlike": 0.1703664687195462
+        },
+        "candidates": [
+          {
+            "scheme": "expanding",
+            "alpha": 1.0,
+            "validation_qlike": 0.1703664687195462
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 1.0,
+            "validation_qlike": 0.1832368196777028
+          }
+        ]
+      },
+      "OrderedLasso_Q": {
+        "selected": {
+          "scheme": "expanding",
+          "alpha": 1.0,
+          "validation_qlike": 0.1703664687195462
+        },
+        "candidates": [
+          {
+            "scheme": "expanding",
+            "alpha": 1.0,
+            "validation_qlike": 0.1703664687195462
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 1.0,
+            "validation_qlike": 0.18323681967770275
+          }
+        ]
+      },
+      "HOAMLR": {
+        "selected": {
+          "scheme": "expanding",
+          "alpha": 0.25,
+          "validation_qlike": 0.1700370371434771
+        },
+        "candidates": [
+          {
+            "scheme": "expanding",
+            "alpha": 0.0,
+            "validation_qlike": 0.1703664687195462
+          },
+          {
+            "scheme": "expanding",
+            "alpha": 0.25,
+            "validation_qlike": 0.1700370371434771
+          },
+          {
+            "scheme": "expanding",
+            "alpha": 0.5,
+            "validation_qlike": 0.17018123521868395
+          },
+          {
+            "scheme": "expanding",
+            "alpha": 1.0,
+            "validation_qlike": 0.17193709037035187
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 0.0,
+            "validation_qlike": 0.1832368196777028
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 0.25,
+            "validation_qlike": 0.18323769504486478
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 0.5,
+            "validation_qlike": 0.18486274874266068
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 1.0,
+            "validation_qlike": 0.1932218099151596
+          }
+        ]
+      }
+    },
+    "UNH": {
+      "HAR": {
+        "selected": {
+          "scheme": "expanding",
+          "alpha": 1.0,
+          "validation_qlike": 0.207510392840482
+        },
+        "candidates": [
+          {
+            "scheme": "expanding",
+            "alpha": 1.0,
+            "validation_qlike": 0.207510392840482
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 1.0,
+            "validation_qlike": 0.2371552359206203
+          }
+        ]
+      },
+      "Static": {
+        "selected": {
+          "scheme": "expanding",
+          "alpha": 1.0,
+          "validation_qlike": 0.18125474219076787
+        },
+        "candidates": [
+          {
+            "scheme": "expanding",
+            "alpha": 1.0,
+            "validation_qlike": 0.18125474219076787
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 1.0,
+            "validation_qlike": 0.18835096840045878
+          }
+        ]
+      },
+      "OrderedLasso_Q": {
+        "selected": {
+          "scheme": "expanding",
+          "alpha": 1.0,
+          "validation_qlike": 0.17983995969269873
+        },
+        "candidates": [
+          {
+            "scheme": "expanding",
+            "alpha": 1.0,
+            "validation_qlike": 0.17983995969269873
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 1.0,
+            "validation_qlike": 0.1875501484586475
+          }
+        ]
+      },
+      "HOAMLR": {
+        "selected": {
+          "scheme": "expanding",
+          "alpha": 0.5,
+          "validation_qlike": 0.18046899049421208
+        },
+        "candidates": [
+          {
+            "scheme": "expanding",
+            "alpha": 0.0,
+            "validation_qlike": 0.18125474219076787
+          },
+          {
+            "scheme": "expanding",
+            "alpha": 0.25,
+            "validation_qlike": 0.18056905694264194
+          },
+          {
+            "scheme": "expanding",
+            "alpha": 0.5,
+            "validation_qlike": 0.18046899049421208
+          },
+          {
+            "scheme": "expanding",
+            "alpha": 1.0,
+            "validation_qlike": 0.18204147025701176
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 0.0,
+            "validation_qlike": 0.18835096840045878
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 0.25,
+            "validation_qlike": 0.1872748063355623
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 0.5,
+            "validation_qlike": 0.18810231108362355
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 1.0,
+            "validation_qlike": 0.19585776691046664
+          }
+        ]
+      }
+    },
+    "UTX": {
+      "HAR": {
+        "selected": {
+          "scheme": "expanding",
+          "alpha": 1.0,
+          "validation_qlike": 0.15212841081627226
+        },
+        "candidates": [
+          {
+            "scheme": "expanding",
+            "alpha": 1.0,
+            "validation_qlike": 0.15212841081627226
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 1.0,
+            "validation_qlike": 0.17144678166317898
+          }
+        ]
+      },
+      "Static": {
+        "selected": {
+          "scheme": "expanding",
+          "alpha": 1.0,
+          "validation_qlike": 0.14248230518838173
+        },
+        "candidates": [
+          {
+            "scheme": "expanding",
+            "alpha": 1.0,
+            "validation_qlike": 0.14248230518838173
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 1.0,
+            "validation_qlike": 0.1500168126469422
+          }
+        ]
+      },
+      "OrderedLasso_Q": {
+        "selected": {
+          "scheme": "expanding",
+          "alpha": 1.0,
+          "validation_qlike": 0.14231290271067795
+        },
+        "candidates": [
+          {
+            "scheme": "expanding",
+            "alpha": 1.0,
+            "validation_qlike": 0.14231290271067795
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 1.0,
+            "validation_qlike": 0.14632698011105721
+          }
+        ]
+      },
+      "HOAMLR": {
+        "selected": {
+          "scheme": "expanding",
+          "alpha": 1.0,
+          "validation_qlike": 0.14205768090940135
+        },
+        "candidates": [
+          {
+            "scheme": "expanding",
+            "alpha": 0.0,
+            "validation_qlike": 0.14248230518838173
+          },
+          {
+            "scheme": "expanding",
+            "alpha": 0.25,
+            "validation_qlike": 0.14230837778296535
+          },
+          {
+            "scheme": "expanding",
+            "alpha": 0.5,
+            "validation_qlike": 0.14217953083260942
+          },
+          {
+            "scheme": "expanding",
+            "alpha": 1.0,
+            "validation_qlike": 0.14205768090940135
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 0.0,
+            "validation_qlike": 0.1500168126469422
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 0.25,
+            "validation_qlike": 0.14931048188089416
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 0.5,
+            "validation_qlike": 0.14888398032837308
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 1.0,
+            "validation_qlike": 0.14887940315245812
+          }
+        ]
+      }
+    },
+    "VZ": {
+      "HAR": {
+        "selected": {
+          "scheme": "expanding",
+          "alpha": 1.0,
+          "validation_qlike": 0.15973985850913883
+        },
+        "candidates": [
+          {
+            "scheme": "expanding",
+            "alpha": 1.0,
+            "validation_qlike": 0.15973985850913883
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 1.0,
+            "validation_qlike": 0.17419538812514818
+          }
+        ]
+      },
+      "Static": {
+        "selected": {
+          "scheme": "expanding",
+          "alpha": 1.0,
+          "validation_qlike": 0.14858388776961898
+        },
+        "candidates": [
+          {
+            "scheme": "expanding",
+            "alpha": 1.0,
+            "validation_qlike": 0.14858388776961898
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 1.0,
+            "validation_qlike": 0.15446170434520592
+          }
+        ]
+      },
+      "OrderedLasso_Q": {
+        "selected": {
+          "scheme": "expanding",
+          "alpha": 1.0,
+          "validation_qlike": 0.148583887769619
+        },
+        "candidates": [
+          {
+            "scheme": "expanding",
+            "alpha": 1.0,
+            "validation_qlike": 0.148583887769619
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 1.0,
+            "validation_qlike": 0.15446170434520587
+          }
+        ]
+      },
+      "HOAMLR": {
+        "selected": {
+          "scheme": "expanding",
+          "alpha": 1.0,
+          "validation_qlike": 0.14794211005373425
+        },
+        "candidates": [
+          {
+            "scheme": "expanding",
+            "alpha": 0.0,
+            "validation_qlike": 0.14858388776961898
+          },
+          {
+            "scheme": "expanding",
+            "alpha": 0.25,
+            "validation_qlike": 0.14828228557830486
+          },
+          {
+            "scheme": "expanding",
+            "alpha": 0.5,
+            "validation_qlike": 0.14807374530178055
+          },
+          {
+            "scheme": "expanding",
+            "alpha": 1.0,
+            "validation_qlike": 0.14794211005373425
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 0.0,
+            "validation_qlike": 0.15446170434520592
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 0.25,
+            "validation_qlike": 0.1540076391439642
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 0.5,
+            "validation_qlike": 0.15391362481895945
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 1.0,
+            "validation_qlike": 0.15479821885967532
+          }
+        ]
+      }
+    },
+    "WMT": {
+      "HAR": {
+        "selected": {
+          "scheme": "expanding",
+          "alpha": 1.0,
+          "validation_qlike": 0.13709693438955875
+        },
+        "candidates": [
+          {
+            "scheme": "expanding",
+            "alpha": 1.0,
+            "validation_qlike": 0.13709693438955875
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 1.0,
+            "validation_qlike": 0.157882253538728
+          }
+        ]
+      },
+      "Static": {
+        "selected": {
+          "scheme": "expanding",
+          "alpha": 1.0,
+          "validation_qlike": 0.13037563202672842
+        },
+        "candidates": [
+          {
+            "scheme": "expanding",
+            "alpha": 1.0,
+            "validation_qlike": 0.13037563202672842
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 1.0,
+            "validation_qlike": 0.13882992436741826
+          }
+        ]
+      },
+      "OrderedLasso_Q": {
+        "selected": {
+          "scheme": "expanding",
+          "alpha": 1.0,
+          "validation_qlike": 0.12995616095572785
+        },
+        "candidates": [
+          {
+            "scheme": "expanding",
+            "alpha": 1.0,
+            "validation_qlike": 0.12995616095572785
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 1.0,
+            "validation_qlike": 0.13807778352219818
+          }
+        ]
+      },
+      "HOAMLR": {
+        "selected": {
+          "scheme": "expanding",
+          "alpha": 1.0,
+          "validation_qlike": 0.12979513199596696
+        },
+        "candidates": [
+          {
+            "scheme": "expanding",
+            "alpha": 0.0,
+            "validation_qlike": 0.13037563202672842
+          },
+          {
+            "scheme": "expanding",
+            "alpha": 0.25,
+            "validation_qlike": 0.13015054883452692
+          },
+          {
+            "scheme": "expanding",
+            "alpha": 0.5,
+            "validation_qlike": 0.12997854364463055
+          },
+          {
+            "scheme": "expanding",
+            "alpha": 1.0,
+            "validation_qlike": 0.12979513199596696
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 0.0,
+            "validation_qlike": 0.13882992436741826
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 0.25,
+            "validation_qlike": 0.13845757496482405
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 0.5,
+            "validation_qlike": 0.13835318832384547
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 1.0,
+            "validation_qlike": 0.13894749177225796
+          }
+        ]
+      }
+    },
+    "XOM": {
+      "HAR": {
+        "selected": {
+          "scheme": "expanding",
+          "alpha": 1.0,
+          "validation_qlike": 0.15187175287900265
+        },
+        "candidates": [
+          {
+            "scheme": "expanding",
+            "alpha": 1.0,
+            "validation_qlike": 0.15187175287900265
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 1.0,
+            "validation_qlike": 0.15963825342964322
+          }
+        ]
+      },
+      "Static": {
+        "selected": {
+          "scheme": "rolling1000",
+          "alpha": 1.0,
+          "validation_qlike": 0.14262221674172823
+        },
+        "candidates": [
+          {
+            "scheme": "expanding",
+            "alpha": 1.0,
+            "validation_qlike": 0.14373602144308587
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 1.0,
+            "validation_qlike": 0.14262221674172823
+          }
+        ]
+      },
+      "OrderedLasso_Q": {
+        "selected": {
+          "scheme": "rolling1000",
+          "alpha": 1.0,
+          "validation_qlike": 0.14262221674172826
+        },
+        "candidates": [
+          {
+            "scheme": "expanding",
+            "alpha": 1.0,
+            "validation_qlike": 0.14373602144308592
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 1.0,
+            "validation_qlike": 0.14262221674172826
+          }
+        ]
+      },
+      "HOAMLR": {
+        "selected": {
+          "scheme": "rolling1000",
+          "alpha": 0.25,
+          "validation_qlike": 0.14252526631954268
+        },
+        "candidates": [
+          {
+            "scheme": "expanding",
+            "alpha": 0.0,
+            "validation_qlike": 0.14373602144308587
+          },
+          {
+            "scheme": "expanding",
+            "alpha": 0.25,
+            "validation_qlike": 0.1437298609238101
+          },
+          {
+            "scheme": "expanding",
+            "alpha": 0.5,
+            "validation_qlike": 0.14372436223398052
+          },
+          {
+            "scheme": "expanding",
+            "alpha": 1.0,
+            "validation_qlike": 0.14371535167167676
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 0.0,
+            "validation_qlike": 0.14262221674172823
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 0.25,
+            "validation_qlike": 0.14252526631954268
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 0.5,
+            "validation_qlike": 0.14263528819939505
+          },
+          {
+            "scheme": "rolling1000",
+            "alpha": 1.0,
+            "validation_qlike": 0.14344155542310122
+          }
+        ]
+      }
+    }
+  },
+  "penalties": {
+    "AXP": {
+      "HOAMLR": {
+        "candidate": 0,
+        "lambdas": [
+          0.01,
+          0.001,
+          0.0001
+        ],
+        "strength": [
+          0.01,
+          0.001,
+          0.0001
+        ],
+        "validation_qlike": 0.1337657662338677,
+        "converged": true,
+        "gradient_inf": 1.0508372155141991e-07,
+        "objective": 0.14720521864352634,
+        "iterations": 26,
+        "fallback": false,
+        "seconds": 0.04429450538009405,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+        "trace": [
+          {
+            "objective": 0.14741024772486874,
+            "gradient_inf": 0.017814694006444892
+          },
+          {
+            "objective": 0.14720521864352634,
+            "gradient_inf": 1.0508372155141991e-07
+          }
+        ]
+      },
+      "OrderedLasso_Q": {
+        "candidate": 5,
+        "ratio": 0.06660846290809158,
+        "l1_ratio": 1.0,
+        "l1": 0.002507827027230186,
+        "l2": 0.0,
+        "lambda_max": 0.037650276222265674,
+        "strength": [
+          0.002507827027230186,
+          1.0
+        ],
+        "validation_qlike": 0.13298696612792943,
+        "converged": true,
+        "projected_gradient_inf": 1.3412845189424497e-06,
+        "objective": 0.14684912771566494,
+        "iterations": 3,
+        "seconds": 0.00701272115111351,
+        "solver": "KKT working-set projected Newton with OSQP subproblems",
+        "history": [
+          {
+            "iteration": 0,
+            "objective": 0.14692708679722705,
+            "projected_gradient_inf": 0.0018067514678527241
+          },
+          {
+            "iteration": 1,
+            "objective": 0.14685173960168973,
+            "projected_gradient_inf": 0.0008726751284139278
+          },
+          {
+            "iteration": 2,
+            "objective": 0.14684912771566494,
+            "projected_gradient_inf": 1.3412845189424497e-06
+          }
+        ]
+      }
+    },
+    "BA": {
+      "HOAMLR": {
+        "candidate": 4,
+        "lambdas": [
+          0.01,
+          0,
+          0.0001
+        ],
+        "strength": [
+          0.01,
+          0,
+          0.0001
+        ],
+        "validation_qlike": 0.15239415620245317,
+        "converged": true,
+        "gradient_inf": 1.6483233837040739e-06,
+        "objective": 0.12363905485113444,
+        "iterations": 34,
+        "fallback": false,
+        "seconds": 0.0366999339312315,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+        "trace": [
+          {
+            "objective": 0.12363911061917937,
+            "gradient_inf": 0.0001949890134501312
+          },
+          {
+            "objective": 0.12363905489033833,
+            "gradient_inf": 1.1341766272858315e-05
+          }
+        ]
+      },
+      "OrderedLasso_Q": {
+        "candidate": 0,
+        "ratio": 1.0,
+        "l1_ratio": 1.0,
+        "l1": 0.04551024622965006,
+        "l2": 0.0,
+        "lambda_max": 0.04551024622965006,
+        "strength": [
+          0.04551024622965006,
+          1.0
+        ],
+        "validation_qlike": 0.15370351887617711,
+        "converged": true,
+        "projected_gradient_inf": 0.0,
+        "objective": 0.12380770302221492,
+        "iterations": 1,
+        "seconds": 0.0028694411739706993,
+        "solver": "KKT working-set projected Newton with OSQP subproblems",
+        "history": [
+          {
+            "iteration": 0,
+            "objective": 0.12380770302221492,
+            "projected_gradient_inf": 0.0
+          }
+        ]
+      }
+    },
+    "CAT": {
+      "HOAMLR": {
+        "candidate": 0,
+        "lambdas": [
+          0.01,
+          0.001,
+          0.0001
+        ],
+        "strength": [
+          0.01,
+          0.001,
+          0.0001
+        ],
+        "validation_qlike": 0.13071272460538555,
+        "converged": true,
+        "gradient_inf": 3.091280852080729e-06,
+        "objective": 0.11883751763310509,
+        "iterations": 65,
+        "fallback": false,
+        "seconds": 0.08771530352532864,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+        "trace": [
+          {
+            "objective": 0.11896682815522035,
+            "gradient_inf": 0.011875943338837317
+          },
+          {
+            "objective": 0.11883840179244587,
+            "gradient_inf": 0.001286596235544544
+          },
+          {
+            "objective": 0.11883751772535611,
+            "gradient_inf": 3.604068698323603e-05
+          }
+        ]
+      },
+      "OrderedLasso_Q": {
+        "candidate": 5,
+        "ratio": 0.06660846290809158,
+        "l1_ratio": 1.0,
+        "l1": 0.0009341666278998357,
+        "l2": 0.0,
+        "lambda_max": 0.014024743810539926,
+        "strength": [
+          0.0009341666278998357,
+          1.0
+        ],
+        "validation_qlike": 0.12713348612620642,
+        "converged": true,
+        "projected_gradient_inf": 9.267923292810565e-06,
+        "objective": 0.11757721433102482,
+        "iterations": 2,
+        "seconds": 0.022926034405827522,
+        "solver": "KKT working-set projected Newton with OSQP subproblems",
+        "history": [
+          {
+            "iteration": 0,
+            "objective": 0.11771665742227758,
+            "projected_gradient_inf": 0.0006717333371552047
+          },
+          {
+            "iteration": 1,
+            "objective": 0.11757721433102482,
+            "projected_gradient_inf": 9.267923292810565e-06
+          }
+        ]
+      }
+    },
+    "CSCO": {
+      "HOAMLR": {
+        "candidate": 4,
+        "lambdas": [
+          0.01,
+          0,
+          0.0001
+        ],
+        "strength": [
+          0.01,
+          0,
+          0.0001
+        ],
+        "validation_qlike": 0.12985863770689615,
+        "converged": true,
+        "gradient_inf": 2.0323547876826414e-06,
+        "objective": 0.12295721767591139,
+        "iterations": 28,
+        "fallback": false,
+        "seconds": 0.04363454785197973,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+        "trace": [
+          {
+            "objective": 0.12295737325560492,
+            "gradient_inf": 0.0006799451337807555
+          },
+          {
+            "objective": 0.12295721767678859,
+            "gradient_inf": 1.5902737245006293e-06
+          }
+        ]
+      },
+      "OrderedLasso_Q": {
+        "candidate": 0,
+        "ratio": 1.0,
+        "l1_ratio": 1.0,
+        "l1": 0.049359309409796,
+        "l2": 0.0,
+        "lambda_max": 0.049359309409796,
+        "strength": [
+          0.049359309409796,
+          1.0
+        ],
+        "validation_qlike": 0.13081522970036044,
+        "converged": true,
+        "projected_gradient_inf": 0.0,
+        "objective": 0.12330523816618512,
+        "iterations": 1,
+        "seconds": 0.006182915531098843,
+        "solver": "KKT working-set projected Newton with OSQP subproblems",
+        "history": [
+          {
+            "iteration": 0,
+            "objective": 0.12330523816618512,
+            "projected_gradient_inf": 0.0
+          }
+        ]
+      }
+    },
+    "CVX": {
+      "HOAMLR": {
+        "candidate": 0,
+        "lambdas": [
+          0.01,
+          0.001,
+          0.0001
+        ],
+        "strength": [
+          0.01,
+          0.001,
+          0.0001
+        ],
+        "validation_qlike": 0.12632953524184906,
+        "converged": true,
+        "gradient_inf": 1.7415132489387132e-06,
+        "objective": 0.11003734306655438,
+        "iterations": 59,
+        "fallback": false,
+        "seconds": 0.038357771933078766,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+        "trace": [
+          {
+            "objective": 0.1100771093700398,
+            "gradient_inf": 0.009932775956525383
+          },
+          {
+            "objective": 0.11003740741617511,
+            "gradient_inf": 0.001465253844027534
+          },
+          {
+            "objective": 0.11003734306873054,
+            "gradient_inf": 5.427732233535628e-06
+          }
+        ]
+      },
+      "OrderedLasso_Q": {
+        "candidate": 5,
+        "ratio": 0.06660846290809158,
+        "l1_ratio": 1.0,
+        "l1": 0.0006730616897295013,
+        "l2": 0.0,
+        "lambda_max": 0.010104747360079646,
+        "strength": [
+          0.0006730616897295013,
+          1.0
+        ],
+        "validation_qlike": 0.12407557675717171,
+        "converged": true,
+        "projected_gradient_inf": 2.247406968580723e-07,
+        "objective": 0.10834178927408025,
+        "iterations": 3,
+        "seconds": 0.023458953015506268,
+        "solver": "KKT working-set projected Newton with OSQP subproblems",
+        "history": [
+          {
+            "iteration": 0,
+            "objective": 0.1086303140455798,
+            "projected_gradient_inf": 0.0004855567923491358
+          },
+          {
+            "iteration": 1,
+            "objective": 0.10834634992360881,
+            "projected_gradient_inf": 0.0005629852422213498
+          },
+          {
+            "iteration": 2,
+            "objective": 0.10834178927408025,
+            "projected_gradient_inf": 2.247406968580723e-07
+          }
+        ]
+      }
+    },
+    "DD": {
+      "HOAMLR": {
+        "candidate": 4,
+        "lambdas": [
+          0.01,
+          0,
+          0.0001
+        ],
+        "strength": [
+          0.01,
+          0,
+          0.0001
+        ],
+        "validation_qlike": 0.14631817372624636,
+        "converged": true,
+        "gradient_inf": 3.881137042097138e-07,
+        "objective": 0.12560774673460162,
+        "iterations": 20,
+        "fallback": false,
+        "seconds": 0.0130036361515522,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+        "trace": [
+          {
+            "objective": 0.12560823163838078,
+            "gradient_inf": 0.00041357372590398317
+          }
+        ]
+      },
+      "OrderedLasso_Q": {
+        "candidate": 0,
+        "ratio": 1.0,
+        "l1_ratio": 1.0,
+        "l1": 0.035978597309553995,
+        "l2": 0.0,
+        "lambda_max": 0.035978597309553995,
+        "strength": [
+          0.035978597309553995,
+          1.0
+        ],
+        "validation_qlike": 0.14834774999992534,
+        "converged": true,
+        "projected_gradient_inf": 0.0,
+        "objective": 0.12673598832227204,
+        "iterations": 1,
+        "seconds": 0.0014015985652804375,
+        "solver": "KKT working-set projected Newton with OSQP subproblems",
+        "history": [
+          {
+            "iteration": 0,
+            "objective": 0.12673598832227204,
+            "projected_gradient_inf": 0.0
+          }
+        ]
+      }
+    },
+    "DIS": {
+      "HOAMLR": {
+        "candidate": 4,
+        "lambdas": [
+          0.01,
+          0,
+          0.0001
+        ],
+        "strength": [
+          0.01,
+          0,
+          0.0001
+        ],
+        "validation_qlike": 0.11701238118051903,
+        "converged": true,
+        "gradient_inf": 1.4578696333608296e-06,
+        "objective": 0.12944461060509374,
+        "iterations": 40,
+        "fallback": false,
+        "seconds": 0.03604261111468077,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+        "trace": [
+          {
+            "objective": 0.12944474583898788,
+            "gradient_inf": 0.0005667162413923316
+          },
+          {
+            "objective": 0.12944461068009094,
+            "gradient_inf": 8.495301966828135e-06
+          }
+        ]
+      },
+      "OrderedLasso_Q": {
+        "candidate": 1,
+        "ratio": 0.5817091329374359,
+        "l1_ratio": 1.0,
+        "l1": 0.011324069051451746,
+        "l2": 0.0,
+        "lambda_max": 0.019466892318277692,
+        "strength": [
+          0.011324069051451746,
+          1.0
+        ],
+        "validation_qlike": 0.11746216622462939,
+        "converged": true,
+        "projected_gradient_inf": 7.95992717572691e-09,
+        "objective": 0.12956791531191506,
+        "iterations": 3,
+        "seconds": 0.00570171233266592,
+        "solver": "KKT working-set projected Newton with OSQP subproblems",
+        "history": [
+          {
+            "iteration": 0,
+            "objective": 0.1296083346256393,
+            "projected_gradient_inf": 0.008142823266825945
+          },
+          {
+            "iteration": 1,
+            "objective": 0.1295679192935633,
+            "projected_gradient_inf": 8.129075387145433e-05
+          },
+          {
+            "iteration": 2,
+            "objective": 0.12956791531191506,
+            "projected_gradient_inf": 7.95992717572691e-09
+          }
+        ]
+      }
+    },
+    "GE": {
+      "HOAMLR": {
+        "candidate": 4,
+        "lambdas": [
+          0.01,
+          0,
+          0.0001
+        ],
+        "strength": [
+          0.01,
+          0,
+          0.0001
+        ],
+        "validation_qlike": 0.1752878265018288,
+        "converged": true,
+        "gradient_inf": 2.984972586611437e-07,
+        "objective": 0.1256379796835011,
+        "iterations": 25,
+        "fallback": false,
+        "seconds": 0.01530755590647459,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+        "trace": [
+          {
+            "objective": 0.125638149689694,
+            "gradient_inf": 0.0002690536325381278
+          }
+        ]
+      },
+      "OrderedLasso_Q": {
+        "candidate": 9,
+        "ratio": 0.007626985859023444,
+        "l1_ratio": 1.0,
+        "l1": 0.0003476388645441663,
+        "l2": 0.0,
+        "lambda_max": 0.04558011132705546,
+        "strength": [
+          0.0003476388645441663,
+          1.0
+        ],
+        "validation_qlike": 0.17502791252951083,
+        "converged": true,
+        "projected_gradient_inf": 1.9817053557580344e-06,
+        "objective": 0.12098406823908846,
+        "iterations": 3,
+        "seconds": 0.03685848135501146,
+        "solver": "KKT working-set projected Newton with OSQP subproblems",
+        "history": [
+          {
+            "iteration": 0,
+            "objective": 0.12134492547730531,
+            "projected_gradient_inf": 0.00024999556537283474
+          },
+          {
+            "iteration": 1,
+            "objective": 0.12101096462844271,
+            "projected_gradient_inf": 0.0001714130924024624
+          },
+          {
+            "iteration": 2,
+            "objective": 0.12098406823908846,
+            "projected_gradient_inf": 1.9817053557580344e-06
+          }
+        ]
+      }
+    },
+    "HD": {
+      "HOAMLR": {
+        "candidate": 4,
+        "lambdas": [
+          0.01,
+          0,
+          0.0001
+        ],
+        "strength": [
+          0.01,
+          0,
+          0.0001
+        ],
+        "validation_qlike": 0.11729664111835318,
+        "converged": true,
+        "gradient_inf": 1.0098397623045652e-06,
+        "objective": 0.12431630063101512,
+        "iterations": 49,
+        "fallback": false,
+        "seconds": 0.026137325912714005,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+        "trace": [
+          {
+            "objective": 0.1243163654061433,
+            "gradient_inf": 0.0003423455403256965
+          },
+          {
+            "objective": 0.12431630078037036,
+            "gradient_inf": 1.1984029888344877e-05
+          }
+        ]
+      },
+      "OrderedLasso_Q": {
+        "candidate": 7,
+        "ratio": 0.022539339047347912,
+        "l1_ratio": 1.0,
+        "l1": 0.0007539979983993584,
+        "l2": 0.0,
+        "lambda_max": 0.033452533670816645,
+        "strength": [
+          0.0007539979983993584,
+          1.0
+        ],
+        "validation_qlike": 0.11751365585810422,
+        "converged": true,
+        "projected_gradient_inf": 5.284278723483027e-07,
+        "objective": 0.12262862907327284,
+        "iterations": 3,
+        "seconds": 0.03767119534313679,
+        "solver": "KKT working-set projected Newton with OSQP subproblems",
+        "history": [
+          {
+            "iteration": 0,
+            "objective": 0.12285804645810659,
+            "projected_gradient_inf": 0.000542440060854946
+          },
+          {
+            "iteration": 1,
+            "objective": 0.122630933702681,
+            "projected_gradient_inf": 0.00036185707552007884
+          },
+          {
+            "iteration": 2,
+            "objective": 0.12262862907327284,
+            "projected_gradient_inf": 5.284278723483027e-07
+          }
+        ]
+      }
+    },
+    "IBM": {
+      "HOAMLR": {
+        "candidate": 2,
+        "lambdas": [
+          0.01,
+          0.0001,
+          0.0001
+        ],
+        "strength": [
+          0.01,
+          0.0001,
+          0.0001
+        ],
+        "validation_qlike": 0.13781284867994253,
+        "converged": true,
+        "gradient_inf": 2.2446539058687033e-07,
+        "objective": 0.11950711721127298,
+        "iterations": 25,
+        "fallback": false,
+        "seconds": 0.015845375135540962,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+        "trace": [
+          {
+            "objective": 0.1195138597279821,
+            "gradient_inf": 0.003784296712236427
+          }
+        ]
+      },
+      "OrderedLasso_Q": {
+        "candidate": 0,
+        "ratio": 1.0,
+        "l1_ratio": 1.0,
+        "l1": 0.04148785980886262,
+        "l2": 0.0,
+        "lambda_max": 0.04148785980886262,
+        "strength": [
+          0.04148785980886262,
+          1.0
+        ],
+        "validation_qlike": 0.1378058857731026,
+        "converged": true,
+        "projected_gradient_inf": 0.0,
+        "objective": 0.11960205569977306,
+        "iterations": 1,
+        "seconds": 0.0012079067528247833,
+        "solver": "KKT working-set projected Newton with OSQP subproblems",
+        "history": [
+          {
+            "iteration": 0,
+            "objective": 0.11960205569977306,
+            "projected_gradient_inf": 0.0
+          }
+        ]
+      }
+    },
+    "INTC": {
+      "HOAMLR": {
+        "candidate": 6,
+        "lambdas": [
+          0.001,
+          0.001,
+          0.0001
+        ],
+        "strength": [
+          0.001,
+          0.001,
+          0.0001
+        ],
+        "validation_qlike": 0.1272751244812975,
+        "converged": true,
+        "gradient_inf": 4.48865604754588e-07,
+        "objective": 0.09612666146633962,
+        "iterations": 97,
+        "fallback": false,
+        "seconds": 0.05332279670983553,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+        "trace": [
+          {
+            "objective": 0.10116488774491625,
+            "gradient_inf": 0.021772279565185654
+          },
+          {
+            "objective": 0.09612974757910488,
+            "gradient_inf": 0.0007242766921516455
+          },
+          {
+            "objective": 0.09612667237998139,
+            "gradient_inf": 6.464500300848487e-05
+          },
+          {
+            "objective": 0.09612666151270799,
+            "gradient_inf": 2.2015503324284607e-06
+          }
+        ]
+      },
+      "OrderedLasso_Q": {
+        "candidate": 0,
+        "ratio": 1.0,
+        "l1_ratio": 1.0,
+        "l1": 0.02732728563852348,
+        "l2": 0.0,
+        "lambda_max": 0.02732728563852348,
+        "strength": [
+          0.02732728563852348,
+          1.0
+        ],
+        "validation_qlike": 0.1281827418669651,
+        "converged": true,
+        "projected_gradient_inf": 0.0,
+        "objective": 0.10249734448325576,
+        "iterations": 1,
+        "seconds": 0.001194980926811695,
+        "solver": "KKT working-set projected Newton with OSQP subproblems",
+        "history": [
+          {
+            "iteration": 0,
+            "objective": 0.10249734448325576,
+            "projected_gradient_inf": 0.0
+          }
+        ]
+      }
+    },
+    "JNJ": {
+      "HOAMLR": {
+        "candidate": 2,
+        "lambdas": [
+          0.01,
+          0.0001,
+          0.0001
+        ],
+        "strength": [
+          0.01,
+          0.0001,
+          0.0001
+        ],
+        "validation_qlike": 0.17517482160287307,
+        "converged": true,
+        "gradient_inf": 2.1319007662747177e-07,
+        "objective": 0.14154420158703163,
+        "iterations": 25,
+        "fallback": false,
+        "seconds": 0.01550707034766674,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+        "trace": [
+          {
+            "objective": 0.1415662435899516,
+            "gradient_inf": 0.0043961775473147354
+          }
+        ]
+      },
+      "OrderedLasso_Q": {
+        "candidate": 8,
+        "ratio": 0.013111339374215644,
+        "l1_ratio": 1.0,
+        "l1": 0.000487010998633224,
+        "l2": 0.0,
+        "lambda_max": 0.03714425999764485,
+        "strength": [
+          0.000487010998633224,
+          1.0
+        ],
+        "validation_qlike": 0.17232559687116458,
+        "converged": true,
+        "projected_gradient_inf": 6.943227207883236e-06,
+        "objective": 0.13725474232473642,
+        "iterations": 3,
+        "seconds": 0.015944900922477245,
+        "solver": "KKT working-set projected Newton with OSQP subproblems",
+        "history": [
+          {
+            "iteration": 0,
+            "objective": 0.13785922607633105,
+            "projected_gradient_inf": 0.0003502056837872414
+          },
+          {
+            "iteration": 1,
+            "objective": 0.13726001570857116,
+            "projected_gradient_inf": 0.00011813904167062156
+          },
+          {
+            "iteration": 2,
+            "objective": 0.13725474232473642,
+            "projected_gradient_inf": 6.943227207883236e-06
+          }
+        ]
+      }
+    },
+    "JPM": {
+      "HOAMLR": {
+        "candidate": 4,
+        "lambdas": [
+          0.01,
+          0,
+          0.0001
+        ],
+        "strength": [
+          0.01,
+          0,
+          0.0001
+        ],
+        "validation_qlike": 0.14987323794365526,
+        "converged": true,
+        "gradient_inf": 1.2229030564407661e-07,
+        "objective": 0.1246662774512849,
+        "iterations": 21,
+        "fallback": false,
+        "seconds": 0.011476882733404636,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+        "trace": [
+          {
+            "objective": 0.12466652119433203,
+            "gradient_inf": 0.00039762526638473933
+          }
+        ]
+      },
+      "OrderedLasso_Q": {
+        "candidate": 6,
+        "ratio": 0.0387467512045613,
+        "l1_ratio": 1.0,
+        "l1": 0.0011004759419592296,
+        "l2": 0.0,
+        "lambda_max": 0.0284017603475793,
+        "strength": [
+          0.0011004759419592296,
+          1.0
+        ],
+        "validation_qlike": 0.1490424784269973,
+        "converged": true,
+        "projected_gradient_inf": 4.309021148351383e-07,
+        "objective": 0.1234606889775208,
+        "iterations": 3,
+        "seconds": 0.03235162887722254,
+        "solver": "KKT working-set projected Newton with OSQP subproblems",
+        "history": [
+          {
+            "iteration": 0,
+            "objective": 0.12363369205454991,
+            "projected_gradient_inf": 0.0007914056485137898
+          },
+          {
+            "iteration": 1,
+            "objective": 0.1234628681927931,
+            "projected_gradient_inf": 0.00011325496696822004
+          },
+          {
+            "iteration": 2,
+            "objective": 0.1234606889775208,
+            "projected_gradient_inf": 4.309021148351383e-07
+          }
+        ]
+      }
+    },
+    "KO": {
+      "HOAMLR": {
+        "candidate": 4,
+        "lambdas": [
+          0.01,
+          0,
+          0.0001
+        ],
+        "strength": [
+          0.01,
+          0,
+          0.0001
+        ],
+        "validation_qlike": 0.15512112583063425,
+        "converged": true,
+        "gradient_inf": 1.9405699709642774e-06,
+        "objective": 0.10565885637219061,
+        "iterations": 31,
+        "fallback": false,
+        "seconds": 0.01853233389556408,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+        "trace": [
+          {
+            "objective": 0.10565892070933997,
+            "gradient_inf": 0.00019666222135797384
+          },
+          {
+            "objective": 0.10565885641013416,
+            "gradient_inf": 1.8936047646354523e-05
+          }
+        ]
+      },
+      "OrderedLasso_Q": {
+        "candidate": 0,
+        "ratio": 1.0,
+        "l1_ratio": 1.0,
+        "l1": 0.03671822564639695,
+        "l2": 0.0,
+        "lambda_max": 0.03671822564639695,
+        "strength": [
+          0.03671822564639695,
+          1.0
+        ],
+        "validation_qlike": 0.15604366075507584,
+        "converged": true,
+        "projected_gradient_inf": 0.0,
+        "objective": 0.10601462106300673,
+        "iterations": 1,
+        "seconds": 0.0012306170538067818,
+        "solver": "KKT working-set projected Newton with OSQP subproblems",
+        "history": [
+          {
+            "iteration": 0,
+            "objective": 0.10601462106300673,
+            "projected_gradient_inf": 0.0
+          }
+        ]
+      }
+    },
+    "MCD": {
+      "HOAMLR": {
+        "candidate": 0,
+        "lambdas": [
+          0.01,
+          0.001,
+          0.0001
+        ],
+        "strength": [
+          0.01,
+          0.001,
+          0.0001
+        ],
+        "validation_qlike": 0.13915775737252062,
+        "converged": true,
+        "gradient_inf": 8.102106196817031e-07,
+        "objective": 0.14700109851132065,
+        "iterations": 46,
+        "fallback": false,
+        "seconds": 0.03405881114304066,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+        "trace": [
+          {
+            "objective": 0.14731308891311146,
+            "gradient_inf": 0.012939735959308057
+          },
+          {
+            "objective": 0.14700110160888255,
+            "gradient_inf": 0.00013914438750663248
+          }
+        ]
+      },
+      "OrderedLasso_Q": {
+        "candidate": 0,
+        "ratio": 1.0,
+        "l1_ratio": 1.0,
+        "l1": 0.040855605201953395,
+        "l2": 0.0,
+        "lambda_max": 0.040855605201953395,
+        "strength": [
+          0.040855605201953395,
+          1.0
+        ],
+        "validation_qlike": 0.13972607395046954,
+        "converged": true,
+        "projected_gradient_inf": 0.0,
+        "objective": 0.14747366720549668,
+        "iterations": 1,
+        "seconds": 0.0012850798666477203,
+        "solver": "KKT working-set projected Newton with OSQP subproblems",
+        "history": [
+          {
+            "iteration": 0,
+            "objective": 0.14747366720549668,
+            "projected_gradient_inf": 0.0
+          }
+        ]
+      }
+    },
+    "MMM": {
+      "HOAMLR": {
+        "candidate": 6,
+        "lambdas": [
+          0.001,
+          0.001,
+          0.0001
+        ],
+        "strength": [
+          0.001,
+          0.001,
+          0.0001
+        ],
+        "validation_qlike": 0.14224157030011808,
+        "converged": true,
+        "gradient_inf": 1.6066226899270983e-07,
+        "objective": 0.12020133909709362,
+        "iterations": 100,
+        "fallback": false,
+        "seconds": 0.0722816800698638,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+        "trace": [
+          {
+            "objective": 0.1267281523271835,
+            "gradient_inf": 0.03506285812469562
+          },
+          {
+            "objective": 0.12020599651701389,
+            "gradient_inf": 0.0009479402368434047
+          },
+          {
+            "objective": 0.12020136721358458,
+            "gradient_inf": 0.00016766114283344862
+          },
+          {
+            "objective": 0.12020133918180527,
+            "gradient_inf": 1.8435892816307236e-06
+          }
+        ]
+      },
+      "OrderedLasso_Q": {
+        "candidate": 9,
+        "ratio": 0.007626985859023444,
+        "l1_ratio": 1.0,
+        "l1": 0.00012699660487899755,
+        "l2": 0.0,
+        "lambda_max": 0.01665095585941707,
+        "strength": [
+          0.00012699660487899755,
+          1.0
+        ],
+        "validation_qlike": 0.14196376670455307,
+        "converged": true,
+        "projected_gradient_inf": 1.4391216434858634e-07,
+        "objective": 0.12255837857283731,
+        "iterations": 3,
+        "seconds": 0.19641352631151676,
+        "solver": "KKT working-set projected Newton with OSQP subproblems",
+        "history": [
+          {
+            "iteration": 0,
+            "objective": 0.12310062689005603,
+            "projected_gradient_inf": 9.192261149559323e-05
+          },
+          {
+            "iteration": 1,
+            "objective": 0.12256305271389045,
+            "projected_gradient_inf": 4.529893494148961e-05
+          },
+          {
+            "iteration": 2,
+            "objective": 0.12255837857283731,
+            "projected_gradient_inf": 1.4391216434858634e-07
+          }
+        ]
+      }
+    },
+    "MRK": {
+      "HOAMLR": {
+        "candidate": 0,
+        "lambdas": [
+          0.01,
+          0.001,
+          0.0001
+        ],
+        "strength": [
+          0.01,
+          0.001,
+          0.0001
+        ],
+        "validation_qlike": 0.21064956508555108,
+        "converged": true,
+        "gradient_inf": 1.9030799592207074e-07,
+        "objective": 0.18242117778385505,
+        "iterations": 37,
+        "fallback": false,
+        "seconds": 0.02144427504390478,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+        "trace": [
+          {
+            "objective": 0.18458872361033987,
+            "gradient_inf": 0.026747449845597238
+          },
+          {
+            "objective": 0.18242117791145834,
+            "gradient_inf": 1.1653382949546997e-05
+          }
+        ]
+      },
+      "OrderedLasso_Q": {
+        "candidate": 0,
+        "ratio": 1.0,
+        "l1_ratio": 1.0,
+        "l1": 0.022916630317797084,
+        "l2": 0.0,
+        "lambda_max": 0.022916630317797084,
+        "strength": [
+          0.022916630317797084,
+          1.0
+        ],
+        "validation_qlike": 0.205138095097518,
+        "converged": true,
+        "projected_gradient_inf": 0.0,
+        "objective": 0.18618359365450063,
+        "iterations": 1,
+        "seconds": 0.001184741035103798,
+        "solver": "KKT working-set projected Newton with OSQP subproblems",
+        "history": [
+          {
+            "iteration": 0,
+            "objective": 0.18618359365450063,
+            "projected_gradient_inf": 0.0
+          }
+        ]
+      }
+    },
+    "MSFT": {
+      "HOAMLR": {
+        "candidate": 4,
+        "lambdas": [
+          0.01,
+          0,
+          0.0001
+        ],
+        "strength": [
+          0.01,
+          0,
+          0.0001
+        ],
+        "validation_qlike": 0.12492021138991823,
+        "converged": true,
+        "gradient_inf": 4.6203767048273725e-07,
+        "objective": 0.11587071005438705,
+        "iterations": 46,
+        "fallback": false,
+        "seconds": 0.02950670477002859,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+        "trace": [
+          {
+            "objective": 0.11587084606644282,
+            "gradient_inf": 0.00038794669261040275
+          },
+          {
+            "objective": 0.11587071010278607,
+            "gradient_inf": 7.591130764417892e-06
+          }
+        ]
+      },
+      "OrderedLasso_Q": {
+        "candidate": 0,
+        "ratio": 1.0,
+        "l1_ratio": 1.0,
+        "l1": 0.04142780325582452,
+        "l2": 0.0,
+        "lambda_max": 0.04142780325582452,
+        "strength": [
+          0.04142780325582452,
+          1.0
+        ],
+        "validation_qlike": 0.12576434952194815,
+        "converged": true,
+        "projected_gradient_inf": 0.0,
+        "objective": 0.11628036117774462,
+        "iterations": 1,
+        "seconds": 0.0031737713143229485,
+        "solver": "KKT working-set projected Newton with OSQP subproblems",
+        "history": [
+          {
+            "iteration": 0,
+            "objective": 0.11628036117774462,
+            "projected_gradient_inf": 0.0
+          }
+        ]
+      }
+    },
+    "NKE": {
+      "HOAMLR": {
+        "candidate": 0,
+        "lambdas": [
+          0.01,
+          0.001,
+          0.0001
+        ],
+        "strength": [
+          0.01,
+          0.001,
+          0.0001
+        ],
+        "validation_qlike": 0.13732183115883914,
+        "converged": true,
+        "gradient_inf": 3.8266396266932044e-07,
+        "objective": 0.17752203355589338,
+        "iterations": 38,
+        "fallback": false,
+        "seconds": 0.0302131287753582,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+        "trace": [
+          {
+            "objective": 0.18263519819755372,
+            "gradient_inf": 0.05023490351533067
+          },
+          {
+            "objective": 0.17752203450450496,
+            "gradient_inf": 2.2387388266690298e-05
+          }
+        ]
+      },
+      "OrderedLasso_Q": {
+        "candidate": 0,
+        "ratio": 1.0,
+        "l1_ratio": 1.0,
+        "l1": 0.06221434721548395,
+        "l2": 0.0,
+        "lambda_max": 0.06221434721548395,
+        "strength": [
+          0.06221434721548395,
+          1.0
+        ],
+        "validation_qlike": 0.1366688892892685,
+        "converged": true,
+        "projected_gradient_inf": 0.0,
+        "objective": 0.18479849672002718,
+        "iterations": 1,
+        "seconds": 0.0019595958292484283,
+        "solver": "KKT working-set projected Newton with OSQP subproblems",
+        "history": [
+          {
+            "iteration": 0,
+            "objective": 0.18479849672002718,
+            "projected_gradient_inf": 0.0
+          }
+        ]
+      }
+    },
+    "PFE": {
+      "HOAMLR": {
+        "candidate": 0,
+        "lambdas": [
+          0.01,
+          0.001,
+          0.0001
+        ],
+        "strength": [
+          0.01,
+          0.001,
+          0.0001
+        ],
+        "validation_qlike": 0.11641356350918129,
+        "converged": true,
+        "gradient_inf": 3.4856496032437665e-07,
+        "objective": 0.1533667384414125,
+        "iterations": 85,
+        "fallback": false,
+        "seconds": 0.0892500514164567,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+        "trace": [
+          {
+            "objective": 0.15621445000578255,
+            "gradient_inf": 0.03484092602260718
+          },
+          {
+            "objective": 0.15336768421379227,
+            "gradient_inf": 0.0010012868099103245
+          },
+          {
+            "objective": 0.15336674038490888,
+            "gradient_inf": 4.932937910666459e-05
+          },
+          {
+            "objective": 0.1533667384445742,
+            "gradient_inf": 1.689829483018544e-06
+          }
+        ]
+      },
+      "OrderedLasso_Q": {
+        "candidate": 2,
+        "ratio": 0.3383855153428234,
+        "l1_ratio": 1.0,
+        "l1": 0.009969112306538023,
+        "l2": 0.0,
+        "lambda_max": 0.029460812755055923,
+        "strength": [
+          0.009969112306538023,
+          1.0
+        ],
+        "validation_qlike": 0.11463326619649834,
+        "converged": true,
+        "projected_gradient_inf": 7.630389434187812e-08,
+        "objective": 0.15629972449499907,
+        "iterations": 3,
+        "seconds": 0.02426967304199934,
+        "solver": "KKT working-set projected Newton with OSQP subproblems",
+        "history": [
+          {
+            "iteration": 0,
+            "objective": 0.15676280994575129,
+            "projected_gradient_inf": 0.007168513316999164
+          },
+          {
+            "iteration": 1,
+            "objective": 0.1562998367831254,
+            "projected_gradient_inf": 0.00019086841058130188
+          },
+          {
+            "iteration": 2,
+            "objective": 0.15629972449499907,
+            "projected_gradient_inf": 7.630389434187812e-08
+          }
+        ]
+      }
+    },
+    "PG": {
+      "HOAMLR": {
+        "candidate": 0,
+        "lambdas": [
+          0.01,
+          0.001,
+          0.0001
+        ],
+        "strength": [
+          0.01,
+          0.001,
+          0.0001
+        ],
+        "validation_qlike": 0.14259377278418772,
+        "converged": true,
+        "gradient_inf": 1.7526580027278724e-07,
+        "objective": 0.12892560076004467,
+        "iterations": 29,
+        "fallback": false,
+        "seconds": 0.04369440954178572,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+        "trace": [
+          {
+            "objective": 0.12912295707467442,
+            "gradient_inf": 0.01025425053205294
+          },
+          {
+            "objective": 0.12892560076050727,
+            "gradient_inf": 7.874352687968402e-07
+          }
+        ]
+      },
+      "OrderedLasso_Q": {
+        "candidate": 1,
+        "ratio": 0.5817091329374359,
+        "l1_ratio": 1.0,
+        "l1": 0.007397340517847098,
+        "l2": 0.0,
+        "lambda_max": 0.012716562451913058,
+        "strength": [
+          0.007397340517847098,
+          1.0
+        ],
+        "validation_qlike": 0.141803394238675,
+        "converged": true,
+        "projected_gradient_inf": 1.5567667120686135e-09,
+        "objective": 0.12927435508158852,
+        "iterations": 3,
+        "seconds": 0.008231475949287415,
+        "solver": "KKT working-set projected Newton with OSQP subproblems",
+        "history": [
+          {
+            "iteration": 0,
+            "objective": 0.1293327009346109,
+            "projected_gradient_inf": 0.00531922193406596
+          },
+          {
+            "iteration": 1,
+            "objective": 0.1292743562911768,
+            "projected_gradient_inf": 3.477912644383151e-05
+          },
+          {
+            "iteration": 2,
+            "objective": 0.12927435508158852,
+            "projected_gradient_inf": 1.5567667120686135e-09
+          }
+        ]
+      }
+    },
+    "TRV": {
+      "HOAMLR": {
+        "candidate": 0,
+        "lambdas": [
+          0.01,
+          0.001,
+          0.0001
+        ],
+        "strength": [
+          0.01,
+          0.001,
+          0.0001
+        ],
+        "validation_qlike": 0.17494292715649723,
+        "converged": true,
+        "gradient_inf": 1.2631013989487447e-06,
+        "objective": 0.18786631343620358,
+        "iterations": 36,
+        "fallback": false,
+        "seconds": 0.02178143709897995,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+        "trace": [
+          {
+            "objective": 0.19196682902021162,
+            "gradient_inf": 0.04366197302568814
+          },
+          {
+            "objective": 0.1878663136039196,
+            "gradient_inf": 2.0900831653555883e-05
+          }
+        ]
+      },
+      "OrderedLasso_Q": {
+        "candidate": 0,
+        "ratio": 1.0,
+        "l1_ratio": 1.0,
+        "l1": 0.04878422146134433,
+        "l2": 0.0,
+        "lambda_max": 0.04878422146134433,
+        "strength": [
+          0.04878422146134433,
+          1.0
+        ],
+        "validation_qlike": 0.17143955649840742,
+        "converged": true,
+        "projected_gradient_inf": 0.0,
+        "objective": 0.19267771661524666,
+        "iterations": 1,
+        "seconds": 0.0011605657637119293,
+        "solver": "KKT working-set projected Newton with OSQP subproblems",
+        "history": [
+          {
+            "iteration": 0,
+            "objective": 0.19267771661524666,
+            "projected_gradient_inf": 0.0
+          }
+        ]
+      }
+    },
+    "UNH": {
+      "HOAMLR": {
+        "candidate": 0,
+        "lambdas": [
+          0.01,
+          0.001,
+          0.0001
+        ],
+        "strength": [
+          0.01,
+          0.001,
+          0.0001
+        ],
+        "validation_qlike": 0.18418168600625634,
+        "converged": true,
+        "gradient_inf": 5.759548416966432e-07,
+        "objective": 0.19453383989931752,
+        "iterations": 48,
+        "fallback": false,
+        "seconds": 0.02981445100158453,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+        "trace": [
+          {
+            "objective": 0.19745878071474995,
+            "gradient_inf": 0.042203546182150116
+          },
+          {
+            "objective": 0.19453386205806417,
+            "gradient_inf": 0.00015405424660174557
+          }
+        ]
+      },
+      "OrderedLasso_Q": {
+        "candidate": 4,
+        "ratio": 0.11450475699382819,
+        "l1_ratio": 1.0,
+        "l1": 0.0058917733257309556,
+        "l2": 0.0,
+        "lambda_max": 0.05145439788190217,
+        "strength": [
+          0.0058917733257309556,
+          1.0
+        ],
+        "validation_qlike": 0.1827084633960593,
+        "converged": true,
+        "projected_gradient_inf": 6.207259743706839e-08,
+        "objective": 0.19811827262149337,
+        "iterations": 3,
+        "seconds": 0.02822716347873211,
+        "solver": "KKT working-set projected Newton with OSQP subproblems",
+        "history": [
+          {
+            "iteration": 0,
+            "objective": 0.198944879669204,
+            "projected_gradient_inf": 0.0042366112127170535
+          },
+          {
+            "iteration": 1,
+            "objective": 0.19811839658069205,
+            "projected_gradient_inf": 0.00012143887476362414
+          },
+          {
+            "iteration": 2,
+            "objective": 0.19811827262149337,
+            "projected_gradient_inf": 6.207259743706839e-08
+          }
+        ]
+      }
+    },
+    "UTX": {
+      "HOAMLR": {
+        "candidate": 4,
+        "lambdas": [
+          0.01,
+          0,
+          0.0001
+        ],
+        "strength": [
+          0.01,
+          0,
+          0.0001
+        ],
+        "validation_qlike": 0.1421349223360093,
+        "converged": true,
+        "gradient_inf": 7.932716480051061e-07,
+        "objective": 0.12478425706467026,
+        "iterations": 45,
+        "fallback": false,
+        "seconds": 0.026334444992244244,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+        "trace": [
+          {
+            "objective": 0.1247844176980502,
+            "gradient_inf": 0.0005016088070722152
+          },
+          {
+            "objective": 0.12478425750244194,
+            "gradient_inf": 5.8622451888222515e-05
+          }
+        ]
+      },
+      "OrderedLasso_Q": {
+        "candidate": 1,
+        "ratio": 0.5817091329374359,
+        "l1_ratio": 1.0,
+        "l1": 0.027916426992230008,
+        "l2": 0.0,
+        "lambda_max": 0.04799035361755698,
+        "strength": [
+          0.027916426992230008,
+          1.0
+        ],
+        "validation_qlike": 0.1429485180342454,
+        "converged": true,
+        "projected_gradient_inf": 1.3363158876331105e-07,
+        "objective": 0.1250476273591952,
+        "iterations": 3,
+        "seconds": 0.004054282791912556,
+        "solver": "KKT working-set projected Newton with OSQP subproblems",
+        "history": [
+          {
+            "iteration": 0,
+            "objective": 0.12529853934452767,
+            "projected_gradient_inf": 0.02007392662532697
+          },
+          {
+            "iteration": 1,
+            "objective": 0.12504771531821252,
+            "projected_gradient_inf": 0.0003711664936260524
+          },
+          {
+            "iteration": 2,
+            "objective": 0.1250476273591952,
+            "projected_gradient_inf": 1.3363158876331105e-07
+          }
+        ]
+      }
+    },
+    "VZ": {
+      "HOAMLR": {
+        "candidate": 2,
+        "lambdas": [
+          0.01,
+          0.0001,
+          0.0001
+        ],
+        "strength": [
+          0.01,
+          0.0001,
+          0.0001
+        ],
+        "validation_qlike": 0.14919901972191693,
+        "converged": true,
+        "gradient_inf": 2.0700225128964565e-06,
+        "objective": 0.13593116164897193,
+        "iterations": 75,
+        "fallback": false,
+        "seconds": 0.05069970712065697,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+        "trace": [
+          {
+            "objective": 0.13594069937791484,
+            "gradient_inf": 0.005243952158527687
+          },
+          {
+            "objective": 0.13593118631520465,
+            "gradient_inf": 0.0001290078817315077
+          },
+          {
+            "objective": 0.13593116173261835,
+            "gradient_inf": 4.862370566531532e-05
+          }
+        ]
+      },
+      "OrderedLasso_Q": {
+        "candidate": 0,
+        "ratio": 1.0,
+        "l1_ratio": 1.0,
+        "l1": 0.03396794290329535,
+        "l2": 0.0,
+        "lambda_max": 0.03396794290329535,
+        "strength": [
+          0.03396794290329535,
+          1.0
+        ],
+        "validation_qlike": 0.14946750689935015,
+        "converged": true,
+        "projected_gradient_inf": 0.0,
+        "objective": 0.13667164549901573,
+        "iterations": 1,
+        "seconds": 0.0012325411662459373,
+        "solver": "KKT working-set projected Newton with OSQP subproblems",
+        "history": [
+          {
+            "iteration": 0,
+            "objective": 0.13667164549901573,
+            "projected_gradient_inf": 0.0
+          }
+        ]
+      }
+    },
+    "WMT": {
+      "HOAMLR": {
+        "candidate": 4,
+        "lambdas": [
+          0.01,
+          0,
+          0.0001
+        ],
+        "strength": [
+          0.01,
+          0,
+          0.0001
+        ],
+        "validation_qlike": 0.1298347957817627,
+        "converged": true,
+        "gradient_inf": 5.896583702598435e-07,
+        "objective": 0.12295362267462653,
+        "iterations": 34,
+        "fallback": false,
+        "seconds": 0.02035064436495304,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+        "trace": [
+          {
+            "objective": 0.12295374032101335,
+            "gradient_inf": 0.00041226004527869205
+          },
+          {
+            "objective": 0.1229536226796682,
+            "gradient_inf": 4.465618391439881e-06
+          }
+        ]
+      },
+      "OrderedLasso_Q": {
+        "candidate": 1,
+        "ratio": 0.5817091329374359,
+        "l1_ratio": 1.0,
+        "l1": 0.02469598076467936,
+        "l2": 0.0,
+        "lambda_max": 0.042454174030194344,
+        "strength": [
+          0.02469598076467936,
+          1.0
+        ],
+        "validation_qlike": 0.13033647670710352,
+        "converged": true,
+        "projected_gradient_inf": 9.095379358697864e-08,
+        "objective": 0.12320760311308208,
+        "iterations": 3,
+        "seconds": 0.054473744705319405,
+        "solver": "KKT working-set projected Newton with OSQP subproblems",
+        "history": [
+          {
+            "iteration": 0,
+            "objective": 0.12354721631440561,
+            "projected_gradient_inf": 0.017758193265514984
+          },
+          {
+            "iteration": 1,
+            "objective": 0.12320765329330015,
+            "projected_gradient_inf": 0.0002699401895210479
+          },
+          {
+            "iteration": 2,
+            "objective": 0.12320760311308208,
+            "projected_gradient_inf": 9.095379358697864e-08
+          }
+        ]
+      }
+    },
+    "XOM": {
+      "HOAMLR": {
+        "candidate": 2,
+        "lambdas": [
+          0.01,
+          0.0001,
+          0.0001
+        ],
+        "strength": [
+          0.01,
+          0.0001,
+          0.0001
+        ],
+        "validation_qlike": 0.1461824006643909,
+        "converged": true,
+        "gradient_inf": 4.6571865790272183e-07,
+        "objective": 0.09958958721125404,
+        "iterations": 14,
+        "fallback": false,
+        "seconds": 0.010452602058649063,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+        "trace": [
+          {
+            "objective": 0.09958969498105236,
+            "gradient_inf": 0.0010001525333194297
+          }
+        ]
+      },
+      "OrderedLasso_Q": {
+        "candidate": 0,
+        "ratio": 1.0,
+        "l1_ratio": 1.0,
+        "l1": 0.024269919435344806,
+        "l2": 0.0,
+        "lambda_max": 0.024269919435344806,
+        "strength": [
+          0.024269919435344806,
+          1.0
+        ],
+        "validation_qlike": 0.14619641731843902,
+        "converged": true,
+        "projected_gradient_inf": 0.0,
+        "objective": 0.09960406681753661,
+        "iterations": 1,
+        "seconds": 0.0011857440695166588,
+        "solver": "KKT working-set projected Newton with OSQP subproblems",
+        "history": [
+          {
+            "iteration": 0,
+            "objective": 0.09960406681753661,
+            "projected_gradient_inf": 0.0
+          }
+        ]
+      }
+    }
+  }
+}

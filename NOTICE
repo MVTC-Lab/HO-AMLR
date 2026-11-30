@@ -1,0 +1,20 @@
+HO-AMLR research reproduction package
+
+This package was assembled from the existing volatility_forecasting research
+workspace. The workspace's MIT notice is preserved without changing its original
+copyright attribution. The separate iTransformer MIT notice is also preserved.
+The package does not include the entire TimeBridge framework.
+
+The original QLIKE objectives, structured solver, sparse working-set solver,
+compact solver, neural architectures and neural training functions are retained.
+Portable adapters and entry points replace dated directories and local absolute
+paths. docs/SOURCE_PROVENANCE.json maps copied sources and source hashes;
+docs/PORTING.md describes extracted functions and IO changes.
+
+The original experiment's derived daily losses and aggregate result tables are
+included to support result verification. Raw provider observations, raw RV target
+arrays, authentication material and manuscript source/PDF files are excluded.
+Figures in docs are the accompanying study's method illustrations.
+
+Third-party data remain governed by their providers' terms. The software MIT
+license does not relicense BPQ, VOLARE, Risk Lab observations or provider archives.

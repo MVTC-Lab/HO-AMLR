@@ -1,0 +1,2602 @@
+{
+  "BPQ/AXP/LSTM": {
+    "period": "BPQ",
+    "ticker": "AXP",
+    "model": "LSTM",
+    "learning_rate": 0.003,
+    "epochs": {
+      "2021": 21,
+      "2022": 17,
+      "2023": 16,
+      "2024": 21,
+      "2025": 19
+    },
+    "tune_last_target": "2008-12-31",
+    "holdout_first_target": "2009-01-02",
+    "candidates": [
+      {
+        "learning_rate": 0.001,
+        "mean_validation_qlike": 0.40046237558570946
+      },
+      {
+        "learning_rate": 0.003,
+        "mean_validation_qlike": 0.3615877195609781
+      }
+    ]
+  },
+  "BPQ/AXP/iTransformer": {
+    "period": "BPQ",
+    "ticker": "AXP",
+    "model": "iTransformer",
+    "learning_rate": 0.001,
+    "epochs": {
+      "2021": 46,
+      "2022": 47,
+      "2023": 53,
+      "2024": 69,
+      "2025": 48
+    },
+    "tune_last_target": "2008-12-31",
+    "holdout_first_target": "2009-01-02",
+    "candidates": [
+      {
+        "learning_rate": 0.001,
+        "mean_validation_qlike": 0.19068130552026466
+      },
+      {
+        "learning_rate": 0.003,
+        "mean_validation_qlike": 0.19145931524697082
+      }
+    ]
+  },
+  "BPQ/BA/LSTM": {
+    "period": "BPQ",
+    "ticker": "BA",
+    "model": "LSTM",
+    "learning_rate": 0.003,
+    "epochs": {
+      "2021": 88,
+      "2022": 83,
+      "2023": 65,
+      "2024": 19,
+      "2025": 66
+    },
+    "tune_last_target": "2008-12-31",
+    "holdout_first_target": "2009-01-02",
+    "candidates": [
+      {
+        "learning_rate": 0.001,
+        "mean_validation_qlike": 0.2580603749211813
+      },
+      {
+        "learning_rate": 0.003,
+        "mean_validation_qlike": 0.19031042176362029
+      }
+    ]
+  },
+  "BPQ/BA/iTransformer": {
+    "period": "BPQ",
+    "ticker": "BA",
+    "model": "iTransformer",
+    "learning_rate": 0.003,
+    "epochs": {
+      "2021": 25,
+      "2022": 21,
+      "2023": 34,
+      "2024": 39,
+      "2025": 23
+    },
+    "tune_last_target": "2008-12-31",
+    "holdout_first_target": "2009-01-02",
+    "candidates": [
+      {
+        "learning_rate": 0.001,
+        "mean_validation_qlike": 0.18901222197812825
+      },
+      {
+        "learning_rate": 0.003,
+        "mean_validation_qlike": 0.18673608561668636
+      }
+    ]
+  },
+  "BPQ/CAT/LSTM": {
+    "period": "BPQ",
+    "ticker": "CAT",
+    "model": "LSTM",
+    "learning_rate": 0.003,
+    "epochs": {
+      "2021": 150,
+      "2022": 150,
+      "2023": 95,
+      "2024": 20,
+      "2025": 150
+    },
+    "tune_last_target": "2008-12-31",
+    "holdout_first_target": "2009-01-02",
+    "candidates": [
+      {
+        "learning_rate": 0.001,
+        "mean_validation_qlike": 0.2687890126245328
+      },
+      {
+        "learning_rate": 0.003,
+        "mean_validation_qlike": 0.18894586914284725
+      }
+    ]
+  },
+  "BPQ/CAT/iTransformer": {
+    "period": "BPQ",
+    "ticker": "CAT",
+    "model": "iTransformer",
+    "learning_rate": 0.001,
+    "epochs": {
+      "2021": 44,
+      "2022": 58,
+      "2023": 73,
+      "2024": 88,
+      "2025": 52
+    },
+    "tune_last_target": "2008-12-31",
+    "holdout_first_target": "2009-01-02",
+    "candidates": [
+      {
+        "learning_rate": 0.001,
+        "mean_validation_qlike": 0.14978176212963154
+      },
+      {
+        "learning_rate": 0.003,
+        "mean_validation_qlike": 0.1500210276348285
+      }
+    ]
+  },
+  "BPQ/CSCO/LSTM": {
+    "period": "BPQ",
+    "ticker": "CSCO",
+    "model": "LSTM",
+    "learning_rate": 0.003,
+    "epochs": {
+      "2021": 87,
+      "2022": 86,
+      "2023": 84,
+      "2024": 78,
+      "2025": 150
+    },
+    "tune_last_target": "2008-12-31",
+    "holdout_first_target": "2009-01-02",
+    "candidates": [
+      {
+        "learning_rate": 0.001,
+        "mean_validation_qlike": 0.13489521756199513
+      },
+      {
+        "learning_rate": 0.003,
+        "mean_validation_qlike": 0.13147767117769962
+      }
+    ]
+  },
+  "BPQ/CSCO/iTransformer": {
+    "period": "BPQ",
+    "ticker": "CSCO",
+    "model": "iTransformer",
+    "learning_rate": 0.001,
+    "epochs": {
+      "2021": 46,
+      "2022": 58,
+      "2023": 60,
+      "2024": 89,
+      "2025": 54
+    },
+    "tune_last_target": "2008-12-31",
+    "holdout_first_target": "2009-01-02",
+    "candidates": [
+      {
+        "learning_rate": 0.001,
+        "mean_validation_qlike": 0.15095846908019075
+      },
+      {
+        "learning_rate": 0.003,
+        "mean_validation_qlike": 0.1542653101786699
+      }
+    ]
+  },
+  "BPQ/CVX/LSTM": {
+    "period": "BPQ",
+    "ticker": "CVX",
+    "model": "LSTM",
+    "learning_rate": 0.003,
+    "epochs": {
+      "2021": 150,
+      "2022": 60,
+      "2023": 150,
+      "2024": 150,
+      "2025": 150
+    },
+    "tune_last_target": "2008-12-31",
+    "holdout_first_target": "2009-01-02",
+    "candidates": [
+      {
+        "learning_rate": 0.001,
+        "mean_validation_qlike": 0.3368461468330487
+      },
+      {
+        "learning_rate": 0.003,
+        "mean_validation_qlike": 0.25640378043558465
+      }
+    ]
+  },
+  "BPQ/CVX/iTransformer": {
+    "period": "BPQ",
+    "ticker": "CVX",
+    "model": "iTransformer",
+    "learning_rate": 0.001,
+    "epochs": {
+      "2021": 57,
+      "2022": 69,
+      "2023": 66,
+      "2024": 82,
+      "2025": 57
+    },
+    "tune_last_target": "2008-12-31",
+    "holdout_first_target": "2009-01-02",
+    "candidates": [
+      {
+        "learning_rate": 0.001,
+        "mean_validation_qlike": 0.1776521091126869
+      },
+      {
+        "learning_rate": 0.003,
+        "mean_validation_qlike": 0.1788860099095185
+      }
+    ]
+  },
+  "BPQ/DD/LSTM": {
+    "period": "BPQ",
+    "ticker": "DD",
+    "model": "LSTM",
+    "learning_rate": 0.003,
+    "epochs": {
+      "2021": 150,
+      "2022": 150,
+      "2023": 16,
+      "2024": 19,
+      "2025": 150
+    },
+    "tune_last_target": "2008-12-31",
+    "holdout_first_target": "2009-01-02",
+    "candidates": [
+      {
+        "learning_rate": 0.001,
+        "mean_validation_qlike": 0.2983399208385311
+      },
+      {
+        "learning_rate": 0.003,
+        "mean_validation_qlike": 0.22761574251078617
+      }
+    ]
+  },
+  "BPQ/DD/iTransformer": {
+    "period": "BPQ",
+    "ticker": "DD",
+    "model": "iTransformer",
+    "learning_rate": 0.001,
+    "epochs": {
+      "2021": 42,
+      "2022": 48,
+      "2023": 58,
+      "2024": 85,
+      "2025": 43
+    },
+    "tune_last_target": "2008-12-31",
+    "holdout_first_target": "2009-01-02",
+    "candidates": [
+      {
+        "learning_rate": 0.001,
+        "mean_validation_qlike": 0.2075002245410315
+      },
+      {
+        "learning_rate": 0.003,
+        "mean_validation_qlike": 0.20970661407849334
+      }
+    ]
+  },
+  "BPQ/DIS/LSTM": {
+    "period": "BPQ",
+    "ticker": "DIS",
+    "model": "LSTM",
+    "learning_rate": 0.003,
+    "epochs": {
+      "2021": 21,
+      "2022": 104,
+      "2023": 145,
+      "2024": 21,
+      "2025": 125
+    },
+    "tune_last_target": "2008-12-31",
+    "holdout_first_target": "2009-01-02",
+    "candidates": [
+      {
+        "learning_rate": 0.001,
+        "mean_validation_qlike": 0.1821923151908766
+      },
+      {
+        "learning_rate": 0.003,
+        "mean_validation_qlike": 0.16011008795730064
+      }
+    ]
+  },
+  "BPQ/DIS/iTransformer": {
+    "period": "BPQ",
+    "ticker": "DIS",
+    "model": "iTransformer",
+    "learning_rate": 0.003,
+    "epochs": {
+      "2021": 24,
+      "2022": 21,
+      "2023": 21,
+      "2024": 41,
+      "2025": 23
+    },
+    "tune_last_target": "2008-12-31",
+    "holdout_first_target": "2009-01-02",
+    "candidates": [
+      {
+        "learning_rate": 0.001,
+        "mean_validation_qlike": 0.15677944239102887
+      },
+      {
+        "learning_rate": 0.003,
+        "mean_validation_qlike": 0.1565297549053316
+      }
+    ]
+  },
+  "BPQ/GE/LSTM": {
+    "period": "BPQ",
+    "ticker": "GE",
+    "model": "LSTM",
+    "learning_rate": 0.003,
+    "epochs": {
+      "2021": 93,
+      "2022": 18,
+      "2023": 16,
+      "2024": 20,
+      "2025": 19
+    },
+    "tune_last_target": "2008-12-31",
+    "holdout_first_target": "2009-01-02",
+    "candidates": [
+      {
+        "learning_rate": 0.001,
+        "mean_validation_qlike": 0.3984583808884955
+      },
+      {
+        "learning_rate": 0.003,
+        "mean_validation_qlike": 0.3229533703947018
+      }
+    ]
+  },
+  "BPQ/GE/iTransformer": {
+    "period": "BPQ",
+    "ticker": "GE",
+    "model": "iTransformer",
+    "learning_rate": 0.001,
+    "epochs": {
+      "2021": 45,
+      "2022": 38,
+      "2023": 55,
+      "2024": 68,
+      "2025": 54
+    },
+    "tune_last_target": "2008-12-31",
+    "holdout_first_target": "2009-01-02",
+    "candidates": [
+      {
+        "learning_rate": 0.001,
+        "mean_validation_qlike": 0.21962347271679566
+      },
+      {
+        "learning_rate": 0.003,
+        "mean_validation_qlike": 0.22650107261422386
+      }
+    ]
+  },
+  "BPQ/HD/LSTM": {
+    "period": "BPQ",
+    "ticker": "HD",
+    "model": "LSTM",
+    "learning_rate": 0.003,
+    "epochs": {
+      "2021": 93,
+      "2022": 87,
+      "2023": 84,
+      "2024": 23,
+      "2025": 92
+    },
+    "tune_last_target": "2008-12-31",
+    "holdout_first_target": "2009-01-02",
+    "candidates": [
+      {
+        "learning_rate": 0.001,
+        "mean_validation_qlike": 0.18992879805095794
+      },
+      {
+        "learning_rate": 0.003,
+        "mean_validation_qlike": 0.17143881461854463
+      }
+    ]
+  },
+  "BPQ/HD/iTransformer": {
+    "period": "BPQ",
+    "ticker": "HD",
+    "model": "iTransformer",
+    "learning_rate": 0.001,
+    "epochs": {
+      "2021": 47,
+      "2022": 41,
+      "2023": 51,
+      "2024": 74,
+      "2025": 46
+    },
+    "tune_last_target": "2008-12-31",
+    "holdout_first_target": "2009-01-02",
+    "candidates": [
+      {
+        "learning_rate": 0.001,
+        "mean_validation_qlike": 0.17470247348567247
+      },
+      {
+        "learning_rate": 0.003,
+        "mean_validation_qlike": 0.17493247234589446
+      }
+    ]
+  },
+  "BPQ/IBM/LSTM": {
+    "period": "BPQ",
+    "ticker": "IBM",
+    "model": "LSTM",
+    "learning_rate": 0.003,
+    "epochs": {
+      "2021": 91,
+      "2022": 96,
+      "2023": 91,
+      "2024": 21,
+      "2025": 19
+    },
+    "tune_last_target": "2008-12-31",
+    "holdout_first_target": "2009-01-02",
+    "candidates": [
+      {
+        "learning_rate": 0.001,
+        "mean_validation_qlike": 0.2470698914595717
+      },
+      {
+        "learning_rate": 0.003,
+        "mean_validation_qlike": 0.18162332470386233
+      }
+    ]
+  },
+  "BPQ/IBM/iTransformer": {
+    "period": "BPQ",
+    "ticker": "IBM",
+    "model": "iTransformer",
+    "learning_rate": 0.001,
+    "epochs": {
+      "2021": 58,
+      "2022": 71,
+      "2023": 75,
+      "2024": 81,
+      "2025": 67
+    },
+    "tune_last_target": "2008-12-31",
+    "holdout_first_target": "2009-01-02",
+    "candidates": [
+      {
+        "learning_rate": 0.001,
+        "mean_validation_qlike": 0.1765568354700791
+      },
+      {
+        "learning_rate": 0.003,
+        "mean_validation_qlike": 0.17834148197530003
+      }
+    ]
+  },
+  "BPQ/INTC/LSTM": {
+    "period": "BPQ",
+    "ticker": "INTC",
+    "model": "LSTM",
+    "learning_rate": 0.003,
+    "epochs": {
+      "2021": 89,
+      "2022": 86,
+      "2023": 88,
+      "2024": 78,
+      "2025": 109
+    },
+    "tune_last_target": "2008-12-31",
+    "holdout_first_target": "2009-01-02",
+    "candidates": [
+      {
+        "learning_rate": 0.001,
+        "mean_validation_qlike": 0.15529769886323352
+      },
+      {
+        "learning_rate": 0.003,
+        "mean_validation_qlike": 0.12767238297465816
+      }
+    ]
+  },
+  "BPQ/INTC/iTransformer": {
+    "period": "BPQ",
+    "ticker": "INTC",
+    "model": "iTransformer",
+    "learning_rate": 0.001,
+    "epochs": {
+      "2021": 43,
+      "2022": 58,
+      "2023": 74,
+      "2024": 88,
+      "2025": 51
+    },
+    "tune_last_target": "2008-12-31",
+    "holdout_first_target": "2009-01-02",
+    "candidates": [
+      {
+        "learning_rate": 0.001,
+        "mean_validation_qlike": 0.14956691766392138
+      },
+      {
+        "learning_rate": 0.003,
+        "mean_validation_qlike": 0.15048715485317735
+      }
+    ]
+  },
+  "BPQ/JNJ/LSTM": {
+    "period": "BPQ",
+    "ticker": "JNJ",
+    "model": "LSTM",
+    "learning_rate": 0.003,
+    "epochs": {
+      "2021": 141,
+      "2022": 138,
+      "2023": 136,
+      "2024": 20,
+      "2025": 146
+    },
+    "tune_last_target": "2008-12-31",
+    "holdout_first_target": "2009-01-02",
+    "candidates": [
+      {
+        "learning_rate": 0.001,
+        "mean_validation_qlike": 0.2175136686101185
+      },
+      {
+        "learning_rate": 0.003,
+        "mean_validation_qlike": 0.17889335729050707
+      }
+    ]
+  },
+  "BPQ/JNJ/iTransformer": {
+    "period": "BPQ",
+    "ticker": "JNJ",
+    "model": "iTransformer",
+    "learning_rate": 0.001,
+    "epochs": {
+      "2021": 48,
+      "2022": 59,
+      "2023": 75,
+      "2024": 86,
+      "2025": 45
+    },
+    "tune_last_target": "2008-12-31",
+    "holdout_first_target": "2009-01-02",
+    "candidates": [
+      {
+        "learning_rate": 0.001,
+        "mean_validation_qlike": 0.19325293686650497
+      },
+      {
+        "learning_rate": 0.003,
+        "mean_validation_qlike": 0.194932015441674
+      }
+    ]
+  },
+  "BPQ/JPM/LSTM": {
+    "period": "BPQ",
+    "ticker": "JPM",
+    "model": "LSTM",
+    "learning_rate": 0.003,
+    "epochs": {
+      "2021": 150,
+      "2022": 150,
+      "2023": 17,
+      "2024": 22,
+      "2025": 150
+    },
+    "tune_last_target": "2008-12-31",
+    "holdout_first_target": "2009-01-02",
+    "candidates": [
+      {
+        "learning_rate": 0.001,
+        "mean_validation_qlike": 0.3372952768952932
+      },
+      {
+        "learning_rate": 0.003,
+        "mean_validation_qlike": 0.2312207189643237
+      }
+    ]
+  },
+  "BPQ/JPM/iTransformer": {
+    "period": "BPQ",
+    "ticker": "JPM",
+    "model": "iTransformer",
+    "learning_rate": 0.001,
+    "epochs": {
+      "2021": 63,
+      "2022": 39,
+      "2023": 55,
+      "2024": 82,
+      "2025": 45
+    },
+    "tune_last_target": "2008-12-31",
+    "holdout_first_target": "2009-01-02",
+    "candidates": [
+      {
+        "learning_rate": 0.001,
+        "mean_validation_qlike": 0.21452333194632128
+      },
+      {
+        "learning_rate": 0.003,
+        "mean_validation_qlike": 0.21697967210406116
+      }
+    ]
+  },
+  "BPQ/KO/LSTM": {
+    "period": "BPQ",
+    "ticker": "KO",
+    "model": "LSTM",
+    "learning_rate": 0.003,
+    "epochs": {
+      "2021": 20,
+      "2022": 87,
+      "2023": 17,
+      "2024": 19,
+      "2025": 18
+    },
+    "tune_last_target": "2008-12-31",
+    "holdout_first_target": "2009-01-02",
+    "candidates": [
+      {
+        "learning_rate": 0.001,
+        "mean_validation_qlike": 0.2849532646963656
+      },
+      {
+        "learning_rate": 0.003,
+        "mean_validation_qlike": 0.2534188232305245
+      }
+    ]
+  },
+  "BPQ/KO/iTransformer": {
+    "period": "BPQ",
+    "ticker": "KO",
+    "model": "iTransformer",
+    "learning_rate": 0.003,
+    "epochs": {
+      "2021": 24,
+      "2022": 20,
+      "2023": 32,
+      "2024": 42,
+      "2025": 13
+    },
+    "tune_last_target": "2008-12-31",
+    "holdout_first_target": "2009-01-02",
+    "candidates": [
+      {
+        "learning_rate": 0.001,
+        "mean_validation_qlike": 0.22714574945518154
+      },
+      {
+        "learning_rate": 0.003,
+        "mean_validation_qlike": 0.22497145651659176
+      }
+    ]
+  },
+  "BPQ/MCD/LSTM": {
+    "period": "BPQ",
+    "ticker": "MCD",
+    "model": "LSTM",
+    "learning_rate": 0.003,
+    "epochs": {
+      "2021": 75,
+      "2022": 85,
+      "2023": 81,
+      "2024": 23,
+      "2025": 73
+    },
+    "tune_last_target": "2008-12-31",
+    "holdout_first_target": "2009-01-02",
+    "candidates": [
+      {
+        "learning_rate": 0.001,
+        "mean_validation_qlike": 0.18023389664060005
+      },
+      {
+        "learning_rate": 0.003,
+        "mean_validation_qlike": 0.17405253604145382
+      }
+    ]
+  },
+  "BPQ/MCD/iTransformer": {
+    "period": "BPQ",
+    "ticker": "MCD",
+    "model": "iTransformer",
+    "learning_rate": 0.001,
+    "epochs": {
+      "2021": 72,
+      "2022": 53,
+      "2023": 78,
+      "2024": 80,
+      "2025": 51
+    },
+    "tune_last_target": "2008-12-31",
+    "holdout_first_target": "2009-01-02",
+    "candidates": [
+      {
+        "learning_rate": 0.001,
+        "mean_validation_qlike": 0.18201010498939454
+      },
+      {
+        "learning_rate": 0.003,
+        "mean_validation_qlike": 0.18336434311011024
+      }
+    ]
+  },
+  "BPQ/MMM/LSTM": {
+    "period": "BPQ",
+    "ticker": "MMM",
+    "model": "LSTM",
+    "learning_rate": 0.003,
+    "epochs": {
+      "2021": 92,
+      "2022": 84,
+      "2023": 93,
+      "2024": 21,
+      "2025": 19
+    },
+    "tune_last_target": "2008-12-31",
+    "holdout_first_target": "2009-01-02",
+    "candidates": [
+      {
+        "learning_rate": 0.001,
+        "mean_validation_qlike": 0.2283617322416313
+      },
+      {
+        "learning_rate": 0.003,
+        "mean_validation_qlike": 0.19884327645417693
+      }
+    ]
+  },
+  "BPQ/MMM/iTransformer": {
+    "period": "BPQ",
+    "ticker": "MMM",
+    "model": "iTransformer",
+    "learning_rate": 0.001,
+    "epochs": {
+      "2021": 44,
+      "2022": 46,
+      "2023": 78,
+      "2024": 86,
+      "2025": 64
+    },
+    "tune_last_target": "2008-12-31",
+    "holdout_first_target": "2009-01-02",
+    "candidates": [
+      {
+        "learning_rate": 0.001,
+        "mean_validation_qlike": 0.1783687883586586
+      },
+      {
+        "learning_rate": 0.003,
+        "mean_validation_qlike": 0.18100419988997665
+      }
+    ]
+  },
+  "BPQ/MRK/LSTM": {
+    "period": "BPQ",
+    "ticker": "MRK",
+    "model": "LSTM",
+    "learning_rate": 0.003,
+    "epochs": {
+      "2021": 149,
+      "2022": 131,
+      "2023": 75,
+      "2024": 134,
+      "2025": 127
+    },
+    "tune_last_target": "2008-12-31",
+    "holdout_first_target": "2009-01-02",
+    "candidates": [
+      {
+        "learning_rate": 0.001,
+        "mean_validation_qlike": 0.2612059579929393
+      },
+      {
+        "learning_rate": 0.003,
+        "mean_validation_qlike": 0.24328213280179517
+      }
+    ]
+  },
+  "BPQ/MRK/iTransformer": {
+    "period": "BPQ",
+    "ticker": "MRK",
+    "model": "iTransformer",
+    "learning_rate": 0.001,
+    "epochs": {
+      "2021": 71,
+      "2022": 45,
+      "2023": 67,
+      "2024": 69,
+      "2025": 51
+    },
+    "tune_last_target": "2008-12-31",
+    "holdout_first_target": "2009-01-02",
+    "candidates": [
+      {
+        "learning_rate": 0.001,
+        "mean_validation_qlike": 0.28231803872838696
+      },
+      {
+        "learning_rate": 0.003,
+        "mean_validation_qlike": 0.28493417631495227
+      }
+    ]
+  },
+  "BPQ/MSFT/LSTM": {
+    "period": "BPQ",
+    "ticker": "MSFT",
+    "model": "LSTM",
+    "learning_rate": 0.003,
+    "epochs": {
+      "2021": 142,
+      "2022": 86,
+      "2023": 84,
+      "2024": 114,
+      "2025": 150
+    },
+    "tune_last_target": "2008-12-31",
+    "holdout_first_target": "2009-01-02",
+    "candidates": [
+      {
+        "learning_rate": 0.001,
+        "mean_validation_qlike": 0.18476047850079524
+      },
+      {
+        "learning_rate": 0.003,
+        "mean_validation_qlike": 0.1375123163802045
+      }
+    ]
+  },
+  "BPQ/MSFT/iTransformer": {
+    "period": "BPQ",
+    "ticker": "MSFT",
+    "model": "iTransformer",
+    "learning_rate": 0.001,
+    "epochs": {
+      "2021": 42,
+      "2022": 57,
+      "2023": 62,
+      "2024": 78,
+      "2025": 52
+    },
+    "tune_last_target": "2008-12-31",
+    "holdout_first_target": "2009-01-02",
+    "candidates": [
+      {
+        "learning_rate": 0.001,
+        "mean_validation_qlike": 0.15348814789065987
+      },
+      {
+        "learning_rate": 0.003,
+        "mean_validation_qlike": 0.1544130828597609
+      }
+    ]
+  },
+  "BPQ/NKE/LSTM": {
+    "period": "BPQ",
+    "ticker": "NKE",
+    "model": "LSTM",
+    "learning_rate": 0.003,
+    "epochs": {
+      "2021": 150,
+      "2022": 114,
+      "2023": 18,
+      "2024": 17,
+      "2025": 115
+    },
+    "tune_last_target": "2008-12-31",
+    "holdout_first_target": "2009-01-02",
+    "candidates": [
+      {
+        "learning_rate": 0.001,
+        "mean_validation_qlike": 0.2232390119099288
+      },
+      {
+        "learning_rate": 0.003,
+        "mean_validation_qlike": 0.18401757863368343
+      }
+    ]
+  },
+  "BPQ/NKE/iTransformer": {
+    "period": "BPQ",
+    "ticker": "NKE",
+    "model": "iTransformer",
+    "learning_rate": 0.001,
+    "epochs": {
+      "2021": 61,
+      "2022": 57,
+      "2023": 69,
+      "2024": 70,
+      "2025": 45
+    },
+    "tune_last_target": "2008-12-31",
+    "holdout_first_target": "2009-01-02",
+    "candidates": [
+      {
+        "learning_rate": 0.001,
+        "mean_validation_qlike": 0.17074377916518477
+      },
+      {
+        "learning_rate": 0.003,
+        "mean_validation_qlike": 0.17365058316791246
+      }
+    ]
+  },
+  "BPQ/PFE/LSTM": {
+    "period": "BPQ",
+    "ticker": "PFE",
+    "model": "LSTM",
+    "learning_rate": 0.001,
+    "epochs": {
+      "2021": 150,
+      "2022": 150,
+      "2023": 150,
+      "2024": 150,
+      "2025": 150
+    },
+    "tune_last_target": "2008-12-31",
+    "holdout_first_target": "2009-01-02",
+    "candidates": [
+      {
+        "learning_rate": 0.001,
+        "mean_validation_qlike": 0.1336158198288629
+      },
+      {
+        "learning_rate": 0.003,
+        "mean_validation_qlike": 0.13510502883734138
+      }
+    ]
+  },
+  "BPQ/PFE/iTransformer": {
+    "period": "BPQ",
+    "ticker": "PFE",
+    "model": "iTransformer",
+    "learning_rate": 0.001,
+    "epochs": {
+      "2021": 62,
+      "2022": 46,
+      "2023": 63,
+      "2024": 76,
+      "2025": 58
+    },
+    "tune_last_target": "2008-12-31",
+    "holdout_first_target": "2009-01-02",
+    "candidates": [
+      {
+        "learning_rate": 0.001,
+        "mean_validation_qlike": 0.1479217339288717
+      },
+      {
+        "learning_rate": 0.003,
+        "mean_validation_qlike": 0.14937243850546073
+      }
+    ]
+  },
+  "BPQ/PG/LSTM": {
+    "period": "BPQ",
+    "ticker": "PG",
+    "model": "LSTM",
+    "learning_rate": 0.003,
+    "epochs": {
+      "2021": 131,
+      "2022": 150,
+      "2023": 130,
+      "2024": 21,
+      "2025": 150
+    },
+    "tune_last_target": "2008-12-31",
+    "holdout_first_target": "2009-01-02",
+    "candidates": [
+      {
+        "learning_rate": 0.001,
+        "mean_validation_qlike": 0.2020393963921522
+      },
+      {
+        "learning_rate": 0.003,
+        "mean_validation_qlike": 0.17166717754843544
+      }
+    ]
+  },
+  "BPQ/PG/iTransformer": {
+    "period": "BPQ",
+    "ticker": "PG",
+    "model": "iTransformer",
+    "learning_rate": 0.003,
+    "epochs": {
+      "2021": 24,
+      "2022": 36,
+      "2023": 21,
+      "2024": 38,
+      "2025": 33
+    },
+    "tune_last_target": "2008-12-31",
+    "holdout_first_target": "2009-01-02",
+    "candidates": [
+      {
+        "learning_rate": 0.001,
+        "mean_validation_qlike": 0.18764068861072009
+      },
+      {
+        "learning_rate": 0.003,
+        "mean_validation_qlike": 0.18715461767812164
+      }
+    ]
+  },
+  "BPQ/TRV/LSTM": {
+    "period": "BPQ",
+    "ticker": "TRV",
+    "model": "LSTM",
+    "learning_rate": 0.003,
+    "epochs": {
+      "2021": 22,
+      "2022": 18,
+      "2023": 16,
+      "2024": 21,
+      "2025": 18
+    },
+    "tune_last_target": "2008-12-31",
+    "holdout_first_target": "2009-01-02",
+    "candidates": [
+      {
+        "learning_rate": 0.001,
+        "mean_validation_qlike": 0.5472023013141074
+      },
+      {
+        "learning_rate": 0.003,
+        "mean_validation_qlike": 0.4910728847490324
+      }
+    ]
+  },
+  "BPQ/TRV/iTransformer": {
+    "period": "BPQ",
+    "ticker": "TRV",
+    "model": "iTransformer",
+    "learning_rate": 0.003,
+    "epochs": {
+      "2021": 26,
+      "2022": 24,
+      "2023": 23,
+      "2024": 25,
+      "2025": 24
+    },
+    "tune_last_target": "2008-12-31",
+    "holdout_first_target": "2009-01-02",
+    "candidates": [
+      {
+        "learning_rate": 0.001,
+        "mean_validation_qlike": 0.2732269287336748
+      },
+      {
+        "learning_rate": 0.003,
+        "mean_validation_qlike": 0.2718416043992755
+      }
+    ]
+  },
+  "BPQ/UNH/LSTM": {
+    "period": "BPQ",
+    "ticker": "UNH",
+    "model": "LSTM",
+    "learning_rate": 0.003,
+    "epochs": {
+      "2021": 71,
+      "2022": 65,
+      "2023": 60,
+      "2024": 21,
+      "2025": 69
+    },
+    "tune_last_target": "2008-12-31",
+    "holdout_first_target": "2009-01-02",
+    "candidates": [
+      {
+        "learning_rate": 0.001,
+        "mean_validation_qlike": 0.304392625696111
+      },
+      {
+        "learning_rate": 0.003,
+        "mean_validation_qlike": 0.25795903684017185
+      }
+    ]
+  },
+  "BPQ/UNH/iTransformer": {
+    "period": "BPQ",
+    "ticker": "UNH",
+    "model": "iTransformer",
+    "learning_rate": 0.003,
+    "epochs": {
+      "2021": 26,
+      "2022": 10,
+      "2023": 18,
+      "2024": 34,
+      "2025": 14
+    },
+    "tune_last_target": "2008-12-31",
+    "holdout_first_target": "2009-01-02",
+    "candidates": [
+      {
+        "learning_rate": 0.001,
+        "mean_validation_qlike": 0.23676005194881813
+      },
+      {
+        "learning_rate": 0.003,
+        "mean_validation_qlike": 0.2328177182457262
+      }
+    ]
+  },
+  "BPQ/UTX/LSTM": {
+    "period": "BPQ",
+    "ticker": "UTX",
+    "model": "LSTM",
+    "learning_rate": 0.003,
+    "epochs": {
+      "2021": 148,
+      "2022": 88,
+      "2023": 90,
+      "2024": 20,
+      "2025": 90
+    },
+    "tune_last_target": "2008-12-31",
+    "holdout_first_target": "2009-01-02",
+    "candidates": [
+      {
+        "learning_rate": 0.001,
+        "mean_validation_qlike": 0.24209520013877026
+      },
+      {
+        "learning_rate": 0.003,
+        "mean_validation_qlike": 0.19587376585102376
+      }
+    ]
+  },
+  "BPQ/UTX/iTransformer": {
+    "period": "BPQ",
+    "ticker": "UTX",
+    "model": "iTransformer",
+    "learning_rate": 0.001,
+    "epochs": {
+      "2021": 41,
+      "2022": 50,
+      "2023": 16,
+      "2024": 64,
+      "2025": 55
+    },
+    "tune_last_target": "2008-12-31",
+    "holdout_first_target": "2009-01-02",
+    "candidates": [
+      {
+        "learning_rate": 0.001,
+        "mean_validation_qlike": 0.21082949280107027
+      },
+      {
+        "learning_rate": 0.003,
+        "mean_validation_qlike": 0.21268136790528042
+      }
+    ]
+  },
+  "BPQ/VZ/LSTM": {
+    "period": "BPQ",
+    "ticker": "VZ",
+    "model": "LSTM",
+    "learning_rate": 0.003,
+    "epochs": {
+      "2021": 149,
+      "2022": 150,
+      "2023": 144,
+      "2024": 150,
+      "2025": 150
+    },
+    "tune_last_target": "2008-12-31",
+    "holdout_first_target": "2009-01-02",
+    "candidates": [
+      {
+        "learning_rate": 0.001,
+        "mean_validation_qlike": 0.19500249928592142
+      },
+      {
+        "learning_rate": 0.003,
+        "mean_validation_qlike": 0.16458286205437697
+      }
+    ]
+  },
+  "BPQ/VZ/iTransformer": {
+    "period": "BPQ",
+    "ticker": "VZ",
+    "model": "iTransformer",
+    "learning_rate": 0.001,
+    "epochs": {
+      "2021": 61,
+      "2022": 59,
+      "2023": 43,
+      "2024": 77,
+      "2025": 72
+    },
+    "tune_last_target": "2008-12-31",
+    "holdout_first_target": "2009-01-02",
+    "candidates": [
+      {
+        "learning_rate": 0.001,
+        "mean_validation_qlike": 0.18491735731022724
+      },
+      {
+        "learning_rate": 0.003,
+        "mean_validation_qlike": 0.18707571656530564
+      }
+    ]
+  },
+  "BPQ/WMT/LSTM": {
+    "period": "BPQ",
+    "ticker": "WMT",
+    "model": "LSTM",
+    "learning_rate": 0.003,
+    "epochs": {
+      "2021": 94,
+      "2022": 94,
+      "2023": 95,
+      "2024": 113,
+      "2025": 93
+    },
+    "tune_last_target": "2008-12-31",
+    "holdout_first_target": "2009-01-02",
+    "candidates": [
+      {
+        "learning_rate": 0.001,
+        "mean_validation_qlike": 0.20184341491462549
+      },
+      {
+        "learning_rate": 0.003,
+        "mean_validation_qlike": 0.1579653088638921
+      }
+    ]
+  },
+  "BPQ/WMT/iTransformer": {
+    "period": "BPQ",
+    "ticker": "WMT",
+    "model": "iTransformer",
+    "learning_rate": 0.001,
+    "epochs": {
+      "2021": 41,
+      "2022": 69,
+      "2023": 43,
+      "2024": 72,
+      "2025": 40
+    },
+    "tune_last_target": "2008-12-31",
+    "holdout_first_target": "2009-01-02",
+    "candidates": [
+      {
+        "learning_rate": 0.001,
+        "mean_validation_qlike": 0.17432071795803444
+      },
+      {
+        "learning_rate": 0.003,
+        "mean_validation_qlike": 0.17691855661452585
+      }
+    ]
+  },
+  "BPQ/XOM/LSTM": {
+    "period": "BPQ",
+    "ticker": "XOM",
+    "model": "LSTM",
+    "learning_rate": 0.003,
+    "epochs": {
+      "2021": 150,
+      "2022": 126,
+      "2023": 74,
+      "2024": 150,
+      "2025": 106
+    },
+    "tune_last_target": "2008-12-31",
+    "holdout_first_target": "2009-01-02",
+    "candidates": [
+      {
+        "learning_rate": 0.001,
+        "mean_validation_qlike": 0.1844747002025477
+      },
+      {
+        "learning_rate": 0.003,
+        "mean_validation_qlike": 0.1645144475566783
+      }
+    ]
+  },
+  "BPQ/XOM/iTransformer": {
+    "period": "BPQ",
+    "ticker": "XOM",
+    "model": "iTransformer",
+    "learning_rate": 0.001,
+    "epochs": {
+      "2021": 88,
+      "2022": 79,
+      "2023": 90,
+      "2024": 94,
+      "2025": 79
+    },
+    "tune_last_target": "2008-12-31",
+    "holdout_first_target": "2009-01-02",
+    "candidates": [
+      {
+        "learning_rate": 0.001,
+        "mean_validation_qlike": 0.16422280880290235
+      },
+      {
+        "learning_rate": 0.003,
+        "mean_validation_qlike": 0.16436584744827593
+      }
+    ]
+  },
+  "VOLARE/AXP/LSTM": {
+    "period": "VOLARE",
+    "ticker": "AXP",
+    "model": "LSTM",
+    "learning_rate": 0.003,
+    "epochs": {
+      "2021": 52,
+      "2022": 50,
+      "2023": 51,
+      "2024": 53,
+      "2025": 54
+    },
+    "tune_last_target": "2021-12-31",
+    "holdout_first_target": "2022-01-03",
+    "candidates": [
+      {
+        "learning_rate": 0.001,
+        "mean_validation_qlike": 0.20284510415300758
+      },
+      {
+        "learning_rate": 0.003,
+        "mean_validation_qlike": 0.1695802701397281
+      }
+    ]
+  },
+  "VOLARE/AXP/iTransformer": {
+    "period": "VOLARE",
+    "ticker": "AXP",
+    "model": "iTransformer",
+    "learning_rate": 0.001,
+    "epochs": {
+      "2021": 62,
+      "2022": 78,
+      "2023": 7,
+      "2024": 91,
+      "2025": 3
+    },
+    "tune_last_target": "2021-12-31",
+    "holdout_first_target": "2022-01-03",
+    "candidates": [
+      {
+        "learning_rate": 0.001,
+        "mean_validation_qlike": 0.23723992196553167
+      },
+      {
+        "learning_rate": 0.003,
+        "mean_validation_qlike": 0.24125599688999202
+      }
+    ]
+  },
+  "VOLARE/BA/LSTM": {
+    "period": "VOLARE",
+    "ticker": "BA",
+    "model": "LSTM",
+    "learning_rate": 0.003,
+    "epochs": {
+      "2021": 36,
+      "2022": 10,
+      "2023": 32,
+      "2024": 39,
+      "2025": 37
+    },
+    "tune_last_target": "2021-12-31",
+    "holdout_first_target": "2022-01-03",
+    "candidates": [
+      {
+        "learning_rate": 0.001,
+        "mean_validation_qlike": 0.1336941554540137
+      },
+      {
+        "learning_rate": 0.003,
+        "mean_validation_qlike": 0.11623825418382147
+      }
+    ]
+  },
+  "VOLARE/BA/iTransformer": {
+    "period": "VOLARE",
+    "ticker": "BA",
+    "model": "iTransformer",
+    "learning_rate": 0.003,
+    "epochs": {
+      "2021": 14,
+      "2022": 14,
+      "2023": 26,
+      "2024": 29,
+      "2025": 20
+    },
+    "tune_last_target": "2021-12-31",
+    "holdout_first_target": "2022-01-03",
+    "candidates": [
+      {
+        "learning_rate": 0.001,
+        "mean_validation_qlike": 0.14264315892911442
+      },
+      {
+        "learning_rate": 0.003,
+        "mean_validation_qlike": 0.14189591605325433
+      }
+    ]
+  },
+  "VOLARE/CAT/LSTM": {
+    "period": "VOLARE",
+    "ticker": "CAT",
+    "model": "LSTM",
+    "learning_rate": 0.003,
+    "epochs": {
+      "2021": 58,
+      "2022": 53,
+      "2023": 47,
+      "2024": 38,
+      "2025": 55
+    },
+    "tune_last_target": "2021-12-31",
+    "holdout_first_target": "2022-01-03",
+    "candidates": [
+      {
+        "learning_rate": 0.001,
+        "mean_validation_qlike": 0.13946417973224423
+      },
+      {
+        "learning_rate": 0.003,
+        "mean_validation_qlike": 0.12746568968487054
+      }
+    ]
+  },
+  "VOLARE/CAT/iTransformer": {
+    "period": "VOLARE",
+    "ticker": "CAT",
+    "model": "iTransformer",
+    "learning_rate": 0.001,
+    "epochs": {
+      "2021": 51,
+      "2022": 41,
+      "2023": 76,
+      "2024": 102,
+      "2025": 2
+    },
+    "tune_last_target": "2021-12-31",
+    "holdout_first_target": "2022-01-03",
+    "candidates": [
+      {
+        "learning_rate": 0.001,
+        "mean_validation_qlike": 0.15583210408905954
+      },
+      {
+        "learning_rate": 0.003,
+        "mean_validation_qlike": 0.15889317991931204
+      }
+    ]
+  },
+  "VOLARE/CSCO/LSTM": {
+    "period": "VOLARE",
+    "ticker": "CSCO",
+    "model": "LSTM",
+    "learning_rate": 0.003,
+    "epochs": {
+      "2021": 29,
+      "2022": 9,
+      "2023": 28,
+      "2024": 30,
+      "2025": 27
+    },
+    "tune_last_target": "2021-12-31",
+    "holdout_first_target": "2022-01-03",
+    "candidates": [
+      {
+        "learning_rate": 0.001,
+        "mean_validation_qlike": 0.23398136437981867
+      },
+      {
+        "learning_rate": 0.003,
+        "mean_validation_qlike": 0.228142650316341
+      }
+    ]
+  },
+  "VOLARE/CSCO/iTransformer": {
+    "period": "VOLARE",
+    "ticker": "CSCO",
+    "model": "iTransformer",
+    "learning_rate": 0.003,
+    "epochs": {
+      "2021": 15,
+      "2022": 43,
+      "2023": 17,
+      "2024": 38,
+      "2025": 32
+    },
+    "tune_last_target": "2021-12-31",
+    "holdout_first_target": "2022-01-03",
+    "candidates": [
+      {
+        "learning_rate": 0.001,
+        "mean_validation_qlike": 0.2844332859522499
+      },
+      {
+        "learning_rate": 0.003,
+        "mean_validation_qlike": 0.26788472252511986
+      }
+    ]
+  },
+  "VOLARE/CVX/LSTM": {
+    "period": "VOLARE",
+    "ticker": "CVX",
+    "model": "LSTM",
+    "learning_rate": 0.003,
+    "epochs": {
+      "2021": 13,
+      "2022": 10,
+      "2023": 9,
+      "2024": 14,
+      "2025": 11
+    },
+    "tune_last_target": "2021-12-31",
+    "holdout_first_target": "2022-01-03",
+    "candidates": [
+      {
+        "learning_rate": 0.001,
+        "mean_validation_qlike": 0.1657018490646093
+      },
+      {
+        "learning_rate": 0.003,
+        "mean_validation_qlike": 0.16569841300862242
+      }
+    ]
+  },
+  "VOLARE/CVX/iTransformer": {
+    "period": "VOLARE",
+    "ticker": "CVX",
+    "model": "iTransformer",
+    "learning_rate": 0.003,
+    "epochs": {
+      "2021": 38,
+      "2022": 21,
+      "2023": 3,
+      "2024": 20,
+      "2025": 19
+    },
+    "tune_last_target": "2021-12-31",
+    "holdout_first_target": "2022-01-03",
+    "candidates": [
+      {
+        "learning_rate": 0.001,
+        "mean_validation_qlike": 0.2038644593867188
+      },
+      {
+        "learning_rate": 0.003,
+        "mean_validation_qlike": 0.19658107170911804
+      }
+    ]
+  },
+  "VOLARE/DIS/LSTM": {
+    "period": "VOLARE",
+    "ticker": "DIS",
+    "model": "LSTM",
+    "learning_rate": 0.003,
+    "epochs": {
+      "2021": 41,
+      "2022": 40,
+      "2023": 51,
+      "2024": 43,
+      "2025": 54
+    },
+    "tune_last_target": "2021-12-31",
+    "holdout_first_target": "2022-01-03",
+    "candidates": [
+      {
+        "learning_rate": 0.001,
+        "mean_validation_qlike": 0.1990916829607285
+      },
+      {
+        "learning_rate": 0.003,
+        "mean_validation_qlike": 0.17490569000587824
+      }
+    ]
+  },
+  "VOLARE/DIS/iTransformer": {
+    "period": "VOLARE",
+    "ticker": "DIS",
+    "model": "iTransformer",
+    "learning_rate": 0.003,
+    "epochs": {
+      "2021": 8,
+      "2022": 45,
+      "2023": 30,
+      "2024": 49,
+      "2025": 28
+    },
+    "tune_last_target": "2021-12-31",
+    "holdout_first_target": "2022-01-03",
+    "candidates": [
+      {
+        "learning_rate": 0.001,
+        "mean_validation_qlike": 0.21861191283709536
+      },
+      {
+        "learning_rate": 0.003,
+        "mean_validation_qlike": 0.21114804706310036
+      }
+    ]
+  },
+  "VOLARE/GE/LSTM": {
+    "period": "VOLARE",
+    "ticker": "GE",
+    "model": "LSTM",
+    "learning_rate": 0.003,
+    "epochs": {
+      "2021": 38,
+      "2022": 52,
+      "2023": 47,
+      "2024": 39,
+      "2025": 39
+    },
+    "tune_last_target": "2021-12-31",
+    "holdout_first_target": "2022-01-03",
+    "candidates": [
+      {
+        "learning_rate": 0.001,
+        "mean_validation_qlike": 0.19216823497177488
+      },
+      {
+        "learning_rate": 0.003,
+        "mean_validation_qlike": 0.16706912307996297
+      }
+    ]
+  },
+  "VOLARE/GE/iTransformer": {
+    "period": "VOLARE",
+    "ticker": "GE",
+    "model": "iTransformer",
+    "learning_rate": 0.001,
+    "epochs": {
+      "2021": 59,
+      "2022": 41,
+      "2023": 83,
+      "2024": 82,
+      "2025": 58
+    },
+    "tune_last_target": "2021-12-31",
+    "holdout_first_target": "2022-01-03",
+    "candidates": [
+      {
+        "learning_rate": 0.001,
+        "mean_validation_qlike": 0.19146173074390727
+      },
+      {
+        "learning_rate": 0.003,
+        "mean_validation_qlike": 0.19548206896935771
+      }
+    ]
+  },
+  "VOLARE/HD/LSTM": {
+    "period": "VOLARE",
+    "ticker": "HD",
+    "model": "LSTM",
+    "learning_rate": 0.003,
+    "epochs": {
+      "2021": 38,
+      "2022": 50,
+      "2023": 47,
+      "2024": 38,
+      "2025": 55
+    },
+    "tune_last_target": "2021-12-31",
+    "holdout_first_target": "2022-01-03",
+    "candidates": [
+      {
+        "learning_rate": 0.001,
+        "mean_validation_qlike": 0.1466726037670935
+      },
+      {
+        "learning_rate": 0.003,
+        "mean_validation_qlike": 0.10691073366466197
+      }
+    ]
+  },
+  "VOLARE/HD/iTransformer": {
+    "period": "VOLARE",
+    "ticker": "HD",
+    "model": "iTransformer",
+    "learning_rate": 0.001,
+    "epochs": {
+      "2021": 52,
+      "2022": 41,
+      "2023": 67,
+      "2024": 64,
+      "2025": 76
+    },
+    "tune_last_target": "2021-12-31",
+    "holdout_first_target": "2022-01-03",
+    "candidates": [
+      {
+        "learning_rate": 0.001,
+        "mean_validation_qlike": 0.14063447115782107
+      },
+      {
+        "learning_rate": 0.003,
+        "mean_validation_qlike": 0.1439546076618677
+      }
+    ]
+  },
+  "VOLARE/IBM/LSTM": {
+    "period": "VOLARE",
+    "ticker": "IBM",
+    "model": "LSTM",
+    "learning_rate": 0.003,
+    "epochs": {
+      "2021": 38,
+      "2022": 53,
+      "2023": 48,
+      "2024": 37,
+      "2025": 53
+    },
+    "tune_last_target": "2021-12-31",
+    "holdout_first_target": "2022-01-03",
+    "candidates": [
+      {
+        "learning_rate": 0.001,
+        "mean_validation_qlike": 0.1544683958309056
+      },
+      {
+        "learning_rate": 0.003,
+        "mean_validation_qlike": 0.1295098136356211
+      }
+    ]
+  },
+  "VOLARE/IBM/iTransformer": {
+    "period": "VOLARE",
+    "ticker": "IBM",
+    "model": "iTransformer",
+    "learning_rate": 0.003,
+    "epochs": {
+      "2021": 50,
+      "2022": 21,
+      "2023": 36,
+      "2024": 16,
+      "2025": 22
+    },
+    "tune_last_target": "2021-12-31",
+    "holdout_first_target": "2022-01-03",
+    "candidates": [
+      {
+        "learning_rate": 0.001,
+        "mean_validation_qlike": 0.15672119183272792
+      },
+      {
+        "learning_rate": 0.003,
+        "mean_validation_qlike": 0.1558383614401781
+      }
+    ]
+  },
+  "VOLARE/INTC/LSTM": {
+    "period": "VOLARE",
+    "ticker": "INTC",
+    "model": "LSTM",
+    "learning_rate": 0.001,
+    "epochs": {
+      "2021": 36,
+      "2022": 29,
+      "2023": 26,
+      "2024": 38,
+      "2025": 30
+    },
+    "tune_last_target": "2021-12-31",
+    "holdout_first_target": "2022-01-03",
+    "candidates": [
+      {
+        "learning_rate": 0.001,
+        "mean_validation_qlike": 0.2643884631249799
+      },
+      {
+        "learning_rate": 0.003,
+        "mean_validation_qlike": 0.26508118892974686
+      }
+    ]
+  },
+  "VOLARE/INTC/iTransformer": {
+    "period": "VOLARE",
+    "ticker": "INTC",
+    "model": "iTransformer",
+    "learning_rate": 0.003,
+    "epochs": {
+      "2021": 8,
+      "2022": 7,
+      "2023": 9,
+      "2024": 10,
+      "2025": 37
+    },
+    "tune_last_target": "2021-12-31",
+    "holdout_first_target": "2022-01-03",
+    "candidates": [
+      {
+        "learning_rate": 0.001,
+        "mean_validation_qlike": 0.28497812393266314
+      },
+      {
+        "learning_rate": 0.003,
+        "mean_validation_qlike": 0.28269329040168556
+      }
+    ]
+  },
+  "VOLARE/JNJ/LSTM": {
+    "period": "VOLARE",
+    "ticker": "JNJ",
+    "model": "LSTM",
+    "learning_rate": 0.001,
+    "epochs": {
+      "2021": 33,
+      "2022": 25,
+      "2023": 25,
+      "2024": 38,
+      "2025": 26
+    },
+    "tune_last_target": "2021-12-31",
+    "holdout_first_target": "2022-01-03",
+    "candidates": [
+      {
+        "learning_rate": 0.001,
+        "mean_validation_qlike": 0.15355506920101875
+      },
+      {
+        "learning_rate": 0.003,
+        "mean_validation_qlike": 0.1535724997926724
+      }
+    ]
+  },
+  "VOLARE/JNJ/iTransformer": {
+    "period": "VOLARE",
+    "ticker": "JNJ",
+    "model": "iTransformer",
+    "learning_rate": 0.003,
+    "epochs": {
+      "2021": 18,
+      "2022": 28,
+      "2023": 2,
+      "2024": 25,
+      "2025": 27
+    },
+    "tune_last_target": "2021-12-31",
+    "holdout_first_target": "2022-01-03",
+    "candidates": [
+      {
+        "learning_rate": 0.001,
+        "mean_validation_qlike": 0.1552133196070697
+      },
+      {
+        "learning_rate": 0.003,
+        "mean_validation_qlike": 0.14954152746045613
+      }
+    ]
+  },
+  "VOLARE/JPM/LSTM": {
+    "period": "VOLARE",
+    "ticker": "JPM",
+    "model": "LSTM",
+    "learning_rate": 0.003,
+    "epochs": {
+      "2021": 31,
+      "2022": 35,
+      "2023": 27,
+      "2024": 30,
+      "2025": 31
+    },
+    "tune_last_target": "2021-12-31",
+    "holdout_first_target": "2022-01-03",
+    "candidates": [
+      {
+        "learning_rate": 0.001,
+        "mean_validation_qlike": 0.11890916738143124
+      },
+      {
+        "learning_rate": 0.003,
+        "mean_validation_qlike": 0.10919762464040914
+      }
+    ]
+  },
+  "VOLARE/JPM/iTransformer": {
+    "period": "VOLARE",
+    "ticker": "JPM",
+    "model": "iTransformer",
+    "learning_rate": 0.003,
+    "epochs": {
+      "2021": 36,
+      "2022": 21,
+      "2023": 23,
+      "2024": 52,
+      "2025": 20
+    },
+    "tune_last_target": "2021-12-31",
+    "holdout_first_target": "2022-01-03",
+    "candidates": [
+      {
+        "learning_rate": 0.001,
+        "mean_validation_qlike": 0.11623694826001299
+      },
+      {
+        "learning_rate": 0.003,
+        "mean_validation_qlike": 0.11244751889874631
+      }
+    ]
+  },
+  "VOLARE/KO/LSTM": {
+    "period": "VOLARE",
+    "ticker": "KO",
+    "model": "LSTM",
+    "learning_rate": 0.003,
+    "epochs": {
+      "2021": 40,
+      "2022": 52,
+      "2023": 50,
+      "2024": 40,
+      "2025": 51
+    },
+    "tune_last_target": "2021-12-31",
+    "holdout_first_target": "2022-01-03",
+    "candidates": [
+      {
+        "learning_rate": 0.001,
+        "mean_validation_qlike": 0.1486069574210715
+      },
+      {
+        "learning_rate": 0.003,
+        "mean_validation_qlike": 0.12666954007428938
+      }
+    ]
+  },
+  "VOLARE/KO/iTransformer": {
+    "period": "VOLARE",
+    "ticker": "KO",
+    "model": "iTransformer",
+    "learning_rate": 0.003,
+    "epochs": {
+      "2021": 11,
+      "2022": 44,
+      "2023": 14,
+      "2024": 55,
+      "2025": 46
+    },
+    "tune_last_target": "2021-12-31",
+    "holdout_first_target": "2022-01-03",
+    "candidates": [
+      {
+        "learning_rate": 0.001,
+        "mean_validation_qlike": 0.15625152546280002
+      },
+      {
+        "learning_rate": 0.003,
+        "mean_validation_qlike": 0.15255842057053254
+      }
+    ]
+  },
+  "VOLARE/MCD/LSTM": {
+    "period": "VOLARE",
+    "ticker": "MCD",
+    "model": "LSTM",
+    "learning_rate": 0.003,
+    "epochs": {
+      "2021": 36,
+      "2022": 36,
+      "2023": 34,
+      "2024": 36,
+      "2025": 37
+    },
+    "tune_last_target": "2021-12-31",
+    "holdout_first_target": "2022-01-03",
+    "candidates": [
+      {
+        "learning_rate": 0.001,
+        "mean_validation_qlike": 0.13411850547683324
+      },
+      {
+        "learning_rate": 0.003,
+        "mean_validation_qlike": 0.11412370207327849
+      }
+    ]
+  },
+  "VOLARE/MCD/iTransformer": {
+    "period": "VOLARE",
+    "ticker": "MCD",
+    "model": "iTransformer",
+    "learning_rate": 0.003,
+    "epochs": {
+      "2021": 17,
+      "2022": 21,
+      "2023": 15,
+      "2024": 30,
+      "2025": 18
+    },
+    "tune_last_target": "2021-12-31",
+    "holdout_first_target": "2022-01-03",
+    "candidates": [
+      {
+        "learning_rate": 0.001,
+        "mean_validation_qlike": 0.14286463690828513
+      },
+      {
+        "learning_rate": 0.003,
+        "mean_validation_qlike": 0.1406147885344083
+      }
+    ]
+  },
+  "VOLARE/MMM/LSTM": {
+    "period": "VOLARE",
+    "ticker": "MMM",
+    "model": "LSTM",
+    "learning_rate": 0.003,
+    "epochs": {
+      "2021": 37,
+      "2022": 55,
+      "2023": 50,
+      "2024": 39,
+      "2025": 58
+    },
+    "tune_last_target": "2021-12-31",
+    "holdout_first_target": "2022-01-03",
+    "candidates": [
+      {
+        "learning_rate": 0.001,
+        "mean_validation_qlike": 0.1557550972274565
+      },
+      {
+        "learning_rate": 0.003,
+        "mean_validation_qlike": 0.13687675281472886
+      }
+    ]
+  },
+  "VOLARE/MMM/iTransformer": {
+    "period": "VOLARE",
+    "ticker": "MMM",
+    "model": "iTransformer",
+    "learning_rate": 0.003,
+    "epochs": {
+      "2021": 28,
+      "2022": 21,
+      "2023": 45,
+      "2024": 15,
+      "2025": 1
+    },
+    "tune_last_target": "2021-12-31",
+    "holdout_first_target": "2022-01-03",
+    "candidates": [
+      {
+        "learning_rate": 0.001,
+        "mean_validation_qlike": 0.17775691483444456
+      },
+      {
+        "learning_rate": 0.003,
+        "mean_validation_qlike": 0.17441080244754054
+      }
+    ]
+  },
+  "VOLARE/MRK/LSTM": {
+    "period": "VOLARE",
+    "ticker": "MRK",
+    "model": "LSTM",
+    "learning_rate": 0.003,
+    "epochs": {
+      "2021": 59,
+      "2022": 54,
+      "2023": 66,
+      "2024": 56,
+      "2025": 55
+    },
+    "tune_last_target": "2021-12-31",
+    "holdout_first_target": "2022-01-03",
+    "candidates": [
+      {
+        "learning_rate": 0.001,
+        "mean_validation_qlike": 0.1616283291504704
+      },
+      {
+        "learning_rate": 0.003,
+        "mean_validation_qlike": 0.14712908628013519
+      }
+    ]
+  },
+  "VOLARE/MRK/iTransformer": {
+    "period": "VOLARE",
+    "ticker": "MRK",
+    "model": "iTransformer",
+    "learning_rate": 0.003,
+    "epochs": {
+      "2021": 25,
+      "2022": 11,
+      "2023": 19,
+      "2024": 15,
+      "2025": 15
+    },
+    "tune_last_target": "2021-12-31",
+    "holdout_first_target": "2022-01-03",
+    "candidates": [
+      {
+        "learning_rate": 0.001,
+        "mean_validation_qlike": 0.19804915390095584
+      },
+      {
+        "learning_rate": 0.003,
+        "mean_validation_qlike": 0.19773586246994054
+      }
+    ]
+  },
+  "VOLARE/MSFT/LSTM": {
+    "period": "VOLARE",
+    "ticker": "MSFT",
+    "model": "LSTM",
+    "learning_rate": 0.003,
+    "epochs": {
+      "2021": 52,
+      "2022": 50,
+      "2023": 50,
+      "2024": 48,
+      "2025": 49
+    },
+    "tune_last_target": "2021-12-31",
+    "holdout_first_target": "2022-01-03",
+    "candidates": [
+      {
+        "learning_rate": 0.001,
+        "mean_validation_qlike": 0.2273716790268891
+      },
+      {
+        "learning_rate": 0.003,
+        "mean_validation_qlike": 0.21844095560143129
+      }
+    ]
+  },
+  "VOLARE/MSFT/iTransformer": {
+    "period": "VOLARE",
+    "ticker": "MSFT",
+    "model": "iTransformer",
+    "learning_rate": 0.003,
+    "epochs": {
+      "2021": 26,
+      "2022": 32,
+      "2023": 33,
+      "2024": 42,
+      "2025": 22
+    },
+    "tune_last_target": "2021-12-31",
+    "holdout_first_target": "2022-01-03",
+    "candidates": [
+      {
+        "learning_rate": 0.001,
+        "mean_validation_qlike": 0.2440308165546427
+      },
+      {
+        "learning_rate": 0.003,
+        "mean_validation_qlike": 0.23984295288717822
+      }
+    ]
+  },
+  "VOLARE/NKE/LSTM": {
+    "period": "VOLARE",
+    "ticker": "NKE",
+    "model": "LSTM",
+    "learning_rate": 0.003,
+    "epochs": {
+      "2021": 40,
+      "2022": 39,
+      "2023": 47,
+      "2024": 39,
+      "2025": 41
+    },
+    "tune_last_target": "2021-12-31",
+    "holdout_first_target": "2022-01-03",
+    "candidates": [
+      {
+        "learning_rate": 0.001,
+        "mean_validation_qlike": 0.1484537582749352
+      },
+      {
+        "learning_rate": 0.003,
+        "mean_validation_qlike": 0.12999611513124448
+      }
+    ]
+  },
+  "VOLARE/NKE/iTransformer": {
+    "period": "VOLARE",
+    "ticker": "NKE",
+    "model": "iTransformer",
+    "learning_rate": 0.003,
+    "epochs": {
+      "2021": 35,
+      "2022": 21,
+      "2023": 38,
+      "2024": 41,
+      "2025": 40
+    },
+    "tune_last_target": "2021-12-31",
+    "holdout_first_target": "2022-01-03",
+    "candidates": [
+      {
+        "learning_rate": 0.001,
+        "mean_validation_qlike": 0.1699990780949427
+      },
+      {
+        "learning_rate": 0.003,
+        "mean_validation_qlike": 0.16158065919468445
+      }
+    ]
+  },
+  "VOLARE/PFE/LSTM": {
+    "period": "VOLARE",
+    "ticker": "PFE",
+    "model": "LSTM",
+    "learning_rate": 0.003,
+    "epochs": {
+      "2021": 42,
+      "2022": 50,
+      "2023": 51,
+      "2024": 40,
+      "2025": 54
+    },
+    "tune_last_target": "2021-12-31",
+    "holdout_first_target": "2022-01-03",
+    "candidates": [
+      {
+        "learning_rate": 0.001,
+        "mean_validation_qlike": 0.21666412404367677
+      },
+      {
+        "learning_rate": 0.003,
+        "mean_validation_qlike": 0.21329730988340198
+      }
+    ]
+  },
+  "VOLARE/PFE/iTransformer": {
+    "period": "VOLARE",
+    "ticker": "PFE",
+    "model": "iTransformer",
+    "learning_rate": 0.003,
+    "epochs": {
+      "2021": 26,
+      "2022": 21,
+      "2023": 8,
+      "2024": 9,
+      "2025": 11
+    },
+    "tune_last_target": "2021-12-31",
+    "holdout_first_target": "2022-01-03",
+    "candidates": [
+      {
+        "learning_rate": 0.001,
+        "mean_validation_qlike": 0.2697014914833862
+      },
+      {
+        "learning_rate": 0.003,
+        "mean_validation_qlike": 0.269245508494292
+      }
+    ]
+  },
+  "VOLARE/PG/LSTM": {
+    "period": "VOLARE",
+    "ticker": "PG",
+    "model": "LSTM",
+    "learning_rate": 0.003,
+    "epochs": {
+      "2021": 34,
+      "2022": 33,
+      "2023": 30,
+      "2024": 31,
+      "2025": 35
+    },
+    "tune_last_target": "2021-12-31",
+    "holdout_first_target": "2022-01-03",
+    "candidates": [
+      {
+        "learning_rate": 0.001,
+        "mean_validation_qlike": 0.1403435559384829
+      },
+      {
+        "learning_rate": 0.003,
+        "mean_validation_qlike": 0.12551758141693387
+      }
+    ]
+  },
+  "VOLARE/PG/iTransformer": {
+    "period": "VOLARE",
+    "ticker": "PG",
+    "model": "iTransformer",
+    "learning_rate": 0.003,
+    "epochs": {
+      "2021": 18,
+      "2022": 31,
+      "2023": 2,
+      "2024": 44,
+      "2025": 31
+    },
+    "tune_last_target": "2021-12-31",
+    "holdout_first_target": "2022-01-03",
+    "candidates": [
+      {
+        "learning_rate": 0.001,
+        "mean_validation_qlike": 0.15996811418284843
+      },
+      {
+        "learning_rate": 0.003,
+        "mean_validation_qlike": 0.14734235070705906
+      }
+    ]
+  },
+  "VOLARE/TRV/LSTM": {
+    "period": "VOLARE",
+    "ticker": "TRV",
+    "model": "LSTM",
+    "learning_rate": 0.003,
+    "epochs": {
+      "2021": 40,
+      "2022": 10,
+      "2023": 49,
+      "2024": 42,
+      "2025": 55
+    },
+    "tune_last_target": "2021-12-31",
+    "holdout_first_target": "2022-01-03",
+    "candidates": [
+      {
+        "learning_rate": 0.001,
+        "mean_validation_qlike": 0.1092150357989941
+      },
+      {
+        "learning_rate": 0.003,
+        "mean_validation_qlike": 0.09778756500945318
+      }
+    ]
+  },
+  "VOLARE/TRV/iTransformer": {
+    "period": "VOLARE",
+    "ticker": "TRV",
+    "model": "iTransformer",
+    "learning_rate": 0.003,
+    "epochs": {
+      "2021": 34,
+      "2022": 22,
+      "2023": 23,
+      "2024": 16,
+      "2025": 19
+    },
+    "tune_last_target": "2021-12-31",
+    "holdout_first_target": "2022-01-03",
+    "candidates": [
+      {
+        "learning_rate": 0.001,
+        "mean_validation_qlike": 0.12102367349128826
+      },
+      {
+        "learning_rate": 0.003,
+        "mean_validation_qlike": 0.1174943459430845
+      }
+    ]
+  },
+  "VOLARE/UNH/LSTM": {
+    "period": "VOLARE",
+    "ticker": "UNH",
+    "model": "LSTM",
+    "learning_rate": 0.003,
+    "epochs": {
+      "2021": 35,
+      "2022": 33,
+      "2023": 32,
+      "2024": 35,
+      "2025": 34
+    },
+    "tune_last_target": "2021-12-31",
+    "holdout_first_target": "2022-01-03",
+    "candidates": [
+      {
+        "learning_rate": 0.001,
+        "mean_validation_qlike": 0.16005741288128034
+      },
+      {
+        "learning_rate": 0.003,
+        "mean_validation_qlike": 0.14375159713067823
+      }
+    ]
+  },
+  "VOLARE/UNH/iTransformer": {
+    "period": "VOLARE",
+    "ticker": "UNH",
+    "model": "iTransformer",
+    "learning_rate": 0.003,
+    "epochs": {
+      "2021": 33,
+      "2022": 20,
+      "2023": 2,
+      "2024": 41,
+      "2025": 20
+    },
+    "tune_last_target": "2021-12-31",
+    "holdout_first_target": "2022-01-03",
+    "candidates": [
+      {
+        "learning_rate": 0.001,
+        "mean_validation_qlike": 0.16523817784446376
+      },
+      {
+        "learning_rate": 0.003,
+        "mean_validation_qlike": 0.163705419716108
+      }
+    ]
+  },
+  "VOLARE/VZ/LSTM": {
+    "period": "VOLARE",
+    "ticker": "VZ",
+    "model": "LSTM",
+    "learning_rate": 0.003,
+    "epochs": {
+      "2021": 136,
+      "2022": 132,
+      "2023": 108,
+      "2024": 85,
+      "2025": 104
+    },
+    "tune_last_target": "2021-12-31",
+    "holdout_first_target": "2022-01-03",
+    "candidates": [
+      {
+        "learning_rate": 0.001,
+        "mean_validation_qlike": 0.15035916227209598
+      },
+      {
+        "learning_rate": 0.003,
+        "mean_validation_qlike": 0.1307380314004269
+      }
+    ]
+  },
+  "VOLARE/VZ/iTransformer": {
+    "period": "VOLARE",
+    "ticker": "VZ",
+    "model": "iTransformer",
+    "learning_rate": 0.001,
+    "epochs": {
+      "2021": 60,
+      "2022": 21,
+      "2023": 69,
+      "2024": 31,
+      "2025": 46
+    },
+    "tune_last_target": "2021-12-31",
+    "holdout_first_target": "2022-01-03",
+    "candidates": [
+      {
+        "learning_rate": 0.001,
+        "mean_validation_qlike": 0.13503679841402616
+      },
+      {
+        "learning_rate": 0.003,
+        "mean_validation_qlike": 0.13852258394234299
+      }
+    ]
+  },
+  "VOLARE/WMT/LSTM": {
+    "period": "VOLARE",
+    "ticker": "WMT",
+    "model": "LSTM",
+    "learning_rate": 0.003,
+    "epochs": {
+      "2021": 10,
+      "2022": 7,
+      "2023": 45,
+      "2024": 37,
+      "2025": 39
+    },
+    "tune_last_target": "2021-12-31",
+    "holdout_first_target": "2022-01-03",
+    "candidates": [
+      {
+        "learning_rate": 0.001,
+        "mean_validation_qlike": 0.15645785922434255
+      },
+      {
+        "learning_rate": 0.003,
+        "mean_validation_qlike": 0.1445361180915104
+      }
+    ]
+  },
+  "VOLARE/WMT/iTransformer": {
+    "period": "VOLARE",
+    "ticker": "WMT",
+    "model": "iTransformer",
+    "learning_rate": 0.003,
+    "epochs": {
+      "2021": 16,
+      "2022": 19,
+      "2023": 21,
+      "2024": 33,
+      "2025": 20
+    },
+    "tune_last_target": "2021-12-31",
+    "holdout_first_target": "2022-01-03",
+    "candidates": [
+      {
+        "learning_rate": 0.001,
+        "mean_validation_qlike": 0.15491456323440056
+      },
+      {
+        "learning_rate": 0.003,
+        "mean_validation_qlike": 0.1542075001417953
+      }
+    ]
+  },
+  "VOLARE/XOM/LSTM": {
+    "period": "VOLARE",
+    "ticker": "XOM",
+    "model": "LSTM",
+    "learning_rate": 0.003,
+    "epochs": {
+      "2021": 13,
+      "2022": 11,
+      "2023": 26,
+      "2024": 14,
+      "2025": 11
+    },
+    "tune_last_target": "2021-12-31",
+    "holdout_first_target": "2022-01-03",
+    "candidates": [
+      {
+        "learning_rate": 0.001,
+        "mean_validation_qlike": 0.11489872494526236
+      },
+      {
+        "learning_rate": 0.003,
+        "mean_validation_qlike": 0.11346619600590839
+      }
+    ]
+  },
+  "VOLARE/XOM/iTransformer": {
+    "period": "VOLARE",
+    "ticker": "XOM",
+    "model": "iTransformer",
+    "learning_rate": 0.003,
+    "epochs": {
+      "2021": 18,
+      "2022": 35,
+      "2023": 23,
+      "2024": 17,
+      "2025": 19
+    },
+    "tune_last_target": "2021-12-31",
+    "holdout_first_target": "2022-01-03",
+    "candidates": [
+      {
+        "learning_rate": 0.001,
+        "mean_validation_qlike": 0.12682311267494667
+      },
+      {
+        "learning_rate": 0.003,
+        "mean_validation_qlike": 0.12329450918568774
+      }
+    ]
+  }
+}

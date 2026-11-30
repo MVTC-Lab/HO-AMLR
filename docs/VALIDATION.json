@@ -1,0 +1,220 @@
+{
+  "main_statistical": {
+    "BPQ": {
+      "stocks": 27,
+      "prediction_series_checked": 729,
+      "forecast_values_checked": 612360,
+      "max_relative_prediction_difference": 2.220446049250313e-16
+    },
+    "VOLARE": {
+      "stocks": 25,
+      "prediction_series_checked": 675,
+      "forecast_values_checked": 648675,
+      "max_relative_prediction_difference": 2.220446049250313e-16
+    }
+  },
+  "external_2014": {
+    "stocks": 27,
+    "models": 4,
+    "days": 252,
+    "prediction_series_checked": 108,
+    "max_relative_prediction_difference": 2.220446049250313e-16
+  },
+  "timing": {
+    "stocks": 52,
+    "contrasts": 3,
+    "max_absolute_qlike_difference": 5.317146140049189e-09,
+    "max_absolute_mse_difference": 6.073426819241945e-07
+  },
+  "main_means": [
+    {
+      "period": "BPQ",
+      "model": "ElasticNet_Q",
+      "qlike": 0.13778196153851902,
+      "mse": 1.3618058746110435
+    },
+    {
+      "period": "BPQ",
+      "model": "HAR",
+      "qlike": 0.1408337340247551,
+      "mse": 1.3839581897283735
+    },
+    {
+      "period": "BPQ",
+      "model": "HARQ",
+      "qlike": 0.14767474803314887,
+      "mse": 1.374007377820003
+    },
+    {
+      "period": "BPQ",
+      "model": "HAR_RS",
+      "qlike": 0.15525661628125675,
+      "mse": 1.4131877226622793
+    },
+    {
+      "period": "BPQ",
+      "model": "HOAMLR",
+      "qlike": 0.13682661356402182,
+      "mse": 1.357118751681085
+    },
+    {
+      "period": "BPQ",
+      "model": "HO_Compact",
+      "qlike": 0.13724815026784862,
+      "mse": 1.363111208075719
+    },
+    {
+      "period": "BPQ",
+      "model": "LASSO_Q",
+      "qlike": 0.13786887035002116,
+      "mse": 1.3616177139996577
+    },
+    {
+      "period": "BPQ",
+      "model": "OrderedLasso_Q",
+      "qlike": 0.13833679768042206,
+      "mse": 1.360774454818322
+    },
+    {
+      "period": "BPQ",
+      "model": "Static",
+      "qlike": 0.13752501243832002,
+      "mse": 1.3639978317395207
+    },
+    {
+      "period": "VOLARE",
+      "model": "ElasticNet_Q",
+      "qlike": 0.20114806507854388,
+      "mse": 2.4930380919068865e-07
+    },
+    {
+      "period": "VOLARE",
+      "model": "HAR",
+      "qlike": 0.2259512693205179,
+      "mse": 2.503669697848413e-07
+    },
+    {
+      "period": "VOLARE",
+      "model": "HARQ",
+      "qlike": 0.22254479508367744,
+      "mse": 2.524148865065724e-07
+    },
+    {
+      "period": "VOLARE",
+      "model": "HAR_RS",
+      "qlike": 0.21482245949702933,
+      "mse": 2.57144102610923e-07
+    },
+    {
+      "period": "VOLARE",
+      "model": "HOAMLR",
+      "qlike": 0.1998955475985585,
+      "mse": 2.442586032270529e-07
+    },
+    {
+      "period": "VOLARE",
+      "model": "HO_Compact",
+      "qlike": 0.20024669499884598,
+      "mse": 2.44847037614931e-07
+    },
+    {
+      "period": "VOLARE",
+      "model": "LASSO_Q",
+      "qlike": 0.20078110230103444,
+      "mse": 2.4963905696023024e-07
+    },
+    {
+      "period": "VOLARE",
+      "model": "OrderedLasso_Q",
+      "qlike": 0.20022974182963288,
+      "mse": 2.4345663272008997e-07
+    },
+    {
+      "period": "VOLARE",
+      "model": "Static",
+      "qlike": 0.20146187878367325,
+      "mse": 2.4834059918666194e-07
+    }
+  ],
+  "controlled_ablation": {
+    "period": "VOLARE",
+    "stocks": 25,
+    "configurations": 8,
+    "days": 961,
+    "prediction_series_checked": 200,
+    "max_relative_prediction_difference": 2.220446049250313e-16
+  },
+  "data_arrays": {
+    "main_cases": 52,
+    "external_cases": 27,
+    "partitions_checked": [
+      "pretest",
+      "test"
+    ],
+    "exact_fingerprint_matches": 158
+  },
+  "neural": {
+    "period": "VOLARE",
+    "ticker": "MSFT",
+    "quarter": "2023Q1",
+    "models": [
+      "LSTM",
+      "iTransformer"
+    ],
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "cuda_runtime": "13.0",
+    "torch": "2.12.0+cu130",
+    "original_device_check": {
+      "gpu": "NVIDIA GeForce RTX 3090 Ti",
+      "max_relative_prediction_difference": {
+        "LSTM": 0.0,
+        "iTransformer": 0.0
+      }
+    },
+    "alternate_device_check": {
+      "gpu": "NVIDIA GeForce RTX 3090",
+      "max_relative_prediction_difference": {
+        "LSTM": 0.0,
+        "iTransformer": 0.01646619011838757
+      }
+    },
+    "full_neural_cohort_retrained": false
+  },
+  "software_checks": {
+    "unit_tests": 6,
+    "unit_tests_passed": true,
+    "main_ablation_external_timing_reference_tables_verified": true,
+    "main_ablation_external_paired_intervals_verified": true,
+    "public_bpq_download_and_import": true,
+    "public_risklab_msft_download_matches_original_arrays": true,
+    "provider_raw_data_in_package": false,
+    "relocated_unit_tests_passed": true,
+    "relocated_bpq_actual_quarter_refit_passed": true,
+    "complete_result_combiner_integration_passed": true,
+    "relocated_complete_reference_and_bootstrap_passed": true
+  },
+  "reference_tables_verification": {
+    "passed": true,
+    "mode": "archived daily losses",
+    "bootstrap_reps": 5000,
+    "blocks": [
+      10,
+      20
+    ],
+    "seed": 1123,
+    "main_rows": 20,
+    "neural_loss_average_not_prediction_ensemble": true,
+    "max_main_errors": {
+      "qlike": 1.3877787807814457e-16,
+      "mse": 8.881784197001252e-16
+    },
+    "full_training_was_run_by_this_command": false
+  },
+  "integration_fixture_note": "Fresh complete statistical/external/diagnostic and recent-ablation predictions; original archived full neural and historical-ablation predictions. Not a complete new neural training campaign."
+}

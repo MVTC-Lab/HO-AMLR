@@ -1,0 +1,27 @@
+{
+  "python": "3.10.20",
+  "platform": "Linux x86_64",
+  "packages": {
+    "numpy": "1.24.4",
+    "scipy": "1.15.3",
+    "pandas": "2.3.3",
+    "matplotlib": "3.7.0",
+    "scikit-learn": "1.2.2",
+    "requests": "2.34.2",
+    "openpyxl": "3.1.5",
+    "torch": "2.12.0",
+    "einops": "0.8.2",
+    "reformer-pytorch": "1.4.4",
+    "osqp": "0.6.7.post3",
+    "qdldl": "0.1.7.post5"
+  },
+  "torch_runtime": "2.12.0+cu130",
+  "cuda_runtime": "13.0",
+  "gpus": [
+    "NVIDIA GeForce RTX 3090",
+    "NVIDIA GeForce RTX 3090 Ti"
+  ],
+  "threads": 1,
+  "network_float": "float32",
+  "qlike_float": "float64"
+}

@@ -1,0 +1,148 @@
+[
+  {
+    "source": "volatility_forecasting/ho_amlr_dual_period_volare_20261124/models.py",
+    "destination": "ho_amlr/objectives.py",
+    "sha256": "d90502fb88ee2c76eedb610100238d291b22c85c0776fb739042f152783918f9"
+  },
+  {
+    "source": "volatility_forecasting/ho_amlr_dual_period_volare_20261124/sparse_solver.py",
+    "destination": "ho_amlr/sparse_solver.py",
+    "sha256": "2948b8701ca6af34883dce719bc700589b58e215314521da0add82852dbe2beb"
+  },
+  {
+    "source": "volatility_forecasting/ho_amlr_adaptive_scales_20261124/solver.py",
+    "destination": "ho_amlr/compact_solver.py",
+    "sha256": "2ad7013efea78a3d03484fb6944fe968c9ab68366955eecb0415aafde69bcc5e"
+  },
+  {
+    "source": "volatility_forecasting/LICENSE",
+    "destination": "licenses/TimeBridge-MIT.txt",
+    "sha256": "475078cc1f6de41e1b39c66b61aad6e870ddec14ce7132e18241ed74b9b3b6ff"
+  },
+  {
+    "source": "volatility_forecasting/itransformer/LICENSE",
+    "destination": "licenses/iTransformer-MIT.txt",
+    "sha256": "29d2a4c09fa577780522219dc248466977f77cd420354c5e9a0e86550be2b849"
+  },
+  {
+    "source": "volatility_forecasting/itransformer/UPSTREAM.json",
+    "destination": "licenses/iTransformer-UPSTREAM.json",
+    "sha256": "50cd386d817a8b36d9bf9a5c2012f4119b4dd1a7053f2682173972517be5b2b5"
+  },
+  {
+    "source": "volatility_forecasting/itransformer/integration/iTransformer.py",
+    "destination": "ho_amlr/vendor/itransformer/iTransformer.py",
+    "sha256": "8976928f4cf7d0a8823dc2498db58a773cafd2d7d5a7de5f8be245ca75e21961"
+  },
+  {
+    "source": "volatility_forecasting/itransformer/integration/layers/Embed.py",
+    "destination": "ho_amlr/vendor/itransformer/layers/Embed.py",
+    "sha256": "2de7e5049a696d320a23a8bdb6e08e823cf7fa3f246a0a49555fcd729c5c8398"
+  },
+  {
+    "source": "volatility_forecasting/itransformer/integration/layers/SelfAttention_Family.py",
+    "destination": "ho_amlr/vendor/itransformer/layers/SelfAttention_Family.py",
+    "sha256": "48714f90dcd9576bc792a9915d2b9902fe364f9572548bb0849d44de9b0f19e3"
+  },
+  {
+    "source": "volatility_forecasting/itransformer/integration/layers/Transformer_EncDec.py",
+    "destination": "ho_amlr/vendor/itransformer/layers/Transformer_EncDec.py",
+    "sha256": "985c31f4ae187b08afaa9663dc960a40544b2ec33ab55389ceab3930edc1ce02"
+  },
+  {
+    "source": "volatility_forecasting/itransformer/integration/utils/masking.py",
+    "destination": "ho_amlr/vendor/itransformer/utils/masking.py",
+    "sha256": "02f453e52cfaec65e34132923add80e7132f188706680fa86d7bd884976e09ef"
+  },
+  {
+    "source": "volatility_forecasting/model/LSTM.py",
+    "destination": "ho_amlr/vendor/lstm.py",
+    "sha256": "14d638eb791d84240b73fa3a2a237502d7e670d30aee871c4cafb90592bf0dbc"
+  },
+  {
+    "source": "volatility_forecasting/manuscript_ho_amlr_cas_sc_review_tnr_20261126/data/external_2014/PROTOCOL.json",
+    "destination": "configs/external_protocol.json",
+    "sha256": "abec267f117bfd7e374ab7aeb776f6a4ff45aac4e0e996f5d693d2cca766a949"
+  },
+  {
+    "source": "volatility_forecasting/ho_amlr_gap_2014_2015_20261124/metadata/nyse_calendar.csv",
+    "destination": "configs/nyse_calendar.csv",
+    "sha256": "fc79d5d83e91c334a9353682553126ac32eb68bac38aa12bd1d76ca42a034fde"
+  },
+  {
+    "source": "volatility_forecasting/manuscript_ho_amlr_cas_sc_review_tnr_20261126/figures/architecture.png",
+    "destination": "docs/architecture.png",
+    "sha256": "c26be1602e00a1a2a7de690b6ebdf06bcfcd2f806c8e546e6dd10eb47b759d62"
+  },
+  {
+    "source": "volatility_forecasting/manuscript_ho_amlr_cas_sc_review_tnr_20261126/figures/research_overview_en.png",
+    "destination": "docs/research_overview_en.png",
+    "sha256": "495633f3db2bce354a09bd57723f7b8606e35c417a35ad2e2cb52e38df0c0019"
+  },
+  {
+    "source": "volatility_forecasting/manuscript_ho_amlr_cas_sc_review_tnr_20261126/\u4e00\u65e5\u5b63\u5ea6\u66f4\u65b0_\u6bd4\u8f83\u8868.csv",
+    "destination": "results/reference/main_expected.csv",
+    "sha256": "bf2a4328586f5a823343ca15353a7bbd2465e53c89aafba216a8cb250f9f2add"
+  },
+  {
+    "source": "volatility_forecasting/manuscript_ho_amlr_cas_sc_review_tnr_20261126/data/ablation_results.csv",
+    "destination": "results/reference/ablation_expected.csv",
+    "sha256": "2eec4eef417597659c0e77426b02e567241adec339b0b60593218587f2b4fdef"
+  },
+  {
+    "source": "volatility_forecasting/manuscript_ho_amlr_cas_sc_review_tnr_20261126/data/ho_static_paired_bootstrap.csv",
+    "destination": "results/reference/paired_expected.csv",
+    "sha256": "5fdd0410e0539a48b3c146c234e8e4721228bda585c88dc20a1e35adfef92c9e"
+  },
+  {
+    "source": "volatility_forecasting/manuscript_ho_amlr_cas_sc_review_tnr_20261126/data/external_2014/paired_intervals.csv",
+    "destination": "results/reference/external_intervals_expected.csv",
+    "sha256": "46919dc32e424f9758f9ec87d2830885280a737928feb5bb338892e58024369f"
+  },
+  {
+    "source": "volatility_forecasting/manuscript_ho_amlr_cas_sc_review_tnr_20261126/data/timing_decomposition.csv",
+    "destination": "results/reference/timing_expected.csv",
+    "sha256": "9986f8392da415fd07e72b2ef199c00277e1d643f4c76ca6f55d8182d308e63b"
+  },
+  {
+    "source": "volatility_forecasting/manuscript_ho_amlr_cas_sc_review_tnr_20261126/data/neural_HARDWARE.json",
+    "destination": "results/reference/original_hardware.json",
+    "sha256": "c82b866f76eddb88d79e1bcd212c79e2d3b89ae2432e7dd3a52168b3d2be4820"
+  },
+  {
+    "source": "volatility_forecasting/ho_amlr_adaptive_scales_20261124/core.py",
+    "destination": "ho_amlr/common.py",
+    "source_sha256": "b9159fe2abf711eb9c16d625e58d352c8f479ebfdfd765d9daa89488b539956f",
+    "change": "Function extraction with portable imports; see PORTING.md"
+  },
+  {
+    "source": "volatility_forecasting/ho_amlr_recent_failure_review_20261124/refit.py",
+    "destination": "ho_amlr/linear.py",
+    "source_sha256": "58501674860a46348545f2919e095804e6c1730034b3f89b19d02897b821cb93",
+    "change": "Function extraction with portable imports; see PORTING.md"
+  },
+  {
+    "source": "volatility_forecasting/ho_amlr_quarterly_ablation_20261125/run.py",
+    "destination": "ho_amlr/ablation.py",
+    "source_sha256": "8957e66d964b7b527db82ece7b6c39422991aa94d0a0039072555b5a43875476",
+    "change": "Function extraction with portable imports; see PORTING.md"
+  },
+  {
+    "source": "volatility_forecasting/ho_amlr_neural_quarterly_20261125/experiment.py",
+    "destination": "ho_amlr/neural.py",
+    "source_sha256": "924fd72d52c03e9ecfe62a23a0ba5fd49e8a4779ba5c29a53f75a80217956bea",
+    "change": "Function extraction with portable imports; see PORTING.md"
+  },
+  {
+    "source": "volatility_forecasting/manuscript_ho_amlr_cas_sc_review_tnr_20261126/reproduction/external_2014/archived_helper_engine.py",
+    "destination": "ho_amlr/external.py",
+    "source_sha256": "5f4dc953e38da13924a9e55bc95a3e769f316cc7c44c15de379883f620269f46",
+    "change": "Function extraction with portable imports; see PORTING.md"
+  },
+  {
+    "source": "volatility_forecasting/ho_amlr_20261123/fit.py",
+    "destination": "ho_amlr/fixed_objective.py",
+    "source_sha256": "791e38f3318f7fafaf57553bb3eafb962c60fb02064eae56e89e87310e72620c",
+    "change": "Function extraction with portable imports; see PORTING.md"
+  }
+]

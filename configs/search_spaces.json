@@ -1,0 +1,120 @@
+{
+  "BPQ_fixed_HO": {
+    "grid": {
+      "lambda_G": [
+        0.0001,
+        0.001,
+        0.01
+      ],
+      "lambda_F": [
+        0,
+        0.0001,
+        0.001
+      ],
+      "lambda_2": [
+        1e-05,
+        0.0001
+      ]
+    },
+    "smoothing_epsilon": 0.0001,
+    "optimizer": {
+      "method": "SciPy L-BFGS-B with float64 torch objective and analytic gradient, using the original VSA log_forecast and qlike_from_log functions",
+      "max_iterations": 2000,
+      "max_line_search": 50,
+      "gtol": 1e-07,
+      "ftol": 1e-13,
+      "accept_gradient_inf": 1e-05,
+      "fallback": "Newton-CG with analytic Hessian-vector products if the primary fit has not reached the fixed gradient tolerance; maximum 300 Newton steps"
+    },
+    "initialization": "Intercept log(mean Train y/anchor)/sy, all slopes zero. This equals the original Static forecast without changing the original anchor interface. Warm starts across the predeclared grid only within the same model family; no validation-dependent warm starts.",
+    "selection": "Use each task's unchanged full original Validation QLIKE. Candidates within absolute 1e-6 QLIKE of the minimum tie; choose lexicographically larger (lambda_G,lambda_F,lambda_2). No test-based choice or refitting on Validation."
+  },
+  "recent_and_2014": {
+    "structured_grid": {
+      "lambda_G": [
+        0.0001,
+        0.001,
+        0.01
+      ],
+      "lambda_F": [
+        0,
+        0.0001,
+        0.001
+      ],
+      "lambda_2": [
+        1e-05,
+        0.0001
+      ]
+    },
+    "sparse_lambdas": {
+      "lasso_ratios": [
+        1.0,
+        0.5817091329374359,
+        0.3383855153428234,
+        0.19684194472866118,
+        0.11450475699382819,
+        0.06660846290809158,
+        0.0387467512045613,
+        0.022539339047347912,
+        0.013111339374215644,
+        0.007626985859023444,
+        0.004436687330978612,
+        0.0025808615404180743,
+        0.0015013107289081728,
+        0.0008733261623828437,
+        0.0005080218046913023,
+        0.0002955209235202888,
+        0.00017190722018585745,
+        0.0001
+      ],
+      "elastic_ratios": [
+        1.0,
+        0.43287612810830584,
+        0.1873817422860384,
+        0.08111308307896872,
+        0.03511191734215131,
+        0.01519911082952934,
+        0.006579332246575682,
+        0.002848035868435802,
+        0.0012328467394420659,
+        0.0005336699231206307,
+        0.00023101297000831605,
+        0.0001
+      ],
+      "elastic_l1_ratios": [
+        0.1,
+        0.5,
+        0.9
+      ]
+    }
+  },
+  "quarterly_selection": {
+    "memory": [
+      "expanding",
+      "rolling1000"
+    ],
+    "alpha": [
+      0,
+      0.25,
+      0.5,
+      1.0
+    ],
+    "tolerance": 1e-06,
+    "tie": "smaller alpha, then expanding"
+  },
+  "neural": {
+    "learning_rates": [
+      0.001,
+      0.003
+    ],
+    "max_epochs": 150,
+    "patience": 15,
+    "seeds": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ]
+  }
+}

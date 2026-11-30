@@ -1,0 +1,626 @@
+{
+  "BPQ/AXP/LSTM": {
+    "scheme": "expanding",
+    "qlike": 0.21867510145075925,
+    "mse": 65.42234277533275,
+    "last_validation_target": "2010-08-30"
+  },
+  "BPQ/AXP/iTransformer": {
+    "scheme": "expanding",
+    "qlike": 0.13958216497443748,
+    "mse": 47.118809791290666,
+    "last_validation_target": "2010-08-30"
+  },
+  "BPQ/BA/LSTM": {
+    "scheme": "expanding",
+    "qlike": 0.13275765957092678,
+    "mse": 5.366076893796809,
+    "last_validation_target": "2010-08-30"
+  },
+  "BPQ/BA/iTransformer": {
+    "scheme": "expanding",
+    "qlike": 0.13248594596747715,
+    "mse": 5.181516054579087,
+    "last_validation_target": "2010-08-30"
+  },
+  "BPQ/CAT/LSTM": {
+    "scheme": "expanding",
+    "qlike": 0.13242959881387656,
+    "mse": 15.343949429150182,
+    "last_validation_target": "2010-08-30"
+  },
+  "BPQ/CAT/iTransformer": {
+    "scheme": "expanding",
+    "qlike": 0.13580018671285082,
+    "mse": 15.94362684245059,
+    "last_validation_target": "2010-08-30"
+  },
+  "BPQ/CSCO/LSTM": {
+    "scheme": "expanding",
+    "qlike": 0.13173808119161634,
+    "mse": 9.941196728524632,
+    "last_validation_target": "2010-08-30"
+  },
+  "BPQ/CSCO/iTransformer": {
+    "scheme": "expanding",
+    "qlike": 0.12901383149806045,
+    "mse": 9.827535029900432,
+    "last_validation_target": "2010-08-30"
+  },
+  "BPQ/CVX/LSTM": {
+    "scheme": "expanding",
+    "qlike": 0.09006026788456269,
+    "mse": 1.7849074526956064,
+    "last_validation_target": "2010-08-30"
+  },
+  "BPQ/CVX/iTransformer": {
+    "scheme": "expanding",
+    "qlike": 0.10560026187167211,
+    "mse": 2.226242254905432,
+    "last_validation_target": "2010-08-30"
+  },
+  "BPQ/DD/LSTM": {
+    "scheme": "expanding",
+    "qlike": 0.14379503867843807,
+    "mse": 9.325497292250898,
+    "last_validation_target": "2010-08-30"
+  },
+  "BPQ/DD/iTransformer": {
+    "scheme": "expanding",
+    "qlike": 0.13395695121396017,
+    "mse": 9.00468455210887,
+    "last_validation_target": "2010-08-30"
+  },
+  "BPQ/DIS/LSTM": {
+    "scheme": "expanding",
+    "qlike": 0.149374707878918,
+    "mse": 9.482576494615353,
+    "last_validation_target": "2010-08-30"
+  },
+  "BPQ/DIS/iTransformer": {
+    "scheme": "rolling1000",
+    "qlike": 0.14830830472503184,
+    "mse": 10.081268205817388,
+    "last_validation_target": "2010-08-30"
+  },
+  "BPQ/GE/LSTM": {
+    "scheme": "expanding",
+    "qlike": 0.2846732679323397,
+    "mse": 128.733870969203,
+    "last_validation_target": "2010-08-30"
+  },
+  "BPQ/GE/iTransformer": {
+    "scheme": "expanding",
+    "qlike": 0.18602240010667342,
+    "mse": 95.63408197411991,
+    "last_validation_target": "2010-08-30"
+  },
+  "BPQ/HD/LSTM": {
+    "scheme": "expanding",
+    "qlike": 0.09606571842948167,
+    "mse": 3.7767290230791,
+    "last_validation_target": "2010-08-30"
+  },
+  "BPQ/HD/iTransformer": {
+    "scheme": "expanding",
+    "qlike": 0.10092633063744139,
+    "mse": 3.606733924446254,
+    "last_validation_target": "2010-08-30"
+  },
+  "BPQ/IBM/LSTM": {
+    "scheme": "expanding",
+    "qlike": 0.15488905370601447,
+    "mse": 2.5756737421997,
+    "last_validation_target": "2010-08-30"
+  },
+  "BPQ/IBM/iTransformer": {
+    "scheme": "expanding",
+    "qlike": 0.13807710955855915,
+    "mse": 2.0874102190093367,
+    "last_validation_target": "2010-08-30"
+  },
+  "BPQ/INTC/LSTM": {
+    "scheme": "expanding",
+    "qlike": 0.11884747779674869,
+    "mse": 10.845056193004867,
+    "last_validation_target": "2010-08-30"
+  },
+  "BPQ/INTC/iTransformer": {
+    "scheme": "expanding",
+    "qlike": 0.11731766815086231,
+    "mse": 11.001054821650976,
+    "last_validation_target": "2010-08-30"
+  },
+  "BPQ/JNJ/LSTM": {
+    "scheme": "expanding",
+    "qlike": 0.18736208859166795,
+    "mse": 2.4819007470232837,
+    "last_validation_target": "2010-08-30"
+  },
+  "BPQ/JNJ/iTransformer": {
+    "scheme": "expanding",
+    "qlike": 0.19820473425866494,
+    "mse": 2.459126971561533,
+    "last_validation_target": "2010-08-30"
+  },
+  "BPQ/JPM/LSTM": {
+    "scheme": "expanding",
+    "qlike": 0.16003941043013514,
+    "mse": 71.39349970451129,
+    "last_validation_target": "2010-08-30"
+  },
+  "BPQ/JPM/iTransformer": {
+    "scheme": "expanding",
+    "qlike": 0.1501730365228668,
+    "mse": 72.74375082803772,
+    "last_validation_target": "2010-08-30"
+  },
+  "BPQ/KO/LSTM": {
+    "scheme": "expanding",
+    "qlike": 0.159336565268008,
+    "mse": 1.4940963779018381,
+    "last_validation_target": "2010-08-30"
+  },
+  "BPQ/KO/iTransformer": {
+    "scheme": "expanding",
+    "qlike": 0.13562958267839625,
+    "mse": 1.0734516625148012,
+    "last_validation_target": "2010-08-30"
+  },
+  "BPQ/MCD/LSTM": {
+    "scheme": "rolling1000",
+    "qlike": 0.13927290072345777,
+    "mse": 1.3696343078153528,
+    "last_validation_target": "2010-08-30"
+  },
+  "BPQ/MCD/iTransformer": {
+    "scheme": "expanding",
+    "qlike": 0.1311117097282172,
+    "mse": 1.1763317569880176,
+    "last_validation_target": "2010-08-30"
+  },
+  "BPQ/MMM/LSTM": {
+    "scheme": "expanding",
+    "qlike": 0.2707380971702342,
+    "mse": 37.246819565992446,
+    "last_validation_target": "2010-08-30"
+  },
+  "BPQ/MMM/iTransformer": {
+    "scheme": "expanding",
+    "qlike": 0.26712595975121617,
+    "mse": 36.97767930767718,
+    "last_validation_target": "2010-08-30"
+  },
+  "BPQ/MRK/LSTM": {
+    "scheme": "expanding",
+    "qlike": 0.15662626267750748,
+    "mse": 14.114208697307522,
+    "last_validation_target": "2010-08-30"
+  },
+  "BPQ/MRK/iTransformer": {
+    "scheme": "rolling1000",
+    "qlike": 0.1690407099098962,
+    "mse": 15.765915153107624,
+    "last_validation_target": "2010-08-30"
+  },
+  "BPQ/MSFT/LSTM": {
+    "scheme": "expanding",
+    "qlike": 0.11764594437999246,
+    "mse": 3.588728063855245,
+    "last_validation_target": "2010-08-30"
+  },
+  "BPQ/MSFT/iTransformer": {
+    "scheme": "expanding",
+    "qlike": 0.12776930177299345,
+    "mse": 3.757242897357267,
+    "last_validation_target": "2010-08-30"
+  },
+  "BPQ/NKE/LSTM": {
+    "scheme": "expanding",
+    "qlike": 0.1617456629208705,
+    "mse": 10.461170665816622,
+    "last_validation_target": "2010-08-30"
+  },
+  "BPQ/NKE/iTransformer": {
+    "scheme": "expanding",
+    "qlike": 0.15278979639836876,
+    "mse": 10.172282012900567,
+    "last_validation_target": "2010-08-30"
+  },
+  "BPQ/PFE/LSTM": {
+    "scheme": "expanding",
+    "qlike": 0.1129317180354977,
+    "mse": 3.6685131358281398,
+    "last_validation_target": "2010-08-30"
+  },
+  "BPQ/PFE/iTransformer": {
+    "scheme": "expanding",
+    "qlike": 0.11727614884987077,
+    "mse": 3.979308769204868,
+    "last_validation_target": "2010-08-30"
+  },
+  "BPQ/PG/LSTM": {
+    "scheme": "expanding",
+    "qlike": 0.14466679036960942,
+    "mse": 2.9464931373582717,
+    "last_validation_target": "2010-08-30"
+  },
+  "BPQ/PG/iTransformer": {
+    "scheme": "expanding",
+    "qlike": 0.14329009323139713,
+    "mse": 2.7292796702320907,
+    "last_validation_target": "2010-08-30"
+  },
+  "BPQ/TRV/LSTM": {
+    "scheme": "expanding",
+    "qlike": 0.18815804885735396,
+    "mse": 13.38118088549474,
+    "last_validation_target": "2010-08-30"
+  },
+  "BPQ/TRV/iTransformer": {
+    "scheme": "expanding",
+    "qlike": 0.13669337954197944,
+    "mse": 11.616387432136142,
+    "last_validation_target": "2010-08-30"
+  },
+  "BPQ/UNH/LSTM": {
+    "scheme": "expanding",
+    "qlike": 0.17756449387981843,
+    "mse": 37.12589005082391,
+    "last_validation_target": "2010-08-30"
+  },
+  "BPQ/UNH/iTransformer": {
+    "scheme": "expanding",
+    "qlike": 0.17904694507571947,
+    "mse": 35.8113178093695,
+    "last_validation_target": "2010-08-30"
+  },
+  "BPQ/UTX/LSTM": {
+    "scheme": "expanding",
+    "qlike": 0.14931753168142498,
+    "mse": 3.856068165294264,
+    "last_validation_target": "2010-08-30"
+  },
+  "BPQ/UTX/iTransformer": {
+    "scheme": "expanding",
+    "qlike": 0.1495508293396599,
+    "mse": 3.898731269004164,
+    "last_validation_target": "2010-08-30"
+  },
+  "BPQ/VZ/LSTM": {
+    "scheme": "expanding",
+    "qlike": 0.1495330009383875,
+    "mse": 2.6320185539105085,
+    "last_validation_target": "2010-08-30"
+  },
+  "BPQ/VZ/iTransformer": {
+    "scheme": "expanding",
+    "qlike": 0.1627016137945621,
+    "mse": 2.9831598094682508,
+    "last_validation_target": "2010-08-30"
+  },
+  "BPQ/WMT/LSTM": {
+    "scheme": "expanding",
+    "qlike": 0.10387808461768722,
+    "mse": 0.6964604632399334,
+    "last_validation_target": "2010-08-30"
+  },
+  "BPQ/WMT/iTransformer": {
+    "scheme": "expanding",
+    "qlike": 0.10974903253379761,
+    "mse": 0.7095247527434096,
+    "last_validation_target": "2010-08-30"
+  },
+  "BPQ/XOM/LSTM": {
+    "scheme": "expanding",
+    "qlike": 0.1406163612317296,
+    "mse": 5.348999524835741,
+    "last_validation_target": "2010-08-30"
+  },
+  "BPQ/XOM/iTransformer": {
+    "scheme": "expanding",
+    "qlike": 0.14794515573062675,
+    "mse": 5.505386459416117,
+    "last_validation_target": "2010-08-30"
+  },
+  "VOLARE/AXP/LSTM": {
+    "scheme": "expanding",
+    "qlike": 0.1273204380205429,
+    "mse": 4.5696746925163115e-08,
+    "last_validation_target": "2022-12-30"
+  },
+  "VOLARE/AXP/iTransformer": {
+    "scheme": "expanding",
+    "qlike": 0.17241541224636345,
+    "mse": 5.858383306669735e-08,
+    "last_validation_target": "2022-12-30"
+  },
+  "VOLARE/BA/LSTM": {
+    "scheme": "rolling1000",
+    "qlike": 0.13234953879023018,
+    "mse": 1.4586956882751886e-07,
+    "last_validation_target": "2022-12-30"
+  },
+  "VOLARE/BA/iTransformer": {
+    "scheme": "expanding",
+    "qlike": 0.14192242774438413,
+    "mse": 1.5726393528695867e-07,
+    "last_validation_target": "2022-12-30"
+  },
+  "VOLARE/CAT/LSTM": {
+    "scheme": "rolling1000",
+    "qlike": 0.10941839082632565,
+    "mse": 2.794677189413743e-08,
+    "last_validation_target": "2022-12-30"
+  },
+  "VOLARE/CAT/iTransformer": {
+    "scheme": "expanding",
+    "qlike": 0.14751010684900334,
+    "mse": 3.717176394660552e-08,
+    "last_validation_target": "2022-12-30"
+  },
+  "VOLARE/CSCO/LSTM": {
+    "scheme": "rolling1000",
+    "qlike": 0.14817114613178411,
+    "mse": 2.8423880111365998e-08,
+    "last_validation_target": "2022-12-30"
+  },
+  "VOLARE/CSCO/iTransformer": {
+    "scheme": "expanding",
+    "qlike": 0.16991846823014825,
+    "mse": 3.1651298106286335e-08,
+    "last_validation_target": "2022-12-30"
+  },
+  "VOLARE/CVX/LSTM": {
+    "scheme": "rolling1000",
+    "qlike": 0.15175964822000024,
+    "mse": 4.369770879927583e-08,
+    "last_validation_target": "2022-12-30"
+  },
+  "VOLARE/CVX/iTransformer": {
+    "scheme": "expanding",
+    "qlike": 0.16084714483742718,
+    "mse": 5.210667004107287e-08,
+    "last_validation_target": "2022-12-30"
+  },
+  "VOLARE/DIS/LSTM": {
+    "scheme": "expanding",
+    "qlike": 0.1555307188377155,
+    "mse": 6.607918995623542e-08,
+    "last_validation_target": "2022-12-30"
+  },
+  "VOLARE/DIS/iTransformer": {
+    "scheme": "expanding",
+    "qlike": 0.17750885289303656,
+    "mse": 7.290792799625323e-08,
+    "last_validation_target": "2022-12-30"
+  },
+  "VOLARE/GE/LSTM": {
+    "scheme": "expanding",
+    "qlike": 0.1339658217096551,
+    "mse": 5.360724128699432e-08,
+    "last_validation_target": "2022-12-30"
+  },
+  "VOLARE/GE/iTransformer": {
+    "scheme": "expanding",
+    "qlike": 0.1526522638451727,
+    "mse": 6.313673925934231e-08,
+    "last_validation_target": "2022-12-30"
+  },
+  "VOLARE/HD/LSTM": {
+    "scheme": "rolling1000",
+    "qlike": 0.15075259994494625,
+    "mse": 1.1849269221317607e-07,
+    "last_validation_target": "2022-12-30"
+  },
+  "VOLARE/HD/iTransformer": {
+    "scheme": "expanding",
+    "qlike": 0.1670321295213703,
+    "mse": 1.253370392896057e-07,
+    "last_validation_target": "2022-12-30"
+  },
+  "VOLARE/IBM/LSTM": {
+    "scheme": "expanding",
+    "qlike": 0.12109425431280403,
+    "mse": 1.0314099407747092e-08,
+    "last_validation_target": "2022-12-30"
+  },
+  "VOLARE/IBM/iTransformer": {
+    "scheme": "expanding",
+    "qlike": 0.14197560756453323,
+    "mse": 1.154652094818124e-08,
+    "last_validation_target": "2022-12-30"
+  },
+  "VOLARE/INTC/LSTM": {
+    "scheme": "rolling1000",
+    "qlike": 0.22023684998434737,
+    "mse": 1.5649389947340666e-07,
+    "last_validation_target": "2022-12-30"
+  },
+  "VOLARE/INTC/iTransformer": {
+    "scheme": "expanding",
+    "qlike": 0.2172144120609479,
+    "mse": 1.6256878583583297e-07,
+    "last_validation_target": "2022-12-30"
+  },
+  "VOLARE/JNJ/LSTM": {
+    "scheme": "rolling1000",
+    "qlike": 0.13352616588134583,
+    "mse": 4.733295111100403e-09,
+    "last_validation_target": "2022-12-30"
+  },
+  "VOLARE/JNJ/iTransformer": {
+    "scheme": "expanding",
+    "qlike": 0.14305285786866523,
+    "mse": 5.863948760089501e-09,
+    "last_validation_target": "2022-12-30"
+  },
+  "VOLARE/JPM/LSTM": {
+    "scheme": "expanding",
+    "qlike": 0.14588657297079385,
+    "mse": 3.052949174140748e-08,
+    "last_validation_target": "2022-12-30"
+  },
+  "VOLARE/JPM/iTransformer": {
+    "scheme": "expanding",
+    "qlike": 0.1657402328963614,
+    "mse": 3.5754981974750496e-08,
+    "last_validation_target": "2022-12-30"
+  },
+  "VOLARE/KO/LSTM": {
+    "scheme": "expanding",
+    "qlike": 0.11336253417799871,
+    "mse": 4.751546454420935e-09,
+    "last_validation_target": "2022-12-30"
+  },
+  "VOLARE/KO/iTransformer": {
+    "scheme": "expanding",
+    "qlike": 0.13283722270948667,
+    "mse": 5.535906120402614e-09,
+    "last_validation_target": "2022-12-30"
+  },
+  "VOLARE/MCD/LSTM": {
+    "scheme": "expanding",
+    "qlike": 0.12110529699395996,
+    "mse": 6.761588760051321e-09,
+    "last_validation_target": "2022-12-30"
+  },
+  "VOLARE/MCD/iTransformer": {
+    "scheme": "expanding",
+    "qlike": 0.13028935869145292,
+    "mse": 7.464531785708275e-09,
+    "last_validation_target": "2022-12-30"
+  },
+  "VOLARE/MMM/LSTM": {
+    "scheme": "expanding",
+    "qlike": 0.1439471129605258,
+    "mse": 1.7017643028331835e-08,
+    "last_validation_target": "2022-12-30"
+  },
+  "VOLARE/MMM/iTransformer": {
+    "scheme": "expanding",
+    "qlike": 0.17190320412603913,
+    "mse": 2.011503406701135e-08,
+    "last_validation_target": "2022-12-30"
+  },
+  "VOLARE/MRK/LSTM": {
+    "scheme": "rolling1000",
+    "qlike": 0.17793271761541365,
+    "mse": 2.1323261001346947e-08,
+    "last_validation_target": "2022-12-30"
+  },
+  "VOLARE/MRK/iTransformer": {
+    "scheme": "expanding",
+    "qlike": 0.18265682364122227,
+    "mse": 2.2563261122504763e-08,
+    "last_validation_target": "2022-12-30"
+  },
+  "VOLARE/MSFT/LSTM": {
+    "scheme": "expanding",
+    "qlike": 0.1514674222881923,
+    "mse": 5.875006700418337e-08,
+    "last_validation_target": "2022-12-30"
+  },
+  "VOLARE/MSFT/iTransformer": {
+    "scheme": "expanding",
+    "qlike": 0.1875502131474256,
+    "mse": 7.381348011063859e-08,
+    "last_validation_target": "2022-12-30"
+  },
+  "VOLARE/NKE/LSTM": {
+    "scheme": "expanding",
+    "qlike": 0.11256958464119063,
+    "mse": 3.308349821271027e-08,
+    "last_validation_target": "2022-12-30"
+  },
+  "VOLARE/NKE/iTransformer": {
+    "scheme": "expanding",
+    "qlike": 0.1420263407230332,
+    "mse": 4.136662191964944e-08,
+    "last_validation_target": "2022-12-30"
+  },
+  "VOLARE/PFE/LSTM": {
+    "scheme": "expanding",
+    "qlike": 0.135037761147995,
+    "mse": 2.5338139523858137e-08,
+    "last_validation_target": "2022-12-30"
+  },
+  "VOLARE/PFE/iTransformer": {
+    "scheme": "rolling1000",
+    "qlike": 0.149431095114875,
+    "mse": 2.9373806012679372e-08,
+    "last_validation_target": "2022-12-30"
+  },
+  "VOLARE/PG/LSTM": {
+    "scheme": "expanding",
+    "qlike": 0.12442960133630768,
+    "mse": 7.947842308692243e-09,
+    "last_validation_target": "2022-12-30"
+  },
+  "VOLARE/PG/iTransformer": {
+    "scheme": "rolling1000",
+    "qlike": 0.1611002359692015,
+    "mse": 1.0695776795325292e-08,
+    "last_validation_target": "2022-12-30"
+  },
+  "VOLARE/TRV/LSTM": {
+    "scheme": "expanding",
+    "qlike": 0.1355353105383592,
+    "mse": 1.2108645915405796e-08,
+    "last_validation_target": "2022-12-30"
+  },
+  "VOLARE/TRV/iTransformer": {
+    "scheme": "expanding",
+    "qlike": 0.14632213188939772,
+    "mse": 1.4278252147663095e-08,
+    "last_validation_target": "2022-12-30"
+  },
+  "VOLARE/UNH/LSTM": {
+    "scheme": "expanding",
+    "qlike": 0.11343481057858285,
+    "mse": 1.412890802319895e-08,
+    "last_validation_target": "2022-12-30"
+  },
+  "VOLARE/UNH/iTransformer": {
+    "scheme": "expanding",
+    "qlike": 0.15273029233194835,
+    "mse": 2.013682831984857e-08,
+    "last_validation_target": "2022-12-30"
+  },
+  "VOLARE/VZ/LSTM": {
+    "scheme": "expanding",
+    "qlike": 0.12553010311557666,
+    "mse": 7.619021855926698e-09,
+    "last_validation_target": "2022-12-30"
+  },
+  "VOLARE/VZ/iTransformer": {
+    "scheme": "expanding",
+    "qlike": 0.14970037875217007,
+    "mse": 8.971404159360027e-09,
+    "last_validation_target": "2022-12-30"
+  },
+  "VOLARE/WMT/LSTM": {
+    "scheme": "rolling1000",
+    "qlike": 0.11354939416550525,
+    "mse": 6.34893754329408e-09,
+    "last_validation_target": "2022-12-30"
+  },
+  "VOLARE/WMT/iTransformer": {
+    "scheme": "expanding",
+    "qlike": 0.124179397406842,
+    "mse": 7.569120538683191e-09,
+    "last_validation_target": "2022-12-30"
+  },
+  "VOLARE/XOM/LSTM": {
+    "scheme": "rolling1000",
+    "qlike": 0.13333766078408876,
+    "mse": 4.43842342178331e-08,
+    "last_validation_target": "2022-12-30"
+  },
+  "VOLARE/XOM/iTransformer": {
+    "scheme": "expanding",
+    "qlike": 0.13385633548183912,
+    "mse": 4.6952068771399044e-08,
+    "last_validation_target": "2022-12-30"
+  }
+}
